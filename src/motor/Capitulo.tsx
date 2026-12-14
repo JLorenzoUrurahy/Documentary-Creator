@@ -91,6 +91,8 @@ type CreditoFundo = {
   arquivo: string;
   autor: string;
   licenca: string;
+  // Imagem cedida pelo usuário: crédito próprio, sem "Wikimedia Commons".
+  credito?: string;
   emPe?: boolean;
 };
 const indiceFundos = fundos as Record<string, CreditoFundo>;
@@ -173,7 +175,9 @@ const FundoDaCena: React.FC<{ cena: Cena; duracao: number; indice: number }> = (
           opacity: 0.7,
         }}
       >
-        Imagem: {dados.autor} · {dados.licenca} · Wikimedia Commons
+        {dados.credito
+          ? `Imagem: ${dados.credito}`
+          : `Imagem: ${dados.autor} · ${dados.licenca} · Wikimedia Commons`}
       </div>
     </AbsoluteFill>
   );

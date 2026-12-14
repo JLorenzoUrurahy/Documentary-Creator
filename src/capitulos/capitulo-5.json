@@ -912,7 +912,8 @@
             "quando": "o caminho do chão"
           }
         ]
-      }
+      },
+      "fundo": "cedida: Academia Gracie anos 50"
     },
     {
       "id": "b02-guanabara",
@@ -1611,7 +1612,8 @@
           "texto": "Finais: aluno de um contra aluno do outro",
           "quando": "finais de torneio"
         }
-      ]
+      ],
+      "fundo": "cedida: Figueiredo Magalhães"
     },
     {
       "id": "c02c-bifurcacao",
@@ -1662,7 +1664,8 @@
             "quando": "saiu daquele prédio"
           }
         ]
-      }
+      },
+      "fundo": "cedida: Valente Miami"
     },
     {
       "id": "c03-curiosidade",

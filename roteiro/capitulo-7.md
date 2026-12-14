@@ -22,6 +22,10 @@ No começo dos anos oitenta, quem luta jiu-jitsu de competição mora no Rio de 
 
 Sobre as brigas na federação, há um relato de dentro da família. Quem presidia era Hélio Gracie. Segundo Carlos Gracie Júnior, em entrevista a Robert Drysdale, muitos donos de academia estavam descontentes. Hélio, diz ele, entrava no meio das lutas, mandava repetir combates que achava que não tinham valido e apitava lutas dos próprios filhos. Era respeitado e temido. Os insatisfeitos se juntam em torno de Robson Gracie, irmão mais velho de Carlinhos. Há uma reunião e um voto. A maioria elege Robson presidente. Carlinhos avisa: não estava lá, conta o que ouviu e não sabe dizer o ano.
 
+### a02c-robson-perfil (perfil · 1981 · 33 s)
+
+Quem é esse novo presidente? Robson Gracie nasce no Rio em 1935. É o segundo filho de Carlos Gracie: irmão mais novo de Carlson e bem mais velho que Carlinhos. É também pai de três nomes que você já ouviu nesta história: Renzo, Ralph e Ryan. Faixa-vermelha de nono grau, é como dirigente que ele entra aqui: preside a federação de jiu-jitsu do Rio de Janeiro. Morre no Rio em abril de 2023, aos oitenta e oito anos.
+
 ### a03-copas (linha · 1986 · 41 s)
 
 Quem preenche o vazio são as copas com nome de marca. Copa Company. Copa Cantão. Copa Lightning Bolt. São marcas de roupa e de surfe, de olho no mesmo público: o jovem da zona sul do Rio, da praia e da academia. Os registros são poucos, espalhados por biografias de lutadores. Em 1984, aparece um campeão da Copa Lightning Bolt. Em 1985, um vice-campeão de faixa preta na Copa Company. Em 1986, a Company já está na terceira edição. Não achamos arquivo oficial desses torneios.
@@ -45,6 +49,10 @@ Enquanto isso, o jiu-jitsu de competição começa a sair do Rio. O caminho mais
 ### a06b-hebraica (linha · 1993 · 41 s)
 
 A ideia de uma entidade nacional já rondava. Um documento de 1991, reproduzido no livro de Drysdale, junta as federações do Rio, de Minas e de São Paulo para tentar uma confederação nacional. Mas o empurrão vem de um professor novo, André Pederneiras. Ele queria um torneio nacional já naquele ano. Levou dois. Conta que um sócio comprou tatames novos e pôs neles a marca de roupa que tinha, a Mameluc. Em 1993, a Copa Brasileira Mameluc de Jiu-Jitsu acontece, no Clube Hebraica, no Rio. Segundo Pederneiras, Robson Gracie pediu uma parte do lucro para dar o aval da federação. E o torneio foi um sucesso.
+
+### a06b2-pederneiras (perfil · 1993 · 37 s)
+
+André Pederneiras, o Dedé, nasce no Rio em 1967. É faixa-preta de Carlson Gracie: segundo o livro de Drysdale, recebe a faixa em dezembro de 1988. Pela Wikipedia, é seis vezes campeão brasileiro. Em 1993, aos vinte e seis anos, é ele quem põe de pé o torneio da Hebraica. Mais adiante, vai liderar a Nova União e formar campeões. Guarde o nome. Ele volta neste capítulo, do outro lado da mesa de Carlinhos.
 
 ### a06c-tatame-parado (cartao · 1993 · 42 s)
 
@@ -182,7 +190,7 @@ E os Jogos Olímpicos? O judô estreou lá em 1964. O jiu-jitsu brasileiro nunca
 
 O esporte chega a 2007 assim: uma regra, um calendário, um Mundial na Califórnia e uma discussão que não terminou. Mas tudo isso é jiu-jitsu de kimono, entre gente de jiu-jitsu. Só que, em 1998, longe do Rio, um xeque de Abu Dhabi tinha criado outro torneio. Outro regulamento. Sem kimono. Com dinheiro para o campeão. E com a porta aberta para quem viesse do wrestling, a luta olímpica. O nome dele era ADCC. É lá, no próximo capítulo, que o jiu-jitsu vai descobrir o que ainda não sabia.
 
-Duração aproximada: 29 min 40 s.
+Duração aproximada: 30 min 49 s.
 
 ## Conferir antes de publicar
 
@@ -230,6 +238,8 @@ Duração aproximada: 29 min 40 s.
 - [CONFERIR] c10: fala de Rose Gracie (2012, Gracie Worlds) citada pela Wikipedia em inglês, em paráfrase. As posições de Rickson vêm de cobertura secundária de entrevistas (BJJEE, BJJ Doc), em paráfrase. Não achamos citação direta e datada de Hélio contra o jiu-jitsu de competição: a narração usa só o fato documentado de que ele exigia lutas sem pontos nem juízes (anos 1930).
 - [CONFERIR] c11: motivos da ausência olímpica vêm de blogs e sites do meio, não do COI. Judô estreou em 1964 (ficou fora em 1968). 'Há quem nem faça questão' é opinião de artigos de opinião.
 - [CONFERIR] c12: ADCC em 1998, criado pelo xeque Tahnoon bin Zayed, com prêmio em dinheiro: conferir com o capítulo 8.
+- [CONFERIR] a02c: perfil novo de Robson Gracie (nascimento em 16/01/1935 e morte em 28/04/2023, pela Wikipedia e pela imprensa). O período exato da presidência da federação não foi levantado.
+- [CONFERIR] a06b2: perfil novo de André Pederneiras. Os seis títulos brasileiros vêm só da Wikipedia; a faixa-preta em dezembro de 1988 vem do livro de Drysdale.
 
 ## Fontes
 
@@ -301,10 +311,15 @@ Duração aproximada: 29 min 40 s.
 - [BJJ Eastern Europe: BJJ world champion boycotts IBJJF (taxas e ausência de prêmio)](https://www.bjjee.com/articles/bjj-world-champion-boycotts-ibjjf-unprofessional-greedy-unfair-organisation/)
 - [Low Kick MMA: What's keeping BJJ from being an Olympic sport?](https://www.lowkickmma.com/whats-keeping-bjj-from-being-an-olympic-sport/)
 - [Robert Drysdale, The Rise and Evolution of Brazilian Jiu-Jitsu (2023)](https://www.amazon.com/dp/B0BW2GFRLV)
+- [Wikipedia (inglês): Robson Gracie](https://en.wikipedia.org/wiki/Robson_Gracie)
+- [Diário do Nordeste: Robson Gracie morre aos 88 anos](https://diariodonordeste.verdesmares.com.br/jogada/morre-grande-mestre-robson-gracie-lenda-do-jiu-jitsu-brasileiro-1.3363311)
+- [Wikipedia (inglês): André Pederneiras](https://en.wikipedia.org/wiki/Andr%C3%A9_Pederneiras)
 
 ## Créditos das fotos
 
+- Robson Gracie: , , [Wikimedia Commons]()
 - Ricardo de la Riva: US Army Africa, CC BY 2.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rangers_in_Action_01-African_Land_Forces_Summit-US_Army_Africa-13_MAY_2010_(cropped).jpg)
+- André Pederneiras: , , [Wikimedia Commons]()
 - Carlos Gracie Jr.: , , [Wikimedia Commons]()
 - Amaury Bitetti: , , [Wikimedia Commons]()
 - BJ Penn: Official Marine Corps photo by Lance Cpl. Daniel Boothe, domínio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B.J._Penn.jpg)

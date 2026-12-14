@@ -274,6 +274,18 @@
     {
       "titulo": "Robert Drysdale, The Rise and Evolution of Brazilian Jiu-Jitsu (2023)",
       "url": "https://www.amazon.com/dp/B0BW2GFRLV"
+    },
+    {
+      "titulo": "Wikipedia (inglês): Robson Gracie",
+      "url": "https://en.wikipedia.org/wiki/Robson_Gracie"
+    },
+    {
+      "titulo": "Diário do Nordeste: Robson Gracie morre aos 88 anos",
+      "url": "https://diariodonordeste.verdesmares.com.br/jogada/morre-grande-mestre-robson-gracie-lenda-do-jiu-jitsu-brasileiro-1.3363311"
+    },
+    {
+      "titulo": "Wikipedia (inglês): André Pederneiras",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Pederneiras"
     }
   ],
   "conferir": [
@@ -320,7 +332,9 @@
     "c09: definição de vantagem e ordem de desempate (vantagens, punições, árbitro) por guias secundários; conferir no livro de regras da IBJJF. Chave de joelho só para marrom e preta: Wikipedia em inglês.",
     "c10: fala de Rose Gracie (2012, Gracie Worlds) citada pela Wikipedia em inglês, em paráfrase. As posições de Rickson vêm de cobertura secundária de entrevistas (BJJEE, BJJ Doc), em paráfrase. Não achamos citação direta e datada de Hélio contra o jiu-jitsu de competição: a narração usa só o fato documentado de que ele exigia lutas sem pontos nem juízes (anos 1930).",
     "c11: motivos da ausência olímpica vêm de blogs e sites do meio, não do COI. Judô estreou em 1964 (ficou fora em 1968). 'Há quem nem faça questão' é opinião de artigos de opinião.",
-    "c12: ADCC em 1998, criado pelo xeque Tahnoon bin Zayed, com prêmio em dinheiro: conferir com o capítulo 8."
+    "c12: ADCC em 1998, criado pelo xeque Tahnoon bin Zayed, com prêmio em dinheiro: conferir com o capítulo 8.",
+    "a02c: perfil novo de Robson Gracie (nascimento em 16/01/1935 e morte em 28/04/2023, pela Wikipedia e pela imprensa). O período exato da presidência da federação não foi levantado.",
+    "a06b2: perfil novo de André Pederneiras. Os seis títulos brasileiros vêm só da Wikipedia; a faixa-preta em dezembro de 1988 vem do livro de Drysdale."
   ],
   "cenas": [
     {
@@ -456,6 +470,42 @@
       }
     },
     {
+      "id": "a02c-robson-perfil",
+      "tipo": "perfil",
+      "ano": 1981,
+      "nome": "Robson Gracie",
+      "anos": "1935 – 2023",
+      "papel": "O presidente da federação do Rio",
+      "wiki": "Robson_Gracie",
+      "narracao": "Quem é esse novo presidente? Robson Gracie nasce no Rio em [1935|mil novecentos e trinta e cinco]. É o segundo filho de Carlos Gracie: irmão mais novo de [Carlson|Cárson] e bem mais velho que Carlinhos. É também pai de três nomes que você já ouviu nesta história: Renzo, Ralph e Ryan. Faixa-vermelha de nono grau, é como dirigente que ele entra aqui: preside a federação de jiu-jitsu do Rio de Janeiro. Morre no Rio em abril de [2023|dois mil e vinte e três], aos oitenta e oito anos.",
+      "fatos": [
+        {
+          "texto": "Nascido no Rio, em 1935",
+          "quando": "nasce no Rio"
+        },
+        {
+          "texto": "Segundo filho de Carlos Gracie",
+          "quando": "segundo filho"
+        },
+        {
+          "texto": "Pai de Renzo, Ralph e Ryan",
+          "quando": "pai de três nomes"
+        },
+        {
+          "texto": "Faixa-vermelha de nono grau",
+          "quando": "Faixa-vermelha"
+        },
+        {
+          "texto": "Presidente da federação do Rio",
+          "quando": "preside a federação"
+        },
+        {
+          "texto": "Morre em abril de 2023, aos 88 anos",
+          "quando": "Morre no Rio"
+        }
+      ]
+    },
+    {
       "id": "a03-copas",
       "tipo": "linha",
       "ano": 1986,
@@ -527,7 +577,8 @@
           "texto": "Relato de um lado só",
           "quando": "um lado só"
         }
-      ]
+      ],
+      "fundo": "cedida: Copa Company"
     },
     {
       "id": "a04-rivais",
@@ -706,6 +757,44 @@
       ]
     },
     {
+      "id": "a06b2-pederneiras",
+      "tipo": "perfil",
+      "ano": 1993,
+      "nome": "André Pederneiras",
+      "anos": "Nascido em 1967",
+      "papel": "O professor que fez o torneio da Hebraica",
+      "wiki": "André_Pederneiras",
+      "narracao": "André Pederneiras, o Dedé, nasce no Rio em [1967|mil novecentos e sessenta e sete]. É faixa-preta de [Carlson|Cárson] Gracie: segundo o livro de Drysdale, recebe a faixa em dezembro de [1988|mil novecentos e oitenta e oito]. Pela Wikipedia, é seis vezes campeão brasileiro. Em [1993|mil novecentos e noventa e três], aos vinte e seis anos, é ele quem põe de pé o torneio da Hebraica. Mais adiante, vai liderar a Nova União e formar campeões. Guarde o nome. Ele volta neste capítulo, do outro lado da mesa de Carlinhos.",
+      "fatos": [
+        {
+          "texto": "Nascido no Rio, em 1967",
+          "quando": "nasce no Rio"
+        },
+        {
+          "texto": "Faixa-preta de Carlson Gracie, dezembro de 1988",
+          "quando": "recebe a faixa"
+        },
+        {
+          "texto": "Seis vezes campeão brasileiro, pela Wikipedia",
+          "quando": "seis vezes campeão"
+        },
+        {
+          "texto": "1993: organiza o torneio da Hebraica",
+          "quando": "põe de pé"
+        },
+        {
+          "texto": "Depois, líder da Nova União",
+          "quando": "liderar a Nova União"
+        }
+      ],
+      "logos": [
+        {
+          "id": "nova-uniao",
+          "quando": "Nova União"
+        }
+      ]
+    },
+    {
       "id": "a06c-tatame-parado",
       "tipo": "cartao",
       "ano": 1993,
@@ -738,7 +827,8 @@
           "texto": "Na segunda, Rey Diogo vence",
           "quando": "Na segunda, Rey Diogo"
         }
-      ]
+      ],
+      "fundo": "cedida: Hebraica 1993"
     },
     {
       "id": "a07-carlinhos",
@@ -1307,12 +1397,6 @@
         {
           "texto": "Ressalva: João Roque, de Angola, em 1997",
           "quando": "João Roque"
-        }
-      ],
-      "logos": [
-        {
-          "id": "nova-uniao",
-          "quando": "Nova União"
         }
       ]
     },

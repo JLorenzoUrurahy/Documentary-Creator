@@ -1006,5 +1006,45 @@
   "licenca": "domínio público",
   "pagina": "https://commons.wikimedia.org/wiki/File:Triangle_choke_attempt_in_grappling_tournament_at_Joint_Base_Balad,_Iraq,_2011.jpg",
   "emPe": true
+ },
+ "cedida: Figueiredo Magalhães": {
+  "arquivo": "cedidas/fundos/figueiredo-magalhaes.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "Acervo pessoal aberto",
+  "emPe": false
+ },
+ "cedida: Hebraica 1993": {
+  "arquivo": "cedidas/fundos/hebraica-1993.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "Acervo pessoal aberto",
+  "emPe": false
+ },
+ "cedida: Valente Miami": {
+  "arquivo": "cedidas/fundos/valente-miami.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "Acervo pessoal aberto",
+  "emPe": false
+ },
+ "cedida: Academia Gracie anos 50": {
+  "arquivo": "cedidas/fundos/academia-gracie-anos-50.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "Acervo pessoal aberto",
+  "emPe": false
+ },
+ "cedida: Copa Company": {
+  "arquivo": "cedidas/fundos/copa-company.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "Acervo pessoal aberto",
+  "emPe": true
  }
 }

@@ -230,6 +230,14 @@
     {
       "titulo": "Robert Drysdale, The Rise and Evolution of Brazilian Jiu-Jitsu (2023)",
       "url": "https://www.amazon.com/dp/B0BW2GFRLV"
+    },
+    {
+      "titulo": "Wikipedia (inglês): Murilo Bustamante",
+      "url": "https://en.wikipedia.org/wiki/Murilo_Bustamante"
+    },
+    {
+      "titulo": "UFC: Murilo Bustamante, Brazil's first UFC champion",
+      "url": "https://www.ufc.com/news/murilo-bustamante-brazils-first-ufc-champion-ufc-30th-anniversary"
     }
   ],
   "conferir": [
@@ -296,7 +304,8 @@
     "Fotos: conferir se há imagem livre na Commons para Mark_Coleman, Maurice_Smith_(fighter) e Kazushi_Sakuraba.",
     "d10b: perfil novo de Ryan Gracie. A causa da morte não entrou na narração (só uma fonte a detalha). O dia do nascimento diverge (13 ou 14 de agosto), por isso só o ano.",
     "a03: Reylson Gracie com academia em Miami em 1982 vem de uma nota de rodapé de Drysdale, que cita Pedreira (2015) e a chama de 'oficialmente a primeira academia de BJJ nos EUA'; isso convive mal com a garagem de Rorion em 1978 (informal). A narração só registra a data. Reylson é filho de Carlos, portanto primo de Rorion: conferir.",
-    "Pronúncias a ouvir: Reylson, Figueiredo de Magalhães."
+    "Pronúncias a ouvir: Reylson, Figueiredo de Magalhães.",
+    "c12b: perfil novo de Murilo Bustamante. 'Capitão da equipe' é rótulo nosso (ele presidia o Clube Carlson em 1998, segundo o livro de Drysdale). 'Primeiro brasileiro com cinturão' é do site do UFC; Royce Gracie venceu torneios, não cinturão."
   ],
   "cenas": [
     {
@@ -1792,6 +1801,42 @@
         }
       ],
       "fundo": "Renzo Gracie prepares to clinch.jpg"
+    },
+    {
+      "id": "c12b-bustamante",
+      "tipo": "perfil",
+      "ano": 1996,
+      "nome": "Murilo Bustamante",
+      "anos": "Nascido em 1966",
+      "papel": "O capitão da equipe de Carlson",
+      "wiki": "Murilo_Bustamante",
+      "narracao": "Na equipe de [Carlson|Cárson], um nome pesa mais que os outros: Murilo Bustamante. Nascido no Rio em [1966|mil novecentos e sessenta e seis], começa no jiu-jitsu aos dez anos e recebe a faixa-preta de Carlson Gracie. Você o viu em [1991|mil novecentos e noventa e um], no desafio contra a luta livre. Em janeiro de [2002|dois mil e dois], vence Dave Menne por nocaute técnico e se torna campeão dos médios do [UFC|U F C]: o primeiro brasileiro com um cinturão do evento. Antes disso, porém, vem a briga que divide a casa de Carlson.",
+      "fatos": [
+        {
+          "texto": "Nascido no Rio, em 1966",
+          "quando": "Nascido no Rio"
+        },
+        {
+          "texto": "Jiu-jitsu desde os dez anos",
+          "quando": "aos dez anos"
+        },
+        {
+          "texto": "Faixa-preta de Carlson Gracie",
+          "quando": "recebe a faixa-preta"
+        },
+        {
+          "texto": "1991: desafio contra a luta livre",
+          "quando": "no desafio contra"
+        },
+        {
+          "texto": "Janeiro de 2002: campeão dos médios do UFC",
+          "quando": "campeão dos médios"
+        },
+        {
+          "texto": "Primeiro brasileiro com cinturão do evento",
+          "quando": "o primeiro brasileiro"
+        }
+      ]
     },
     {
       "id": "c13-racha",

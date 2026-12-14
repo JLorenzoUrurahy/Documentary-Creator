@@ -162,6 +162,10 @@ A Chute Boxe nasceu em 1978, fundada por Rudimar Fedrigo, como academia de muay 
 
 Outros Gracie seguem o mesmo caminho: os irmãos Renzo e Ralph, netos de Carlos. Ralph, apelidado de Pitbull, vence três lutas seguidas num evento americano, entre 1995 e 1996, todas em menos de dois minutos. Renzo ganha um torneio de três lutas na Carolina do Norte, em 1995. No ano seguinte, nocauteia o russo Oleg Taktarov com um chute dado do chão. Depois vai ao Japão: empata na primeira noite do Pride e vence na segunda edição. Os dois passam a ensinar nos Estados Unidos.
 
+### c12b-bustamante (perfil · 1996 · 35 s)
+
+Na equipe de Carlson, um nome pesa mais que os outros: Murilo Bustamante. Nascido no Rio em 1966, começa no jiu-jitsu aos dez anos e recebe a faixa-preta de Carlson Gracie. Você o viu em 1991, no desafio contra a luta livre. Em janeiro de 2002, vence Dave Menne por nocaute técnico e se torna campeão dos médios do UFC: o primeiro brasileiro com um cinturão do evento. Antes disso, porém, vem a briga que divide a casa de Carlson.
+
 ### c13-racha (cartao · 2000 · 42 s)
 
 Em 2000, a equipe de Carlson racha. Ele morava nos Estados Unidos, e os lutadores treinavam no Rio. No centro da briga está um contrato: vinte por cento das bolsas e dos patrocínios para o mestre. Murilo Bustamante conta, em entrevista a Robert Drysdale, que todos já pagavam essa parte. O problema, diz ele, era o texto não obrigar Carlson a treinar ninguém. Bustamante afirma que propôs reescrever, que ninguém assinou e que foi expulso da equipe pela internet. Os outros, segundo ele, o seguiram. Com Sperry, Libório e Luís Roberto Duarte, o Bebeo, ele funda a Brazilian Top Team.
@@ -226,7 +230,7 @@ O que o jiu-jitsu ganhou com o vale-tudo? Quase tudo. Em menos de dez anos, saiu
 
 Só que essa é metade da história. Enquanto o mundo olhava para a jaula, nos Estados Unidos e no Japão, no Rio de Janeiro acontecia outra coisa, com menos barulho. O jiu-jitsu de kimono, aquele sem socos, estava virando um esporte de verdade. Com uma confederação, criada em 1994. Com regras, pontos e categorias. E com um campeonato mundial, disputado pela primeira vez em 1996, num ginásio da Tijuca. Para muita gente, o futuro da arte estava ali. No próximo capítulo: nasce o esporte organizado.
 
-Duração aproximada: 33 min 21 s.
+Duração aproximada: 33 min 56 s.
 
 ## Conferir antes de publicar
 
@@ -294,6 +298,7 @@ Duração aproximada: 33 min 21 s.
 - [CONFERIR] d10b: perfil novo de Ryan Gracie. A causa da morte não entrou na narração (só uma fonte a detalha). O dia do nascimento diverge (13 ou 14 de agosto), por isso só o ano.
 - [CONFERIR] a03: Reylson Gracie com academia em Miami em 1982 vem de uma nota de rodapé de Drysdale, que cita Pedreira (2015) e a chama de 'oficialmente a primeira academia de BJJ nos EUA'; isso convive mal com a garagem de Rorion em 1978 (informal). A narração só registra a data. Reylson é filho de Carlos, portanto primo de Rorion: conferir.
 - [CONFERIR] Pronúncias a ouvir: Reylson, Figueiredo de Magalhães.
+- [CONFERIR] c12b: perfil novo de Murilo Bustamante. 'Capitão da equipe' é rótulo nosso (ele presidia o Clube Carlson em 1998, segundo o livro de Drysdale). 'Primeiro brasileiro com cinturão' é do site do UFC; Royce Gracie venceu torneios, não cinturão.
 
 ## Fontes
 
@@ -354,6 +359,8 @@ Duração aproximada: 33 min 21 s.
 - [Sherdog: Ryan Gracie Found Dead at 33](https://www.sherdog.com/news/news/Ryan-Gracie-Found-Dead-at-33-10400)
 - [Tapology: Ryan Gracie](https://www.tapology.com/fightcenter/fighters/ryan-gracie)
 - [Robert Drysdale, The Rise and Evolution of Brazilian Jiu-Jitsu (2023)](https://www.amazon.com/dp/B0BW2GFRLV)
+- [Wikipedia (inglês): Murilo Bustamante](https://en.wikipedia.org/wiki/Murilo_Bustamante)
+- [UFC: Murilo Bustamante, Brazil's first UFC champion](https://www.ufc.com/news/murilo-bustamante-brazils-first-ufc-champion-ufc-30th-anniversary)
 
 ## Créditos das fotos
 
@@ -365,6 +372,7 @@ Duração aproximada: 33 min 21 s.
 - John McCain: United States Congress, domínio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_McCain_official_portrait_2009.jpg)
 - Rickson Gracie: Original uploader was Zekerags at en.wikipedia, domínio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rickson_gracie_20080608.jpg)
 - Nobuhiko Takada: Andrew Quentin, CC BY-SA 2.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nobuhiko_Takada.jpg)
+- Murilo Bustamante: , , [Wikimedia Commons]()
 - Mark Coleman: Gabriel Hutchinson, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mark_Coleman_At_TIFF_2025_02.jpg)
 - Maurice Smith: Cys127, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maurice_Smith_1999.jpg)
 - Kazushi Sakuraba: Yuzunet, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20230122saku1.jpg)
