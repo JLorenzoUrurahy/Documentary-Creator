@@ -234,7 +234,7 @@ Duração aproximada: 32 min 35 s.
 
 ## Conferir antes de publicar
 
-- [CONFERIR] Theatro Politheama: este bloco o coloca em MANAUS (jornal O Tempo, de Manaus; Wikipédia em português; chegada da trupe a Manaus em 18/12/1915). A Wikipedia em inglês e o capítulo 1 (cena c10) dizem Belém. Em Belém, o palco documentado por Cairus (Folha do Norte, out.-nov. de 1915) é o Bar Paraense. Vale corrigir o capítulo 1 ou alinhar os dois.
+- [CONFERIR] Theatro Politheama: fica em MANAUS (jornal O Tempo; confirmado pelo dono do projeto em 14/12/2026 como Cine Teatro Polytheama de Manaus). O capítulo 1 não cita o teatro. A Wikipedia em inglês, que o põe em Belém, está errada nesse ponto.
 - [CONFERIR] Pé de Bola: Cairus (Folha do Norte, 10/11/1915) diz que quem o venceu foi SATAKE, em 1915, no Bar Paraense. As Wikipedias dizem que foi Maeda, em 1918-1919, com o capoeirista autorizado a usar faca. A narração segue Cairus e avisa da divergência.
 - [CONFERIR] Naturalização e nome Otávio: Wikipédia em português diz maio de 1927; Cairus diz que o nome 'Otavio' foi adotado em 1937. A narração não dá o ano.
 - [CONFERIR] Lutas de Manaus (Maeda x Satake em 22/12/1915, Corbiniano em 24/12, Nagib Assef em 3/1/1916, 'jogado para fora do palco' e chave de braço): só na Wikipedia, que cita o jornal O Tempo; a própria Wikipedia tem data conflitante (15/12) para Corbiniano.
@@ -343,7 +343,14 @@ Duração aproximada: 32 min 35 s.
 
 ## Créditos das fotos
 
+- Soshihiro Satake: , , [Wikimedia Commons]()
+- Jacyntho Ferro: , , [Wikimedia Commons]()
 - Otávio Maeda: published by 島津書房, domínio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maeda_Mituyo.jpg)
+- Gastão Gracie: , , [Wikimedia Commons]()
 - Carlos Gracie: autor desconhecido, domínio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carlos_Gracie_(1951)_(cropped).tif)
+- Jacyntho Ferro: , , [Wikimedia Commons]()
+- Donato Pires dos Reis: , , [Wikimedia Commons]()
+- Geo Omori: , , [Wikimedia Commons]()
+- George Gracie: , , [Wikimedia Commons]()
 - Hélio Gracie: Helio Gracie, CC0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Helio_Gracie.jpg)
 - Oswaldo Fadda: Granduque1953, CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Osvaldo_Fadda.jpg)
