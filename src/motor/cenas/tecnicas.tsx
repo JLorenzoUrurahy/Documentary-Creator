@@ -557,8 +557,8 @@ const DESENHOS: Record<string, React.FC<Arte>> = {
     <g>
       <Drone x={230} y={130 + flutua(q)} q={q} s={1.15} />
       <Ondas x={230} y={130} q={q} max={170} op={p(0)} />
-      <g opacity={p(0)} transform={`translate(60 ${250 + (1 - p(0)) * 20})`}>
-        <rect width={340} height={212} rx={10} fill={COR.painel} stroke={COR.dourado} strokeWidth={3} />
+      <g opacity={p(0)} transform={`translate(20 ${250 + (1 - p(0)) * 20})`}>
+        <rect width={400} height={212} rx={10} fill={COR.painel} stroke={COR.dourado} strokeWidth={3} />
         <Tag x={22} y={42} ancora="start" cor={COR.dourado} tam={22}>IDENTIFICAÇÃO TRANSMITIDA</Tag>
         {["Número de série", "Posição e altitude", "Estação de controle"].map((t, k) => (
           <Tag key={t} x={22} y={92 + k * 46} ancora="start" tam={28}>{t}</Tag>
@@ -567,8 +567,8 @@ const DESENHOS: Record<string, React.FC<Arte>> = {
       <g opacity={p(1)}>
         <Drone x={610} y={150 - flutua(q)} q={q} s={1.15} cor={COR.suave} />
         <Xis x={610} y={250} r={20} />
-        <Tag x={610} y={320} cor={COR.suave}>montado ou modificado:</Tag>
-        <Tag x={610} y={354} cor={COR.suave}>não transmite</Tag>
+        <Tag x={625} y={320} cor={COR.suave} tam={20}>montado ou modificado:</Tag>
+        <Tag x={625} y={350} cor={COR.suave} tam={20}>não transmite</Tag>
       </g>
       <g opacity={p(2)}>
         <rect x={440} y={470} width={340} height={96} rx={10} fill={COR.painel} stroke={COR.vermelho} strokeWidth={3} />
@@ -698,7 +698,7 @@ const DESENHOS: Record<string, React.FC<Arte>> = {
           <rect x={30} y={-9} width={44} height={18} fill={COR.azul} />
         </g>
         <Ondas x={400} y={90} q={q} de={60} ate={120} max={260} cor={COR.vermelho} op={p(0)} />
-        <Tag x={560} y={80} ancora="start" cor={COR.vermelho} op={p(0)} tam={22}>coordenadas e horário falsos</Tag>
+        <Tag x={400} y={34} cor={COR.vermelho} op={p(0)} tam={22}>coordenadas e horário falsos</Tag>
         <Mini x={300} y={400} s={1.4} />
         <Tag x={300} y={460} cor={COR.texto} tam={22}>posição real</Tag>
         <g opacity={p(0)}>
@@ -959,7 +959,7 @@ const DESENHOS: Record<string, React.FC<Arte>> = {
       ].map(([x, y], k) => (
         <circle key={k} cx={x} cy={y} r={11} fill={COR.texto} />
       ))}
-      <Tag x={205} y={520} cor={COR.vermelho}>agrupado: quantos e para onde</Tag>
+      <Tag x={205} y={520} cor={COR.vermelho}>agrupado</Tag>
       <g opacity={p(0)}>
         {[
           [470, 130],
@@ -976,7 +976,7 @@ const DESENHOS: Record<string, React.FC<Arte>> = {
       <g opacity={p(1)}>
         <circle cx={228} cy={290} r={40 + 6 * Math.sin(q / 5)} fill={COR.dourado} opacity={0.35} />
         <circle cx={228} cy={290} r={13} fill={COR.dourado} />
-        <Tag x={205} y={570} cor={COR.dourado} tam={24}>à noite, a tela acesa aparece</Tag>
+        <Tag x={400} y={580} cor={COR.dourado} tam={24}>à noite, a tela acesa aparece</Tag>
       </g>
     </g>
   ),
