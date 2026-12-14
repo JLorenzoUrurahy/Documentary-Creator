@@ -22,6 +22,8 @@ import capitulo10 from "./capitulo-10.json";
 import audio10 from "./capitulo-10.audio.json";
 import capitulo11 from "./capitulo-11.json";
 import audio11 from "./capitulo-11.audio.json";
+import capitulo12 from "./capitulo-12.json";
+import audio12 from "./capitulo-12.audio.json";
 
 // Para cada capítulo novo: importar o .json e o .audio.json e somar à lista.
 // O .audio.json é criado por "npm run narrar -- N"; antes disso o vídeo usa
@@ -38,4 +40,5 @@ export const capitulos: PropsCapitulo[] = [
   { capitulo: capitulo9 as Capitulo, audio: audio9 as AudioCapitulo },
   { capitulo: capitulo10 as Capitulo, audio: audio10 as AudioCapitulo },
   { capitulo: capitulo11 as Capitulo, audio: audio11 as AudioCapitulo },
+  { capitulo: capitulo12 as Capitulo, audio: audio12 as AudioCapitulo },
 ];

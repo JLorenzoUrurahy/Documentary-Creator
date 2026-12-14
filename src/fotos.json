@@ -425,5 +425,23 @@
   "licenca": "",
   "pagina": "",
   "credito": "Acervo pessoal aberto"
+ },
+ "Kyra_Gracie": {
+  "arquivo": "fotos/kyra-gracie.jpg",
+  "autor": "Web Summit Rio",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Web_Summit_Rio_2024_-_09_(53661374390).jpg"
+ },
+ "Gabi_Garcia": {
+  "arquivo": "fotos/gabi-garcia.png",
+  "autor": "Bruno Massami",
+  "licenca": "CC BY 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gabi_Garcia.png"
+ },
+ "Rodolfo_Vieira": {
+  "arquivo": "fotos/rodolfo-vieira.jpg",
+  "autor": "Profigrappling",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rodolfo_Vieira_and_E.Zenkevich.JPG"
  }
 }
