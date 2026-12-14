@@ -31,6 +31,7 @@ import {
   Titulo,
 } from "./cenas/basicas";
 import { Mapa } from "./cenas/Mapa";
+import { Esquema, Etapas, Quadros, Tabela } from "./cenas/tecnicas";
 import {
   criarRitmo,
   montarLegendas,
@@ -61,6 +62,14 @@ const desenhar = (cena: Cena, ritmo: Ritmo) => {
       return <Linhagem cena={cena} ritmo={ritmo} />;
     case "citacao":
       return <Citacao cena={cena} ritmo={ritmo} />;
+    case "tabela":
+      return <Tabela cena={cena} ritmo={ritmo} />;
+    case "etapas":
+      return <Etapas cena={cena} ritmo={ritmo} />;
+    case "quadros":
+      return <Quadros cena={cena} ritmo={ritmo} />;
+    case "esquema":
+      return <Esquema cena={cena} ritmo={ritmo} />;
   }
 };
 
@@ -96,7 +105,7 @@ type CreditoFundo = {
   emPe?: boolean;
 };
 const indiceFundos = fundos as Record<string, CreditoFundo>;
-const SEM_FUNDO: Cena["tipo"][] = ["mapa", "titulo", "perfil"];
+const SEM_FUNDO: Cena["tipo"][] = ["mapa", "titulo", "perfil", "esquema", "tabela"];
 
 // Imagem de uso livre atrás da cena: preto e branco, escurecida, com
 // aproximação lenta. O crédito fica no canto, acima da barra de progresso.
@@ -290,7 +299,11 @@ const CenaNaTela: React.FC<{
         {desenhar(cena, ritmo)}
         <LogosDaCena cena={cena} ritmo={ritmo} />
       </AbsoluteFill>
-      {gravado ? <Audio src={staticFile(gravado.arquivo)} /> : null}
+      {gravado ? (
+        <Sequence from={Math.round((cena.espera ?? 0) * fps)} layout="none">
+          <Audio src={staticFile(gravado.arquivo)} />
+        </Sequence>
+      ) : null}
       {legenda ? (
         <div
           style={{
@@ -406,10 +419,14 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
             color: COR.suave,
           }}
         >
-          <span style={{ color: COR.vermelho }}>
-            {String(capitulo.numero).padStart(2, "0")}
-          </span>
-          {"  "}
+          {capitulo.semNumero ? null : (
+            <>
+              <span style={{ color: COR.vermelho }}>
+                {String(capitulo.numero).padStart(2, "0")}
+              </span>
+              {"  "}
+            </>
+          )}
           {capitulo.titulo}
         </div>
       )}

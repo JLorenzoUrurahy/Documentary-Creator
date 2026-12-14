@@ -26,6 +26,8 @@ type Base = {
   narracao?: string;
   // Só para cenas sem narração, em segundos.
   duracao?: number;
+  // Segundos de silêncio antes da fala (ex.: para dar tempo de ler uma tabela).
+  espera?: number;
   // Nome de um arquivo da Wikimedia Commons (ex.: "Belem-TeatroPaz1.jpg") para
   // o fundo da cena. scripts/fundos.mjs baixa só os de uso livre e anota o
   // crédito, que aparece na tela. Não vale para mapa, título e perfil.
@@ -41,6 +43,8 @@ type Base = {
 export type CenaTitulo = Base & {
   tipo: "titulo";
   numero: number;
+  // Substitui "Capítulo N" acima do título (ex.: vídeo avulso).
+  rotulo?: string;
   titulo: string;
   subtitulo?: string;
 };
@@ -109,7 +113,47 @@ export type CenaCitacao = Base & {
   autor?: string;
 };
 
+// Tabela que entra linha por linha. A primeira coluna é o nome da linha.
+export type CenaTabela = Base & {
+  tipo: "tabela";
+  titulo?: string;
+  colunas: string[];
+  linhas: { celulas: string[]; quando?: string }[];
+};
+
+// Sequência de etapas que acendem uma a uma.
+export type CenaEtapas = Base & {
+  tipo: "etapas";
+  rotulo?: string;
+  titulo?: string;
+  etapas: { nome: string; texto?: string; quando?: string }[];
+  // A última etapa em vermelho (ex.: "mitigar vem por último").
+  ultimaVermelha?: boolean;
+};
+
+// Grade de quadros (2, 3 ou 4), cada um com título e texto.
+export type CenaQuadros = Base & {
+  tipo: "quadros";
+  titulo?: string;
+  quadros: { titulo: string; texto?: string; tom?: "bom" | "ruim" | "neutro"; quando?: string }[];
+};
+
+// Texto à esquerda e um desenho técnico animado à direita. "marcos" são
+// trechos da narração: cada um dispara um passo do desenho.
+export type CenaEsquema = Base & {
+  tipo: "esquema";
+  rotulo?: string;
+  titulo: string;
+  itens?: Item[];
+  desenho: string;
+  marcos?: string[];
+};
+
 export type Cena =
+  | CenaTabela
+  | CenaEtapas
+  | CenaQuadros
+  | CenaEsquema
   | CenaTitulo
   | CenaCartao
   | CenaComparacao
@@ -121,6 +165,8 @@ export type Cena =
 
 export type Capitulo = {
   numero: number;
+  // Vídeo avulso: não mostra o número no cabeçalho.
+  semNumero?: boolean;
   titulo: string;
   subtitulo?: string;
   fontes: { titulo: string; url: string }[];

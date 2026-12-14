@@ -17,7 +17,7 @@ if (!alvo) {
 const arquivo = /^\d+$/.test(alvo) ? join(raiz, "src/capitulos", `capitulo-${alvo}.json`) : alvo;
 const capitulo = JSON.parse(readFileSync(arquivo, "utf8"));
 
-const TIPOS = ["titulo", "mapa", "cartao", "comparacao", "perfil", "linha", "linhagem", "citacao"];
+const TIPOS = ["titulo", "mapa", "cartao", "comparacao", "perfil", "linha", "linhagem", "citacao", "tabela", "etapas", "quadros", "esquema"];
 const mostrado = (texto) => texto.replace(/\[([^|\]]+)\|[^\]]+\]/g, "$1");
 const normalizar = (texto) =>
   texto
@@ -63,6 +63,10 @@ capitulo.cenas.forEach((cena, n) => {
     ...(cena.lugares ?? []),
     ...(cena.rotas ?? []),
     ...(cena.nos ?? []),
+    ...(cena.linhas ?? []),
+    ...(cena.etapas ?? []),
+    ...(cena.quadros ?? []),
+    ...(cena.marcos ?? []).map((quando) => ({ quando })),
     ...(cena.logos ?? []),
     ...(cena.esquerda?.itens ?? []),
     ...(cena.direita?.itens ?? []),

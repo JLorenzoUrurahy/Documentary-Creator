@@ -1,0 +1,1109 @@
+{
+  "numero": 101,
+  "semNumero": true,
+  "titulo": "Entenda C-UAS",
+  "subtitulo": "Detecção, mitigação e energia dirigida",
+  "fontes": [
+    {
+      "titulo": "Roteiro \"Entenda C-UAS\", de João Ururahy (14/12/2026): a fala do vídeo é a do roteiro, sem mudança",
+      "url": ""
+    },
+    {
+      "titulo": "Deck \"Consciência C-UAS\", Parte 1, 1º CFPP-ANT, COE/COANT, PCERJ (14/12/2026)",
+      "url": ""
+    },
+    {
+      "titulo": "Deck \"Tecnologias de Contramedidas C-UAS\", 1º CFPP-ANT, COE/COANT, PCERJ",
+      "url": ""
+    },
+    {
+      "titulo": "DefenseScoop, competição de lasers em Dugway (16/11/2026)",
+      "url": ""
+    },
+    {
+      "titulo": "Army Recognition, programa E-HEL",
+      "url": ""
+    },
+    {
+      "titulo": "Military Times, sistema HAVOC (10/08/2026)",
+      "url": ""
+    }
+  ],
+  "conferir": [
+    "A fala é a do roteiro de 14/12/2026, sem mudança de palavra. Números e anos foram só escritos por extenso para a voz.",
+    "Pronúncias escolhidas por mim, a confirmar: C-UAS = \"cê uás\"; RF = \"érre éfe\"; HEL = \"agá é éle\"; HPM = \"agá pê ême\"; E-HEL = \"í agá é éle\"; EO/IR = \"é ó, í érre\"; Remote ID, jammer, spoofing, soft kill, hard kill, cyber takeover e firmware em inglês aportuguesado; RBAC-E 100 = \"érre bác é cem\"; DECEA = \"decéa\".",
+    "Bloco 4 (notícias de 2026: E-HEL, competição em Utah, contrato de US$ 11 milhões e os 49 drones): não reconferi nas páginas; segue o roteiro, que cita DefenseScoop, Army Recognition e Military Times. O PDF não trouxe os links.",
+    "O próprio roteiro avisa: alcance curto do HPM e efeito de laser e micro-ondas sobre drone de fibra óptica vêm de conhecimento geral, não das fontes citadas.",
+    "O próprio roteiro avisa: o bloco 5 não foi conferido contra fontes novas; revisar com a experiência operacional da COANT antes de usar.",
+    "Cena 2.7: os textos dos quadros \"Acerto\" (há drone e o sensor avisa) e \"Silêncio útil\" (não há drone e o sensor fica quieto) são meus; o roteiro só dá os nomes.",
+    "Tabelas (2.6, 3.6 e 4.6): a tela mostra a tabela em silêncio por 8 a 9 segundos antes da fala, para dar tempo de ler.",
+    "Os desenhos são esquemas feitos em código, não imagens reais de equipamento. O vídeo usa a mesma voz e o mesmo visual do documentário de jiu-jitsu."
+  ],
+  "cenas": [
+    {
+      "id": "1-1-gancho",
+      "tipo": "esquema",
+      "desenho": "gancho",
+      "rotulo": "Antes de derrubar",
+      "titulo": "Um drone sobre a sua equipe",
+      "itens": [
+        {
+          "texto": "Tem mesmo um drone ali?",
+          "quando": "Tem mesmo um drone ali"
+        },
+        {
+          "texto": "Onde ele está?",
+          "quando": "Onde ele está"
+        },
+        {
+          "texto": "De quem é?",
+          "quando": "De quem é? E quem"
+        },
+        {
+          "texto": "Quem decide o que fazer?",
+          "quando": "E quem decide"
+        }
+      ],
+      "marcos": [
+        "não sabe de quem é",
+        "não sabe o que carrega",
+        "não vê quem pilota",
+        "como eu derrubo"
+      ],
+      "narracao": "Tem um drone parado sobre a sua equipe. Você não sabe de quem é, não sabe o que carrega e não vê quem pilota. A pergunta que todo mundo faz é: como eu derrubo? Só que essa é a última pergunta. Antes dela vêm outras quatro. Tem mesmo um drone ali? Onde ele está? De quem é? E quem decide o que fazer? [C-UAS|cê uás] é o nome do conjunto de respostas a essas perguntas."
+    },
+    {
+      "id": "1-0-titulo",
+      "tipo": "titulo",
+      "numero": 101,
+      "rotulo": "Contra-drones",
+      "titulo": "Entenda C-UAS",
+      "subtitulo": "Detecção, mitigação e energia dirigida",
+      "duracao": 5
+    },
+    {
+      "id": "1-2-definicao",
+      "tipo": "etapas",
+      "ultimaVermelha": true,
+      "rotulo": "Counter-Unmanned Aircraft Systems",
+      "titulo": "C-UAS: contra-sistemas de aeronaves não tripuladas",
+      "etapas": [
+        {
+          "nome": "Detectar",
+          "texto": "Saber que existe algo no ar",
+          "quando": "Detectar é saber"
+        },
+        {
+          "nome": "Rastrear",
+          "texto": "Acompanhar para onde vai",
+          "quando": "Rastrear é"
+        },
+        {
+          "nome": "Identificar",
+          "texto": "O que é e onde está o piloto",
+          "quando": "Identificar é saber"
+        },
+        {
+          "nome": "Decidir",
+          "texto": "Cadeia de comando",
+          "quando": "Decidir é"
+        },
+        {
+          "nome": "Mitigar",
+          "texto": "Por último",
+          "quando": "Mitigar vem"
+        }
+      ],
+      "narracao": "[C-UAS|cê uás] quer dizer contra-sistemas de aeronaves não tripuladas. É o conjunto de capacidades para detectar, acompanhar, identificar e, quando autorizado, lidar com um drone que gera risco. Repare na ordem. Detectar é saber que existe algo no ar. Rastrear é acompanhar para onde vai. Identificar é saber o que é e, se possível, onde está o piloto. Decidir é da cadeia de comando. Mitigar vem por último."
+    },
+    {
+      "id": "1-3-mapa",
+      "tipo": "quadros",
+      "titulo": "O mapa do vídeo",
+      "quadros": [
+        {
+          "titulo": "Detecção",
+          "texto": "Como se enxerga um drone",
+          "quando": "Primeiro, os métodos"
+        },
+        {
+          "titulo": "Mitigação",
+          "texto": "Como se interrompe a missão dele",
+          "quando": "Depois, os métodos"
+        },
+        {
+          "titulo": "Energia dirigida",
+          "texto": "Laser e pulso de micro-ondas",
+          "tom": "ruim",
+          "quando": "E, no fim"
+        }
+      ],
+      "narracao": "Vamos por partes. Primeiro, os métodos de detecção: como se enxerga um drone. Depois, os métodos de mitigação: como se interrompe a missão dele. E, no fim, o que há de mais novo no mercado: o laser e o pulso de micro-ondas. Uma regra vale para tudo o que vem a seguir: nenhuma tecnologia resolve sozinha."
+    },
+    {
+      "id": "2-1-elementos",
+      "tipo": "esquema",
+      "desenho": "elementos",
+      "rotulo": "Detecção",
+      "titulo": "O que dá para perceber",
+      "itens": [
+        {
+          "texto": "Cada sensor olha para uma dessas três coisas",
+          "quando": "Cada sensor olha"
+        },
+        {
+          "texto": "Nenhum olha para as três",
+          "quando": "Nenhum olha"
+        }
+      ],
+      "marcos": [
+        "A aeronave, que é",
+        "O enlace, que é",
+        "E o piloto, que"
+      ],
+      "narracao": "Para entender os sensores, pense no drone como três coisas. A aeronave, que é o corpo que voa: deixa imagem, calor, som e eco de radar. O enlace, que é o rádio entre o controle e o drone. E o piloto, que em geral precisa enxergar a área. Cada sensor olha para uma dessas três coisas. Nenhum olha para as três."
+    },
+    {
+      "id": "2-2-rf",
+      "tipo": "esquema",
+      "desenho": "rf",
+      "rotulo": "Método 1 de 5",
+      "titulo": "Detecção por radiofrequência",
+      "itens": [
+        {
+          "texto": "Passivo: não emite nada",
+          "quando": "É passivo"
+        },
+        {
+          "texto": "Marca, modelo e posição",
+          "quando": "pode dizer a marca"
+        },
+        {
+          "texto": "A única família que chega ao operador",
+          "quando": "É a única família"
+        },
+        {
+          "texto": "Não vê drone sem rádio nem de fibra óptica",
+          "quando": "O limite é simples"
+        }
+      ],
+      "marcos": [
+        "escuta os sinais",
+        "pode dizer a marca",
+        "e do piloto"
+      ],
+      "narracao": "O sensor de radiofrequência, ou [RF|érre éfe], escuta os sinais de controle, telemetria e vídeo. É passivo: não emite nada. Quando capta o sinal, pode dizer a marca, o modelo e a posição do drone e do piloto. É a única família que chega ao operador. O limite é simples: drone em voo pré-programado, com o rádio desligado, não emite nada. E drone guiado por fibra óptica também não."
+    },
+    {
+      "id": "2-3-remote-id",
+      "tipo": "esquema",
+      "desenho": "remoteid",
+      "rotulo": "Método 2 de 5",
+      "titulo": "Remote ID",
+      "itens": [
+        {
+          "texto": "Identificação que o próprio drone transmite",
+          "quando": "é uma identificação"
+        },
+        {
+          "texto": "Regra nos Estados Unidos",
+          "quando": "É regra nos"
+        },
+        {
+          "texto": "Receptor barato",
+          "quando": "O receptor é barato"
+        },
+        {
+          "texto": "Só vê quem transmite, e transmite certo",
+          "quando": "Mas ele só vê"
+        }
+      ],
+      "marcos": [
+        "número de série",
+        "Drone montado",
+        "E no Brasil"
+      ],
+      "narracao": "[Remote ID|rimôut ai dí] é uma identificação que o próprio drone transmite: número de série, posição, altitude e a posição da estação de controle. É regra nos Estados Unidos. O receptor é barato. Mas ele só vê quem transmite, e quem transmite certo. Drone montado ou modificado muitas vezes não transmite nada. E no Brasil o [RBAC-E 100|érre bác é cem] não exige [Remote ID|rimôut ai dí]. Não presuma que o drone ao seu lado é identificável."
+    },
+    {
+      "id": "2-4-radar",
+      "tipo": "esquema",
+      "desenho": "radar",
+      "rotulo": "Método 3 de 5",
+      "titulo": "Radar",
+      "itens": [
+        {
+          "texto": "Emite ondas e mede o que volta",
+          "quando": "emite ondas de rádio"
+        },
+        {
+          "texto": "Vê até drone que não emite sinal",
+          "quando": "inclusive de drone"
+        },
+        {
+          "texto": "Não diz qual drone nem onde está o piloto",
+          "quando": "Em troca"
+        },
+        {
+          "texto": "Aves e prédios: alarme falso",
+          "quando": "E na cidade"
+        }
+      ],
+      "marcos": [
+        "Acompanha tamanho",
+        "aves e prédios",
+        "micro-Doppler"
+      ],
+      "narracao": "O radar emite ondas de rádio e mede o que volta. Acompanha tamanho, velocidade e trajeto, inclusive de drone que não emite sinal nenhum. Em troca, não diz qual drone é nem onde está o piloto. E na cidade, aves e prédios geram alarme falso. Os sistemas atuais usam inteligência artificial para ler o [micro-Doppler|micro dópler], que é a assinatura das hélices girando, e separar drone de pássaro."
+    },
+    {
+      "id": "2-5-cameras-microfones",
+      "tipo": "esquema",
+      "desenho": "sensores",
+      "rotulo": "Métodos 4 e 5 de 5",
+      "titulo": "Câmeras e microfones",
+      "itens": [
+        {
+          "texto": "EO/IR: confirma e grava",
+          "quando": "dá a confirmação visual"
+        },
+        {
+          "texto": "Precisa de visada; sofre com neblina, chuva e fumaça",
+          "quando": "Precisa de visada"
+        },
+        {
+          "texto": "Acústico: ouve motores e hélices",
+          "quando": "ouve a assinatura"
+        },
+        {
+          "texto": "No ruído da cidade, perde o drone",
+          "quando": "No ruído de cidade"
+        }
+      ],
+      "marcos": [
+        "A câmera eletro-óptica",
+        "O sensor acústico"
+      ],
+      "narracao": "A câmera eletro-óptica e infravermelha, [EO/IR|é ó, í érre], dá a confirmação visual e grava o que o drone faz. Precisa de visada, tem alcance curto e sofre com neblina, chuva e fumaça. Em geral é apontada por outro sensor. O sensor acústico ouve a assinatura dos motores e das hélices. É barato e útil em área pequena e silenciosa. No ruído de cidade, estádio ou indústria, perde o drone."
+    },
+    {
+      "id": "2-6-comparativo",
+      "tipo": "tabela",
+      "espera": 9,
+      "titulo": "Os cinco métodos lado a lado",
+      "colunas": [
+        "Método",
+        "Como funciona",
+        "Onde é forte",
+        "Onde falha"
+      ],
+      "linhas": [
+        {
+          "celulas": [
+            "Detecção por RF",
+            "Escuta controle, telemetria e vídeo",
+            "Marca, modelo, posição do drone e do piloto",
+            "Drone sem emissão de rádio"
+          ]
+        },
+        {
+          "celulas": [
+            "Remote ID",
+            "Capta a identificação transmitida",
+            "Barato; série e posição",
+            "Só vê quem transmite corretamente"
+          ]
+        },
+        {
+          "celulas": [
+            "Radar",
+            "Emite ondas e mede o retorno",
+            "Trajeto e velocidade, mesmo sem sinal",
+            "Não identifica nem acha o piloto; alarme falso"
+          ]
+        },
+        {
+          "celulas": [
+            "Câmeras EO/IR",
+            "Imagem visível e térmica",
+            "Confirmação visual e gravação",
+            "Visada, alcance curto, clima"
+          ]
+        },
+        {
+          "celulas": [
+            "Acústico",
+            "Ouve motores e hélices",
+            "Barato; área pequena e silenciosa",
+            "Alcance curto; ruído urbano"
+          ]
+        }
+      ],
+      "narracao": "Por isso os sistemas sérios trabalham com fusão de sensores. O [RF|érre éfe] acha, o radar acompanha, a câmera confirma. Um software cruza tudo e entrega uma trilha só."
+    },
+    {
+      "id": "2-7-alerta",
+      "tipo": "quadros",
+      "titulo": "Alerta não é verdade",
+      "quadros": [
+        {
+          "titulo": "Acerto",
+          "texto": "Há drone e o sensor avisa",
+          "tom": "bom",
+          "quando": "Todo sensor erra"
+        },
+        {
+          "titulo": "Falso positivo",
+          "texto": "Alarme sem drone: ave, roteador, câmera de ré",
+          "tom": "ruim",
+          "quando": "O falso positivo"
+        },
+        {
+          "titulo": "Falso negativo",
+          "texto": "O drone que passa sem alerta",
+          "tom": "ruim",
+          "quando": "O falso negativo"
+        },
+        {
+          "titulo": "Silêncio útil",
+          "texto": "Não há drone e o sensor fica quieto",
+          "tom": "bom",
+          "quando": "Os dois se combatem"
+        }
+      ],
+      "narracao": "Todo sensor erra de dois jeitos. O falso positivo é o alarme sem drone: ave, roteador, câmera de ré. Cansa a equipe e faz o alerta real ser ignorado. O falso negativo é o drone que passa sem alerta. É o erro que custa a ocorrência. Os dois se combatem com teste em campo, não com catálogo. E lembre: detectar não é identificar, e identificar não é saber a intenção."
+    },
+    {
+      "id": "3-1-familias",
+      "tipo": "quadros",
+      "titulo": "Mitigar: impedir que o drone cumpra a missão",
+      "quadros": [
+        {
+          "titulo": "Soft kill",
+          "texto": "Impede a missão sem destruir: rádio, navegação ou protocolo",
+          "quando": "impede a missão sem"
+        },
+        {
+          "titulo": "Hard kill",
+          "texto": "Incapacita ou destrói a aeronave",
+          "tom": "ruim",
+          "quando": "incapacita ou destrói"
+        },
+        {
+          "titulo": "Proteção passiva",
+          "texto": "Redes, coberturas e barreiras: protegem quem está embaixo",
+          "tom": "bom",
+          "quando": "E existe a proteção passiva"
+        }
+      ],
+      "narracao": "Mitigar é impedir que o drone cumpra a missão. Há dois caminhos. O [soft kill|sóft quil] impede a missão sem ter a destruição física como objetivo: mexe no rádio, na navegação ou no protocolo. O [hard kill|rárd quil] incapacita ou destrói a aeronave. E existe a proteção passiva: redes, coberturas e barreiras, que não fazem nada contra o drone, mas protegem quem está embaixo."
+    },
+    {
+      "id": "3-2-jamming",
+      "tipo": "esquema",
+      "desenho": "jammer",
+      "rotulo": "Soft kill",
+      "titulo": "Jamming, o bloqueador",
+      "itens": [
+        {
+          "texto": "Eleva o ruído até o drone perder o enlace",
+          "quando": "emite energia de rádio"
+        },
+        {
+          "texto": "O que vem depois não é escolha de quem bloqueia",
+          "quando": "O que acontece depois"
+        },
+        {
+          "texto": "Sem efeito em drone autônomo ou de fibra óptica",
+          "quando": "não funciona contra"
+        },
+        {
+          "texto": "Risco colateral alto",
+          "quando": "E tem risco"
+        }
+      ],
+      "marcos": [
+        "emite energia de rádio",
+        "pousar, pairar",
+        "o mesmo ruído"
+      ],
+      "narracao": "O [jammer|djâmer], ou bloqueador, emite energia de rádio para elevar o ruído até o drone perder o enlace de controle, de vídeo ou a navegação por satélite. O que acontece depois não é escolha de quem bloqueia. Depende do que o drone foi programado para fazer na perda de sinal: pousar, pairar ou voltar para casa. O [jammer|djâmer] não funciona contra drone autônomo nem contra drone de fibra óptica, porque não há rádio para bloquear. E tem risco colateral alto: o mesmo ruído atinge rádio, celular, [GPS|gê pê ésse] e o próprio drone policial."
+    },
+    {
+      "id": "3-3-spoofing",
+      "tipo": "esquema",
+      "desenho": "spoofing",
+      "rotulo": "Soft kill",
+      "titulo": "Spoofing, o engano",
+      "itens": [
+        {
+          "texto": "Não bloqueia: engana",
+          "quando": "não bloqueia"
+        },
+        {
+          "texto": "Coordenadas e horário falsos",
+          "quando": "coordenadas e horário"
+        },
+        {
+          "texto": "O drone acredita estar em outro lugar e desvia",
+          "quando": "O drone acredita"
+        },
+        {
+          "texto": "Receptores mais novos detectam a mentira",
+          "quando": "Receptores mais novos"
+        }
+      ],
+      "marcos": [
+        "Ele substitui"
+      ],
+      "narracao": "O [spoofing|ispúfin] não bloqueia: engana. Ele substitui a informação do satélite por coordenadas e horário falsos. O drone acredita que está em outro lugar e desvia. Receptores mais novos, que cruzam várias constelações de satélites com os sensores de bordo, detectam a mentira."
+    },
+    {
+      "id": "3-4-tomada",
+      "tipo": "esquema",
+      "desenho": "tomada",
+      "rotulo": "Soft kill",
+      "titulo": "Tomada de controle",
+      "itens": [
+        {
+          "texto": "Explora o protocolo digital do drone",
+          "quando": "explora o protocolo"
+        },
+        {
+          "texto": "A mais cirúrgica: afeta só o alvo",
+          "quando": "É a mais cirúrgica"
+        },
+        {
+          "texto": "Entrega o drone inteiro para a perícia",
+          "quando": "entrega o drone inteiro"
+        },
+        {
+          "texto": "Só nos protocolos conhecidos; firmware novo fecha a porta",
+          "quando": "O limite é"
+        }
+      ],
+      "marcos": [
+        "explora o protocolo",
+        "conduzir a aeronave",
+        "entrega o drone inteiro"
+      ],
+      "narracao": "A tomada de controle, ou [cyber takeover|sáiber teiquôver], explora o protocolo digital do drone para injetar comandos e conduzir a aeronave a um pouso. É a mais cirúrgica das três: afeta só o alvo e entrega o drone inteiro, com os registros e o vídeo preservados para a perícia. O limite é que só funciona nos protocolos que o sistema conhece, e uma atualização de [firmware|fârm-uér] do fabricante pode fechar a porta."
+    },
+    {
+      "id": "3-5-hard-kill",
+      "tipo": "esquema",
+      "desenho": "rede",
+      "rotulo": "Hard kill",
+      "titulo": "Redes, interceptadores e munição",
+      "itens": [
+        {
+          "texto": "Em área urbana, o mais usado é a captura",
+          "quando": "o caminho mais usado"
+        },
+        {
+          "texto": "Também: munição ou colisão",
+          "quando": "Há também a"
+        },
+        {
+          "texto": "Funciona contra drone autônomo",
+          "quando": "funciona contra drone autônomo"
+        },
+        {
+          "texto": "Destroços e carga caem; a prova chega em pedaços",
+          "quando": "O preço é outro"
+        }
+      ],
+      "marcos": [
+        "redes lançadas",
+        "o que sobe, cai"
+      ],
+      "narracao": "No [hard kill|rárd quil], o caminho mais usado em área urbana é a captura: redes lançadas do solo ou por um drone interceptador, que persegue e captura o alvo no ar. Há também a destruição por munição ou por colisão. O [hard kill|rárd quil] funciona contra drone autônomo, o que o [soft kill|sóft quil] não faz. O preço é outro: o que sobe, cai. Os destroços, e a carga, caem sobre alguém. E a prova chega em pedaços."
+    },
+    {
+      "id": "3-6-comparativo",
+      "tipo": "tabela",
+      "espera": 8,
+      "titulo": "Soft kill x hard kill",
+      "colunas": [
+        "Critério",
+        "Soft kill",
+        "Hard kill"
+      ],
+      "linhas": [
+        {
+          "celulas": [
+            "Onde atua",
+            "Enlace, protocolo ou navegação",
+            "Estrutura ou eletrônica embarcada"
+          ]
+        },
+        {
+          "celulas": [
+            "Contra drone autônomo",
+            "Sem efeito",
+            "Eficaz"
+          ]
+        },
+        {
+          "celulas": [
+            "Reversibilidade",
+            "Alta: cessa com a emissão",
+            "Nenhuma: o alvo é perdido"
+          ]
+        },
+        {
+          "celulas": [
+            "Prova",
+            "Drone íntegro, com registros",
+            "Destroços"
+          ]
+        },
+        {
+          "celulas": [
+            "Risco colateral",
+            "Espectro: rádio, celular, GPS",
+            "Queda de destroços sobre terceiros"
+          ]
+        }
+      ],
+      "narracao": "Guarde a frase: o [soft kill|sóft quil] atua sobre a decisão da aeronave; o [hard kill|rárd quil], sobre a estrutura. Nenhum dos dois é limpo. Um suja o espectro, o outro suja o chão."
+    },
+    {
+      "id": "3-7-enxame",
+      "tipo": "esquema",
+      "desenho": "enxame",
+      "rotulo": "O problema",
+      "titulo": "Enxame",
+      "itens": [
+        {
+          "texto": "Satura o sensor, o operador e a munição",
+          "quando": "saturam o sensor"
+        },
+        {
+          "texto": "Parte do grupo pode ser isca",
+          "quando": "Parte do grupo"
+        },
+        {
+          "texto": "Em malha: se um cai, os outros se reorganizam",
+          "quando": "conversam em malha"
+        },
+        {
+          "texto": "É preciso arma de efeito de área",
+          "quando": "É preciso arma"
+        }
+      ],
+      "marcos": [
+        "saturam o sensor",
+        "Parte do grupo",
+        "conversam em malha"
+      ],
+      "narracao": "Tudo isso fica mais difícil com enxame. Dezenas de drones ao mesmo tempo saturam o sensor, sobrecarregam o operador e esgotam a munição. Parte do grupo pode ser isca, enviada só para expor onde está a defesa. E enxames modernos conversam em malha, sem controle central: se um cai, os outros se reorganizam. Contra isso, engajar um alvo por vez não basta. É preciso arma de efeito de área. É aqui que entra a energia dirigida."
+    },
+    {
+      "id": "4-1-energia-dirigida",
+      "tipo": "linhagem",
+      "titulo": "Energia dirigida (DEW)",
+      "nos": [
+        {
+          "id": "dew",
+          "nome": "Energia dirigida",
+          "sub": "Directed Energy Weapons",
+          "quando": "Energia dirigida é"
+        },
+        {
+          "id": "hel",
+          "nome": "HEL",
+          "sub": "Laser de alta energia: luz",
+          "pai": "dew",
+          "quando": "laser de alta energia"
+        },
+        {
+          "id": "hpm",
+          "nome": "HPM",
+          "sub": "Micro-ondas de alta potência",
+          "pai": "dew",
+          "quando": "micro-ondas de alta potência"
+        }
+      ],
+      "narracao": "Energia dirigida é a família das armas que não disparam projétil: disparam energia. São dois ramos. O [HEL|agá é éle], laser de alta energia, usa luz. O [HPM|agá pê ême], micro-ondas de alta potência, usa ondas eletromagnéticas. As duas atacam o corpo do drone, não o rádio. Por isso funcionam também contra o drone autônomo e o de fibra óptica, que escapam do [jammer|djâmer]."
+    },
+    {
+      "id": "4-2-laser",
+      "tipo": "esquema",
+      "desenho": "laser",
+      "rotulo": "HEL",
+      "titulo": "O laser",
+      "itens": [
+        {
+          "texto": "Concentra energia em um ponto até a estrutura falhar",
+          "quando": "concentra energia"
+        },
+        {
+          "texto": "Custo por disparo muito menor que o de um míssil",
+          "quando": "A vantagem é"
+        },
+        {
+          "texto": "Um alvo de cada vez, com rastreio preciso",
+          "quando": "O feixe precisa"
+        },
+        {
+          "texto": "Perde força em chuva, neblina, fumaça e poeira",
+          "quando": "Perde força"
+        },
+        {
+          "texto": "Energia e resfriamento limitam a cadência",
+          "quando": "E a geração"
+        }
+      ],
+      "marcos": [
+        "concentra energia",
+        "Perde força",
+        "limitam a cadência"
+      ],
+      "narracao": "O laser concentra energia em um ponto do drone até a estrutura falhar: derrete um braço, queima um motor, cega a câmera. A vantagem é o custo por disparo, muito menor que o de um míssil, e a munição que não acaba enquanto houver eletricidade. Os limites são físicos. O feixe precisa ficar parado sobre o mesmo ponto por um tempo, o que exige rastreio preciso. Ele engaja um alvo de cada vez. Perde força em chuva, neblina, fumaça e poeira. E a geração de energia e o resfriamento limitam a cadência."
+    },
+    {
+      "id": "4-3-laser-2026",
+      "tipo": "linha",
+      "ano": 2026,
+      "titulo": "O laser em 2026",
+      "eventos": [
+        {
+          "ano": "Julho",
+          "texto": "Exército dos EUA confirma que negocia o programa E-HEL",
+          "quando": "Em julho"
+        },
+        {
+          "ano": "20 a 35 kW",
+          "texto": "Faixa de potência do sistema associado",
+          "quando": "O sistema associado"
+        },
+        {
+          "ano": "Novembro",
+          "texto": "Pentágono escolhe 7 sistemas entre 13 propostas",
+          "quando": "Em novembro"
+        },
+        {
+          "ano": "Dezembro",
+          "texto": "Tiro real em Utah; bom desempenho pode virar pedido de compra",
+          "quando": "marcada para meados"
+        }
+      ],
+      "narracao": "Em [2026|dois mil e vinte e seis], o laser saiu do laboratório. Em julho, o Exército dos Estados Unidos confirmou que negocia um programa permanente de laser antidrone, o [E-HEL|í agá é éle]. O sistema associado à negociação é escalável de cerca de [20|vinte] a mais de [35|trinta e cinco] quilowatts. Em novembro, o Pentágono escolheu sete sistemas, entre treze propostas, para uma competição de tiro real em [Utah|Iutá], marcada para meados de dezembro. Um deles é um laser montado em drone. A regra do concurso diz muito: quem tiver bom desempenho pode receber pedido de compra na hora."
+    },
+    {
+      "id": "4-4-hpm",
+      "tipo": "esquema",
+      "desenho": "hpm",
+      "rotulo": "HPM",
+      "titulo": "A micro-onda de alta potência",
+      "itens": [
+        {
+          "texto": "Pulsos que travam ou queimam a eletrônica",
+          "quando": "Ele emite pulsos"
+        },
+        {
+          "texto": "Em vez de um feixe fino, um cone largo",
+          "quando": "em vez de um feixe"
+        },
+        {
+          "texto": "A resposta natural ao enxame",
+          "quando": "a resposta natural"
+        },
+        {
+          "texto": "O cone não escolhe; o alcance é curto",
+          "quando": "o cone não escolhe"
+        }
+      ],
+      "marcos": [
+        "um cone largo",
+        "Tudo o que estiver",
+        "o cone não escolhe"
+      ],
+      "narracao": "O [HPM|agá pê ême] é o que muita gente chama de pulso eletromagnético. Ele emite pulsos de micro-ondas que induzem tensões dentro dos circuitos do drone e travam ou queimam a eletrônica. A diferença para o laser é o formato: em vez de um feixe fino, um cone largo. Tudo o que estiver dentro do cone é atingido. É por isso que o [HPM|agá pê ême] é a resposta natural ao enxame. O limite é o mesmo motivo: o cone não escolhe. Qualquer eletrônica na direção do disparo pode ser afetada, e o alcance é curto."
+    },
+    {
+      "id": "4-5-hpm-2026",
+      "tipo": "cartao",
+      "ano": 2026,
+      "rotulo": "Dado do fabricante",
+      "titulo": "O HPM em 2026",
+      "destaque": "49 drones",
+      "itens": [
+        {
+          "texto": "Agosto: Fuzileiros Navais dos EUA contratam por US$ 11 milhões",
+          "quando": "os Fuzileiros Navais"
+        },
+        {
+          "texto": "Montado em veículo; entrega no início de 2027",
+          "quando": "com entrega"
+        },
+        {
+          "texto": "49 drones com um pulso: sem teste independente",
+          "quando": "O fabricante afirma"
+        },
+        {
+          "texto": "Melhor para pontos fixos ou formações em movimento",
+          "quando": "serve melhor"
+        }
+      ],
+      "narracao": "Em agosto de [2026|dois mil e vinte e seis], os Fuzileiros Navais dos Estados Unidos contrataram, por [11|onze] milhões de dólares, um sistema de micro-ondas montado em veículo, com entrega prevista para o início de [2027|dois mil e vinte e sete]. O fabricante afirma ter derrubado [49|quarenta e nove] drones com um único pulso em demonstração. É dado do fabricante, não de teste independente. E o próprio presidente da empresa disse que nenhum sistema é solução para tudo: o [HPM|agá pê ême] serve melhor para defender pontos fixos ou formações em movimento."
+    },
+    {
+      "id": "4-6-lado-a-lado",
+      "tipo": "tabela",
+      "espera": 9,
+      "titulo": "Laser e micro-onda lado a lado",
+      "colunas": [
+        "Critério",
+        "Laser (HEL)",
+        "Micro-ondas (HPM)"
+      ],
+      "linhas": [
+        {
+          "celulas": [
+            "O que emite",
+            "Feixe de luz concentrado",
+            "Pulsos de micro-ondas em cone"
+          ]
+        },
+        {
+          "celulas": [
+            "Efeito no drone",
+            "Dano térmico na estrutura",
+            "Falha da eletrônica"
+          ]
+        },
+        {
+          "celulas": [
+            "Alvos por disparo",
+            "Um",
+            "Vários, dentro do cone"
+          ]
+        },
+        {
+          "celulas": [
+            "Melhor uso",
+            "Alvo isolado, com precisão",
+            "Enxame"
+          ]
+        },
+        {
+          "celulas": [
+            "Limite principal",
+            "Clima, tempo sobre o alvo, energia",
+            "Não seleciona alvos; alcance curto"
+          ]
+        },
+        {
+          "celulas": [
+            "Risco colateral",
+            "O que estiver na linha do feixe",
+            "Eletrônica de terceiros no cone"
+          ]
+        }
+      ],
+      "narracao": "Para a polícia, o recado é de expectativa. Hoje, laser e micro-onda são equipamento militar, pensado para base e campo aberto. Em área urbana, um feixe que passa do alvo e um cone que atinge o que estiver atrás são problemas sérios. Conhecer a tecnologia serve para fazer a pergunta certa ao fornecedor, não para esperar por ela na viatura."
+    },
+    {
+      "id": "5-1-olheiro",
+      "tipo": "esquema",
+      "desenho": "termico",
+      "rotulo": "Reduzir a exposição",
+      "titulo": "O que o olheiro aéreo enxerga",
+      "itens": [
+        {
+          "texto": "De dia: forma, cor e movimento",
+          "quando": "De dia"
+        },
+        {
+          "texto": "À noite: calor de corpo, motor e escapamento",
+          "quando": "À noite"
+        },
+        {
+          "texto": "Sombra não esconde; laje, parede e telhado, sim",
+          "quando": "Sombra não esconde"
+        },
+        {
+          "texto": "Limites: bateria, visada e enlace de rádio",
+          "quando": "E o drone tem limites"
+        }
+      ],
+      "marcos": [
+        "De dia",
+        "À noite",
+        "O que esconde"
+      ],
+      "narracao": "Antes de se esconder, entenda o que ele vê. De dia, a câmera comum com zoom enxerga forma, cor e, acima de tudo, movimento. À noite, a câmera térmica enxerga calor: corpo, motor quente, escapamento. Sombra não esconde do térmico. O que esconde é o que bloqueia o calor: laje, parede, telhado, copa fechada de árvore. Vidro também barra o térmico. E o drone tem limites: a bateria dura algumas dezenas de minutos, e o piloto precisa de visada e de enlace de rádio."
+    },
+    {
+      "id": "5-2-sendo-visto",
+      "tipo": "cartao",
+      "rotulo": "A primeira medida é mental",
+      "titulo": "Parta do princípio de que está sendo visto",
+      "itens": [
+        {
+          "texto": "Planeje como se houvesse um drone no ar",
+          "quando": "planeje como se"
+        },
+        {
+          "texto": "Briefing em local coberto, não no pátio",
+          "quando": "em local coberto"
+        },
+        {
+          "texto": "Viaturas e equipamento fora da vista de cima",
+          "quando": "Viaturas e equipamento"
+        },
+        {
+          "texto": "Um policial só para vigiar o céu e ouvir",
+          "quando": "E um policial"
+        }
+      ],
+      "narracao": "A primeira medida é mental. Em área conflagrada, planeje como se houvesse um drone no ar. O olheiro aéreo aparece na saída da base, na troca de turno e no ponto de reunião. Por isso: [briefing|brífin] em local coberto, não no pátio. Viaturas e equipamento fora da vista de cima até a hora de sair. E um policial designado só para vigiar o céu e ouvir. Drone baixo faz barulho."
+    },
+    {
+      "id": "5-3-rota-coberta",
+      "tipo": "esquema",
+      "desenho": "rota",
+      "rotulo": "Reduzir a exposição",
+      "titulo": "Cobertura por cima e rota coberta",
+      "itens": [
+        {
+          "texto": "Vale a cobertura por cima, não a lateral",
+          "quando": "o que vale é"
+        },
+        {
+          "texto": "Escolha a rota pela sombra aérea",
+          "quando": "Escolha a rota"
+        },
+        {
+          "texto": "Evite laje, praça, quadra e cruzamento largo",
+          "quando": "Evite laje"
+        },
+        {
+          "texto": "Drone apareceu: pare embaixo de cobertura",
+          "quando": "Se o drone aparecer"
+        }
+      ],
+      "marcos": [
+        "o que vale é",
+        "Escolha a rota"
+      ],
+      "narracao": "Contra o drone, o que vale é a cobertura por cima, não a lateral. Escolha a rota pela sombra aérea: marquise, beco coberto, galeria, copa de árvore. Evite laje, praça, quadra e cruzamento largo. Se o drone aparecer, pare embaixo de cobertura. Parado e coberto, você some. Correndo em área aberta, você é o ponto mais fácil de acompanhar."
+    },
+    {
+      "id": "5-4-dispersar",
+      "tipo": "esquema",
+      "desenho": "dispersar",
+      "rotulo": "Reduzir a exposição",
+      "titulo": "Dispersar e reduzir assinatura",
+      "itens": [
+        {
+          "texto": "Grupo e comboio contam quantos são e para onde vão",
+          "quando": "Grupo parado"
+        },
+        {
+          "texto": "Espace a equipe",
+          "quando": "Espace a equipe"
+        },
+        {
+          "texto": "À noite, apague o que brilha",
+          "quando": "apague o que brilha"
+        },
+        {
+          "texto": "Motor ligado é um farol para o térmico",
+          "quando": "motor ligado"
+        }
+      ],
+      "marcos": [
+        "Espace a equipe",
+        "À noite"
+      ],
+      "narracao": "Grupo parado e viaturas em comboio contam ao observador quantos são e para onde vão. Espaçe a equipe e não se reúna em área aberta. À noite, apague o que brilha: lanterna, tela de celular, luz interna da viatura. Cubra o que reflete. E lembre que motor ligado é um farol para o térmico."
+    },
+    {
+      "id": "5-5-rotina",
+      "tipo": "comparacao",
+      "titulo": "Quebrar a rotina",
+      "esquerda": {
+        "titulo": "O que o crime mapeia",
+        "tom": "ruim",
+        "itens": [
+          {
+            "texto": "Mesmo horário de saída",
+            "quando": "Mesmo horário"
+          },
+          {
+            "texto": "Mesma rota",
+            "quando": "mesma rota"
+          },
+          {
+            "texto": "Mesmo ponto de reunião",
+            "quando": "mesmo ponto"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "O que fazer",
+        "tom": "bom",
+        "itens": [
+          {
+            "texto": "Varie horário, itinerário e local de concentração",
+            "quando": "Varie horário"
+          },
+          {
+            "texto": "Drone reaparece no mesmo momento? Registre",
+            "quando": "Se o drone reaparece"
+          },
+          {
+            "texto": "O padrão aponta para quem pilota",
+            "quando": "Esse padrão"
+          }
+        ]
+      },
+      "narracao": "O drone não precisa ver tudo. Precisa ver o que se repete. Mesmo horário de saída, mesma rota, mesmo ponto de reunião: isso é o que o crime mapeia. Varie horário, itinerário e local de concentração. Se o drone reaparece sempre no mesmo momento, registre. Esse padrão também aponta para quem está pilotando."
+    },
+    {
+      "id": "5-6-piloto-policial",
+      "tipo": "cartao",
+      "rotulo": "Reduzir a exposição",
+      "titulo": "O piloto policial também é visto",
+      "itens": [
+        {
+          "texto": "Rádio, celular e drone próprio deixam assinatura",
+          "quando": "também deixam assinatura"
+        },
+        {
+          "texto": "O sinal pode mostrar onde está o piloto",
+          "quando": "O sinal do drone"
+        },
+        {
+          "texto": "Decole de posição coberta, afastada da equipe",
+          "quando": "Decole de posição"
+        },
+        {
+          "texto": "Não fique no mesmo ponto a operação inteira",
+          "quando": "não permaneça"
+        }
+      ],
+      "narracao": "O seu rádio, o seu celular e o seu próprio drone também deixam assinatura. O sinal do drone policial pode mostrar ao adversário onde está o piloto. Decole de posição coberta, afastada da equipe, e não permaneça no mesmo ponto durante toda a operação."
+    },
+    {
+      "id": "5-7-operador",
+      "tipo": "esquema",
+      "desenho": "visada",
+      "rotulo": "A melhor forma de não ser visto",
+      "titulo": "Achar o operador",
+      "itens": [
+        {
+          "texto": "Esconder-se compra tempo",
+          "quando": "compra tempo"
+        },
+        {
+          "texto": "Ele precisa de visada: laje, janela alta, carro parado",
+          "quando": "Ele precisa de visada"
+        },
+        {
+          "texto": "Observe, comunique e registre",
+          "quando": "Observe, comunique"
+        },
+        {
+          "texto": "Não atirar no drone; não ligar bloqueador sem anuência",
+          "quando": "não atirar no drone"
+        }
+      ],
+      "marcos": [
+        "Ele precisa de visada",
+        "achar o operador"
+      ],
+      "narracao": "Esconder-se compra tempo. O que encerra a vigilância é achar o operador. Ele precisa de visada: laje, janela alta, carro parado. Observe, comunique e registre. E o que não fazer continua valendo: não atirar no drone e não ligar bloqueador sem anuência."
+    },
+    {
+      "id": "6-1-quem-manda",
+      "tipo": "quadros",
+      "titulo": "Quem manda em quê",
+      "quadros": [
+        {
+          "titulo": "Anatel",
+          "texto": "Espectro. Resolução 760, de 2023: bloqueadores de sinais",
+          "quando": "A Anatel cuida"
+        },
+        {
+          "titulo": "DECEA",
+          "texto": "Acesso ao espaço aéreo",
+          "quando": "O DECEA cuida"
+        },
+        {
+          "titulo": "ANAC",
+          "texto": "Cadastro, certificação e fiscalização do voo civil",
+          "quando": "A ANAC cuida"
+        }
+      ],
+      "narracao": "Três órgãos dividem o assunto. A Anatel cuida do espectro: a Resolução [760|setecentos e sessenta], de [2023|dois mil e vinte e três], trata dos bloqueadores de sinais. O [DECEA|decéa] cuida do acesso ao espaço aéreo. A [ANAC|anác] cuida de cadastro, certificação e fiscalização do voo civil. Bloqueador exige órgão elegível, equipamento homologado e área anuída. Capacidade não significa autorização."
+    },
+    {
+      "id": "6-2-cinco-acoes",
+      "tipo": "etapas",
+      "rotulo": "Sem equipamento e sem ordem",
+      "titulo": "Cinco ações que o policial ainda tem",
+      "etapas": [
+        {
+          "nome": "Observar",
+          "texto": "Quantos, altura, direção, algo preso embaixo",
+          "quando": "Observar: quantos"
+        },
+        {
+          "nome": "Proteger",
+          "texto": "Cobertura acima da cabeça, dispersar",
+          "quando": "Proteger: cobertura"
+        },
+        {
+          "nome": "Comunicar",
+          "texto": "Formato padrão, em menos de 40 segundos",
+          "quando": "Comunicar: no formato"
+        },
+        {
+          "nome": "Localizar",
+          "texto": "O operador precisa de visada",
+          "quando": "Localizar o operador"
+        },
+        {
+          "nome": "Registrar",
+          "texto": "Filmar, anotar hora e posição",
+          "quando": "Registrar: filmar"
+        }
+      ],
+      "narracao": "E quando não há sensor, nem bloqueador, nem ordem? O policial ainda tem cinco ações. Observar: quantos, altura, direção, se há algo preso embaixo. Proteger: cobertura acima da cabeça, dispersar. Comunicar: no formato padrão, em menos de [40|quarenta] segundos. Localizar o operador: ele precisa de visada. Registrar: filmar e anotar hora e posição. O que não fazer: atirar, tentar derrubar por conta própria, ligar bloqueador sem anuência, mexer em drone caído."
+    },
+    {
+      "id": "6-3-fechamento",
+      "tipo": "etapas",
+      "ultimaVermelha": true,
+      "rotulo": "Entenda C-UAS",
+      "titulo": "Neutralizar é a última camada, não a primeira",
+      "etapas": [
+        {
+          "nome": "Detectar",
+          "quando": "Volte à primeira cena"
+        },
+        {
+          "nome": "Rastrear",
+          "quando": "O drone continua"
+        },
+        {
+          "nome": "Identificar",
+          "quando": "detectar não é identificar"
+        },
+        {
+          "nome": "Decidir",
+          "quando": "quem bloqueia não escolhe"
+        },
+        {
+          "nome": "Mitigar",
+          "quando": "Neutralizar é a última"
+        }
+      ],
+      "narracao": "Volte à primeira cena. O drone continua parado sobre a equipe. Agora você sabe que detectar não é identificar, que nenhum sensor basta sozinho, que quem bloqueia não escolhe o que o drone faz depois, e que laser e micro-onda existem, mas não resolvem a sua rua hoje. Neutralizar é a última camada, não a primeira. O melhor resultado é o drone nem chegar."
+    }
+  ]
+}

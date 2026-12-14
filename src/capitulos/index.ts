@@ -24,6 +24,9 @@ import capitulo11 from "./capitulo-11.json";
 import audio11 from "./capitulo-11.audio.json";
 import capitulo12 from "./capitulo-12.json";
 import audio12 from "./capitulo-12.audio.json";
+// 101: vídeo avulso "Entenda C-UAS" (não entra em "npm run juntar": sai em out/entenda-c-uas.mp4).
+import capitulo101 from "./capitulo-101.json";
+import audio101 from "./capitulo-101.audio.json";
 
 // Para cada capítulo novo: importar o .json e o .audio.json e somar à lista.
 // O .audio.json é criado por "npm run narrar -- N"; antes disso o vídeo usa
@@ -41,4 +44,5 @@ export const capitulos: PropsCapitulo[] = [
   { capitulo: capitulo10 as Capitulo, audio: audio10 as AudioCapitulo },
   { capitulo: capitulo11 as Capitulo, audio: audio11 as AudioCapitulo },
   { capitulo: capitulo12 as Capitulo, audio: audio12 as AudioCapitulo },
+  { capitulo: capitulo101 as Capitulo, audio: audio101 as AudioCapitulo },
 ];

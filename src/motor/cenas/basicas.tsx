@@ -30,14 +30,14 @@ import {
   textoDoItem,
 } from "../tempo";
 
-const area: React.CSSProperties = {
+export const area: React.CSSProperties = {
   left: MARGEM,
   top: TOPO,
   width: LARGURA - MARGEM * 2,
   height: BASE_CONTEUDO - TOPO,
 };
 
-const Rotulo: React.FC<{ children: React.ReactNode; cor?: string }> = ({
+export const Rotulo: React.FC<{ children: React.ReactNode; cor?: string }> = ({
   children,
   cor = COR.dourado,
 }) => (
@@ -55,7 +55,7 @@ const Rotulo: React.FC<{ children: React.ReactNode; cor?: string }> = ({
   </div>
 );
 
-const TituloCena: React.FC<{
+export const TituloCena: React.FC<{
   children: React.ReactNode;
   ritmo: Ritmo;
   tamanho?: number;
@@ -79,7 +79,7 @@ const TituloCena: React.FC<{
   );
 };
 
-const Lista: React.FC<{
+export const Lista: React.FC<{
   itens: Item[];
   ritmo: Ritmo;
   cor?: string;
@@ -136,7 +136,7 @@ export const Titulo: React.FC<{ cena: CenaTitulo; ritmo: Ritmo }> = ({
   return (
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
       <div style={{ opacity: surgir(ritmo, 0) }}>
-        <Rotulo>Capítulo {cena.numero}</Rotulo>
+        <Rotulo>{cena.rotulo ?? `Capítulo ${cena.numero}`}</Rotulo>
       </div>
       <div
         style={{

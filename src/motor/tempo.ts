@@ -14,9 +14,13 @@ export const palavrasDaCena = (
   cena: Cena,
   audio: AudioCapitulo,
 ): Palavra[] => {
+  // "espera": segundos de silêncio antes da fala; as palavras andam junto.
+  const espera = cena.espera ?? 0;
   const gravado = audio[cena.id];
   if (gravado) {
-    return gravado.palavras;
+    return espera
+      ? gravado.palavras.map((w) => ({ p: w.p, i: w.i + espera, f: w.f + espera }))
+      : gravado.palavras;
   }
   if (!cena.narracao) {
     return [];
@@ -26,15 +30,15 @@ export const palavrasDaCena = (
     .filter(Boolean)
     .map((p, n) => ({
       p,
-      i: n / PALAVRAS_POR_SEGUNDO,
-      f: (n + 1) / PALAVRAS_POR_SEGUNDO,
+      i: espera + n / PALAVRAS_POR_SEGUNDO,
+      f: espera + (n + 1) / PALAVRAS_POR_SEGUNDO,
     }));
 };
 
 export const segundosDaCena = (cena: Cena, audio: AudioCapitulo) => {
   const gravado = audio[cena.id];
   if (gravado) {
-    return gravado.duracao + PAUSA;
+    return (cena.espera ?? 0) + gravado.duracao + PAUSA;
   }
   const palavras = palavrasDaCena(cena, audio);
   if (palavras.length > 0) {
