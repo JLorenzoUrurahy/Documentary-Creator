@@ -37,7 +37,8 @@
     "O próprio roteiro avisa: o bloco 5 não foi conferido contra fontes novas; revisar com a experiência operacional da COANT antes de usar.",
     "Cena 2.7: os textos dos quadros \"Acerto\" (há drone e o sensor avisa) e \"Silêncio útil\" (não há drone e o sensor fica quieto) são meus; o roteiro só dá os nomes.",
     "Tabelas (2.6, 3.6 e 4.6): a tela mostra a tabela em silêncio por 8 a 9 segundos antes da fala, para dar tempo de ler.",
-    "Os desenhos são esquemas feitos em código, não imagens reais de equipamento. O vídeo usa a mesma voz e o mesmo visual do documentário de jiu-jitsu."
+    "Os desenhos são esquemas feitos em código, não imagens reais de equipamento. O vídeo usa a mesma voz e o mesmo visual do documentário de jiu-jitsu.",
+    "Imagens de fundo (6 cenas): fotos de domínio público das Forças Armadas dos EUA, da Wikimedia Commons, com crédito na tela. A da cena \"O laser em 2026\" mostra o DE M-SHORAD, um programa anterior, não o E-HEL."
   ],
   "cenas": [
     {
@@ -114,7 +115,8 @@
           "quando": "Mitigar vem"
         }
       ],
-      "narracao": "[C-UAS|cê uás] quer dizer contra-sistemas de aeronaves não tripuladas. É o conjunto de capacidades para detectar, acompanhar, identificar e, quando autorizado, lidar com um drone que gera risco. Repare na ordem. Detectar é saber que existe algo no ar. Rastrear é acompanhar para onde vai. Identificar é saber o que é e, se possível, onde está o piloto. Decidir é da cadeia de comando. Mitigar vem por último."
+      "narracao": "[C-UAS|cê uás] quer dizer contra-sistemas de aeronaves não tripuladas. É o conjunto de capacidades para detectar, acompanhar, identificar e, quando autorizado, lidar com um drone que gera risco. Repare na ordem. Detectar é saber que existe algo no ar. Rastrear é acompanhar para onde vai. Identificar é saber o que é e, se possível, onde está o piloto. Decidir é da cadeia de comando. Mitigar vem por último.",
+      "fundo": "Security team conducts counter sUAS training (8335966).jpg"
     },
     {
       "id": "1-3-mapa",
@@ -138,7 +140,8 @@
           "quando": "E, no fim"
         }
       ],
-      "narracao": "Vamos por partes. Primeiro, os métodos de detecção: como se enxerga um drone. Depois, os métodos de mitigação: como se interrompe a missão dele. E, no fim, o que há de mais novo no mercado: o laser e o pulso de micro-ondas. Uma regra vale para tudo o que vem a seguir: nenhuma tecnologia resolve sozinha."
+      "narracao": "Vamos por partes. Primeiro, os métodos de detecção: como se enxerga um drone. Depois, os métodos de mitigação: como se interrompe a missão dele. E, no fim, o que há de mais novo no mercado: o laser e o pulso de micro-ondas. Uma regra vale para tudo o que vem a seguir: nenhuma tecnologia resolve sozinha.",
+      "fundo": "U S Army tests new anti-drone tech in Project Flytrap (9090350).jpg"
     },
     {
       "id": "2-1-elementos",
@@ -396,7 +399,8 @@
           "quando": "E existe a proteção passiva"
         }
       ],
-      "narracao": "Mitigar é impedir que o drone cumpra a missão. Há dois caminhos. O [soft kill|sóft quil] impede a missão sem ter a destruição física como objetivo: mexe no rádio, na navegação ou no protocolo. O [hard kill|rárd quil] incapacita ou destrói a aeronave. E existe a proteção passiva: redes, coberturas e barreiras, que não fazem nada contra o drone, mas protegem quem está embaixo."
+      "narracao": "Mitigar é impedir que o drone cumpra a missão. Há dois caminhos. O [soft kill|sóft quil] impede a missão sem ter a destruição física como objetivo: mexe no rádio, na navegação ou no protocolo. O [hard kill|rárd quil] incapacita ou destrói a aeronave. E existe a proteção passiva: redes, coberturas e barreiras, que não fazem nada contra o drone, mas protegem quem está embaixo.",
+      "fundo": "Eighth Army Soldier uses a Drone Defender.jpg"
     },
     {
       "id": "3-2-jamming",
@@ -625,7 +629,8 @@
           "quando": "micro-ondas de alta potência"
         }
       ],
-      "narracao": "Energia dirigida é a família das armas que não disparam projétil: disparam energia. São dois ramos. O [HEL|agá é éle], laser de alta energia, usa luz. O [HPM|agá pê ême], micro-ondas de alta potência, usa ondas eletromagnéticas. As duas atacam o corpo do drone, não o rádio. Por isso funcionam também contra o drone autônomo e o de fibra óptica, que escapam do [jammer|djâmer]."
+      "narracao": "Energia dirigida é a família das armas que não disparam projétil: disparam energia. São dois ramos. O [HEL|agá é éle], laser de alta energia, usa luz. O [HPM|agá pê ême], micro-ondas de alta potência, usa ondas eletromagnéticas. As duas atacam o corpo do drone, não o rádio. Por isso funcionam também contra o drone autônomo e o de fibra óptica, que escapam do [jammer|djâmer].",
+      "fundo": "HEL MD at WSMR HELSTF.jpg"
     },
     {
       "id": "4-2-laser",
@@ -689,7 +694,8 @@
           "quando": "marcada para meados"
         }
       ],
-      "narracao": "Em [2026|dois mil e vinte e seis], o laser saiu do laboratório. Em julho, o Exército dos Estados Unidos confirmou que negocia um programa permanente de laser antidrone, o [E-HEL|í agá é éle]. O sistema associado à negociação é escalável de cerca de [20|vinte] a mais de [35|trinta e cinco] quilowatts. Em novembro, o Pentágono escolheu sete sistemas, entre treze propostas, para uma competição de tiro real em [Utah|Iutá], marcada para meados de dezembro. Um deles é um laser montado em drone. A regra do concurso diz muito: quem tiver bom desempenho pode receber pedido de compra na hora."
+      "narracao": "Em [2026|dois mil e vinte e seis], o laser saiu do laboratório. Em julho, o Exército dos Estados Unidos confirmou que negocia um programa permanente de laser antidrone, o [E-HEL|í agá é éle]. O sistema associado à negociação é escalável de cerca de [20|vinte] a mais de [35|trinta e cinco] quilowatts. Em novembro, o Pentágono escolheu sete sistemas, entre treze propostas, para uma competição de tiro real em [Utah|Iutá], marcada para meados de dezembro. Um deles é um laser montado em drone. A regra do concurso diz muito: quem tiver bom desempenho pode receber pedido de compra na hora.",
+      "fundo": "Stryker DE M-SHORAD.jpg"
     },
     {
       "id": "4-4-hpm",
@@ -859,7 +865,8 @@
           "quando": "E um policial"
         }
       ],
-      "narracao": "A primeira medida é mental. Em área conflagrada, planeje como se houvesse um drone no ar. O olheiro aéreo aparece na saída da base, na troca de turno e no ponto de reunião. Por isso: [briefing|brífin] em local coberto, não no pátio. Viaturas e equipamento fora da vista de cima até a hora de sair. E um policial designado só para vigiar o céu e ouvir. Drone baixo faz barulho."
+      "narracao": "A primeira medida é mental. Em área conflagrada, planeje como se houvesse um drone no ar. O olheiro aéreo aparece na saída da base, na troca de turno e no ponto de reunião. Por isso: [briefing|brífin] em local coberto, não no pátio. Viaturas e equipamento fora da vista de cima até a hora de sair. E um policial designado só para vigiar o céu e ouvir. Drone baixo faz barulho.",
+      "fundo": "U S Soldiers launch drones for C-UAS testing during Project Flytrap (9105590).jpg"
     },
     {
       "id": "5-3-rota-coberta",
