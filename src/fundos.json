@@ -1214,5 +1214,77 @@
   "licenca": "CC0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Flying_a_drone_at_dusk_in_the_city_(Unsplash).jpg",
   "emPe": false
+ },
+ "gerada: revisao-abertura": {
+  "arquivo": "geradas/revisao-abertura.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "gerada por IA (GPT Image)",
+  "emPe": false,
+  "cor": true
+ },
+ "gerada: revisao-legislacao": {
+  "arquivo": "geradas/revisao-legislacao.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "gerada por IA (GPT Image)",
+  "emPe": false,
+  "cor": true
+ },
+ "gerada: revisao-seguranca": {
+  "arquivo": "geradas/revisao-seguranca.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "gerada por IA (GPT Image)",
+  "emPe": false,
+  "cor": true
+ },
+ "gerada: revisao-prevoo": {
+  "arquivo": "geradas/revisao-prevoo.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "gerada por IA (GPT Image)",
+  "emPe": false,
+  "cor": true
+ },
+ "gerada: revisao-cuas": {
+  "arquivo": "geradas/revisao-cuas.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "gerada por IA (GPT Image)",
+  "emPe": false,
+  "cor": true
+ },
+ "gerada: revisao-bancada": {
+  "arquivo": "geradas/revisao-bancada.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "gerada por IA (GPT Image)",
+  "emPe": false,
+  "cor": true
+ },
+ "gerada: revisao-tatico": {
+  "arquivo": "geradas/revisao-tatico.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "gerada por IA (GPT Image)",
+  "emPe": false,
+  "cor": true
+ },
+ "gerada: revisao-encerramento": {
+  "arquivo": "geradas/revisao-encerramento.jpg",
+  "autor": "",
+  "licenca": "",
+  "pagina": "",
+  "credito": "gerada por IA (GPT Image)",
+  "emPe": false,
+  "cor": true
  }
 }

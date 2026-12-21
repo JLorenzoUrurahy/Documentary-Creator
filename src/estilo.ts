@@ -73,6 +73,26 @@ const TEMAS: Record<string, typeof PADRAO> = {
     titulo: "Space Grotesk",
     escala: 0.8,
   },
+  // Grafite/azul-marinho com ciano; âmbar só em alerta.
+  revisao: {
+    cor: {
+      fundo: "#0D131F",
+      painel: "#162033",
+      borda: "#243349",
+      terra: "#162033",
+      terraBorda: "#4F6B8A",
+      texto: "#EAF2F8",
+      suave: "#8A9BB0",
+      vermelho: "#22D3EE",
+      dourado: "#22D3EE",
+      azul: "#4F86C6",
+      verde: "#5fae7a",
+      alerta: "#F2A93B",
+      fundoRgb: "13,19,31",
+    },
+    titulo: "Space Grotesk",
+    escala: 0.8,
+  },
 };
 
 export const aplicarTema = (nome?: string) => {

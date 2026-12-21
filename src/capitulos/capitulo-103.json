@@ -1,0 +1,505 @@
+{
+  "numero": 103,
+  "semNumero": true,
+  "tema": "revisao",
+  "titulo": "Revisão pré-prova · 1º CFPP-ANT",
+  "subtitulo": "COANT / ACADEPOL",
+  "fontes": [
+    {
+      "titulo": "Roteiro de revisão fornecido pelo usuário (matriz da prova: 40 questões, 20 disciplinas)",
+      "url": ""
+    }
+  ],
+  "conferir": [
+    "Fundos gerados por IA (GPT Image, pelo conector ElevenLabs), com o crédito \"gerada por IA\" na tela. O Higgsfield estava sem créditos.",
+    "Sem logo do curso no encerramento (arquivo não fornecido) e sem música.",
+    "Pronúncias escolhidas: ARO \"áro\", SARPAS \"sárpas\", VLOS \"vê lós\", FPV \"éfe pê vê\", RTH \"érre tê agá\", SARP \"sárp\", RPA, RPS e C2 soletrados, Kp \"cá pê\", POIs \"pê ó ís\", RTMP soletrado, gimbal \"guímbal\", jammers \"djâmers\".",
+    "Cartela \"First-on, last-off\": a ordem liga RC, liga drone, desliga drone, desliga RC vem da indicação visual do roteiro.",
+    "No quadro do SARP, as legendas \"Comando e controle\" (C2) e \"Parte do sistema\" (piloto) são apoio visual; a locução só lista os quatro elementos."
+  ],
+  "cenas": [
+    {
+      "id": "01a-abertura",
+      "tipo": "capa",
+      "sobra": 1,
+      "fundo": "gerada: revisao-abertura",
+      "titulo": "Revisão pré-prova",
+      "destaque": "1º CFPP-ANT",
+      "subtitulo": "COANT / ACADEPOL",
+      "quandoSubtitulo": "A prova cobre",
+      "meta": "40 QUESTÕES • 20 DISCIPLINAS • 100% DO CONTEÚDO",
+      "narracao": "Bem-vindos à revisão final do [1º|Primeiro] Curso de Formação de Piloto Policial de Aeronave Não Tripulada. A prova cobre [100%|cem por cento] das [20|vinte] disciplinas em [40|quarenta] questões."
+    },
+    {
+      "id": "01b-mapa",
+      "tipo": "esquema",
+      "sobra": 1,
+      "rotulo": "Mapa da prova",
+      "titulo": "Comece pelos quatro pilares",
+      "desenho": "prioridades",
+      "itens": [
+        {
+          "texto": "Legislação",
+          "quando": "Legislação"
+        },
+        {
+          "texto": "Segurança de voo",
+          "quando": "Segurança de Voo"
+        },
+        {
+          "texto": "Pré-voo",
+          "quando": "Pré-voo"
+        },
+        {
+          "texto": "Contra-drone",
+          "quando": "Contra-Drone"
+        }
+      ],
+      "marcos": [
+        "Para otimizar",
+        "representam 45%"
+      ],
+      "rodape": "Juntos: 45% de toda a avaliação.",
+      "rodapeQuando": "representam 45%",
+      "narracao": "Para otimizar seu estudo, começamos pelos quatro pilares que, juntos, representam [45%|quarenta e cinco por cento] de toda a avaliação: Legislação, Segurança de Voo, Pré-voo e Contra-Drone."
+    },
+    {
+      "id": "02a-aro",
+      "tipo": "lista",
+      "fundo": "gerada: revisao-legislacao",
+      "rotulo": "Prioridade máxima · 12,5% da prova",
+      "titulo": "Legislação aplicada",
+      "itens": [
+        {
+          "texto": "ARO: três situações obrigatórias",
+          "destaque": "ARO",
+          "quando": "a Avaliação de Risco Operacional"
+        },
+        {
+          "texto": "Presença de pessoas não anuentes",
+          "quando": "presença de pessoas"
+        },
+        {
+          "texto": "Perda de enlace",
+          "quando": "perda de enlace"
+        },
+        {
+          "texto": "Tráfego aéreo local",
+          "quando": "tráfego aéreo local"
+        }
+      ],
+      "narracao": "Em Legislação Aplicada, atenção máxima a cinco pontos-chave. Primeiro, a Avaliação de Risco Operacional ([ARO|áro]) deve contemplar obrigatoriamente três situações: presença de pessoas não anuentes, perda de enlace e tráfego aéreo local."
+    },
+    {
+      "id": "02b-vias",
+      "tipo": "quadros",
+      "titulo": "Quem cuida de quê",
+      "quadros": [
+        {
+          "titulo": "DECEA · SARPAS",
+          "texto": "Acesso ao espaço aéreo",
+          "quando": "gerido pelo DECEA"
+        },
+        {
+          "titulo": "ANAC",
+          "texto": "Requisitos operacionais",
+          "quando": "requisitos operacionais"
+        },
+        {
+          "titulo": "RBAC 100 · categoria específica",
+          "texto": "Duas vias: cenário padrão publicado pela ANAC ou autorização operacional baseada em avaliação de risco",
+          "quando": "Na categoria específica"
+        }
+      ],
+      "narracao": "Segundo, lembre-se da diferença entre acesso ao espaço aéreo — gerido pelo [DECEA|decéa] via [SARPAS|sárpas] — e requisitos operacionais da [ANAC|anác]. Na categoria específica do [RBAC 100|érre bác cem], há duas vias: cumprir um cenário padrão publicado pela [ANAC|anác] ou obter autorização operacional baseada em avaliação de risco."
+    },
+    {
+      "id": "02c-fpv",
+      "tipo": "lista",
+      "fundo": "gerada: revisao-legislacao",
+      "rotulo": "Legislação aplicada",
+      "titulo": "FPV e acrobacias",
+      "itens": [
+        {
+          "texto": "Óculos FPV: só é VLOS com observador em contato visual direto com o drone",
+          "destaque": "VLOS",
+          "quando": "Em voos com óculos"
+        },
+        {
+          "texto": "Acrobacias e voo baixo fora das zonas permitidas: abuso na prática da aviação",
+          "destaque": "abuso na prática da aviação",
+          "quando": "Por fim"
+        }
+      ],
+      "narracao": "Em voos com óculos [FPV|éfe pê vê], o voo só se caracteriza como [VLOS|vê lós] se houver um observador mantendo contato visual direto com o drone. Por fim, acrobacias e voos baixos fora das zonas permitidas configuram abuso na prática da aviação."
+    },
+    {
+      "id": "03a-ambiente",
+      "tipo": "lista",
+      "fundo": "gerada: revisao-seguranca",
+      "rotulo": "Prioridade máxima · 12,5% da prova",
+      "titulo": "Segurança de voo",
+      "itens": [
+        {
+          "texto": "Torres de telefonia, estações de rádio e alta tensão: interferência eletromagnética",
+          "destaque": "interferência eletromagnética",
+          "quando": "Torres de telefonia"
+        },
+        {
+          "texto": "RTH: sensores anticolisão podem não detectar fios e cabos",
+          "destaque": "fios e cabos",
+          "quando": "No retorno automático"
+        }
+      ],
+      "narracao": "Na mesma faixa de peso, Segurança de Voo exige atenção redobrada ao ambiente e à aeronave. Torres de telefonia, estações de rádio e linhas de alta tensão causam interferências eletromagnéticas. No retorno automático ([RTH|érre tê agá]), lembre-se de que sensores anticolisão têm limitações e podem não detectar fios e cabos."
+    },
+    {
+      "id": "03b-aeronave",
+      "tipo": "tabela",
+      "titulo": "Segurança de voo: a aeronave",
+      "colunas": [
+        "Situação",
+        "O que lembrar"
+      ],
+      "linhas": [
+        {
+          "celulas": [
+            "Pouso em local escuro",
+            "Câmera infravermelha (IR) como recurso auxiliar"
+          ],
+          "quando": "Para pousos em locais escuros"
+        },
+        {
+          "celulas": [
+            "Autonomia",
+            "Não confie só na estimativa do aplicativo: ambiente e estado da bateria"
+          ],
+          "quando": "Na gestão de autonomia"
+        },
+        {
+          "celulas": [
+            "Pré-voo dos motores",
+            "Inspeção tátil e visual: atritos, ruídos ou materiais estranhos"
+          ],
+          "quando": "E no pré-voo dos motores"
+        }
+      ],
+      "narracao": "Para pousos em locais escuros, nos equipamentos estudados, a câmera infravermelha ([IR|í érre]) é o recurso auxiliar indicado. Na gestão de autonomia, nunca confie apenas na estimativa do aplicativo: considere as condições ambientais e o estado da bateria. E no pré-voo dos motores, faça a inspeção tátil e visual buscando atritos, ruídos ou materiais estranhos."
+    },
+    {
+      "id": "04a-inspecao",
+      "tipo": "lista",
+      "marca": "check",
+      "fundo": "gerada: revisao-prevoo",
+      "rotulo": "Prioridade alta · 10% da prova",
+      "titulo": "Pré-voo e checklist",
+      "itens": [
+        {
+          "texto": "Chassi, braços, antenas e trem de pouso",
+          "quando": "Verifique a integridade"
+        },
+        {
+          "texto": "Sensores limpos",
+          "quando": "todos os sensores"
+        },
+        {
+          "texto": "Elastômeros do gimbal íntegros",
+          "quando": "os elastômeros"
+        },
+        {
+          "texto": "Trava do gimbal: retirar antes da decolagem",
+          "destaque": "retirar antes da decolagem",
+          "quando": "a trava do gimbal"
+        }
+      ],
+      "narracao": "Nos Procedimentos de Pré-voo e Checklist, a inspeção física sistemática evita falhas críticas. Verifique a integridade estrutural do chassi, braços, antenas e trem de pouso. Garanta que todos os sensores estejam limpos, os elastômeros do [gimbal|guímbal] íntegros e, regra de ouro: a trava do [gimbal|guímbal] protege no transporte, mas deve ser retirada antes da decolagem."
+    },
+    {
+      "id": "04b-montagem",
+      "tipo": "lista",
+      "marca": "check",
+      "fundo": "gerada: revisao-prevoo",
+      "rotulo": "Pré-voo e checklist",
+      "titulo": "Na montagem",
+      "itens": [
+        {
+          "texto": "Hélices identificadas conforme o motor",
+          "quando": "a identificação correta"
+        },
+        {
+          "texto": "Bateria travada",
+          "quando": "o travamento da bateria"
+        },
+        {
+          "texto": "Janelas de conexão fechadas",
+          "quando": "o fechamento das janelas"
+        }
+      ],
+      "narracao": "Na montagem, confira a identificação correta das hélices conforme o motor, o travamento da bateria e o fechamento das janelas de conexão."
+    },
+    {
+      "id": "04c-firston",
+      "tipo": "etapas",
+      "sobra": 1,
+      "rotulo": "Rádio-controle: liga primeiro, desliga por último",
+      "titulo": "First-on, last-off",
+      "etapas": [
+        {
+          "nome": "Liga RC",
+          "texto": "Primeiro a ligar",
+          "quando": "o rádio-controle é ligado primeiro"
+        },
+        {
+          "nome": "Liga drone",
+          "texto": "Depois do rádio-controle",
+          "quando": "o rádio-controle é ligado primeiro"
+        },
+        {
+          "nome": "Desliga drone",
+          "texto": "Antes do rádio-controle",
+          "quando": "desligado por último"
+        },
+        {
+          "nome": "Desliga RC",
+          "texto": "Último a desligar",
+          "quando": "desligado por último"
+        }
+      ],
+      "narracao": "E na hora de ligar e desligar, aplique o princípio [First-On, Last-Off|fârst ón, lést óf]: o rádio-controle é ligado primeiro e desligado por último."
+    },
+    {
+      "id": "05-cuas",
+      "tipo": "quadros",
+      "fundo": "gerada: revisao-cuas",
+      "titulo": "Contra-drone (C-UAS) · 10% da prova",
+      "quadros": [
+        {
+          "titulo": "Modelo 4C",
+          "texto": "Classificação dos perfis de operadores",
+          "quando": "a classificação dos perfis"
+        },
+        {
+          "titulo": "Defesa em camadas",
+          "texto": "Papel da camada de validação após um alerta de radar",
+          "quando": "o papel da camada"
+        },
+        {
+          "titulo": "Jammers",
+          "texto": "Efeitos e limitações de previsibilidade dos bloqueadores de sinal",
+          "quando": "os efeitos e as limitações"
+        },
+        {
+          "titulo": "Emprego",
+          "texto": "Critérios legais, de risco e de cadeia de comando",
+          "quando": "e os critérios legais"
+        }
+      ],
+      "narracao": "Fechando o bloco de maior peso, em Consciência Contra-Drone ([C-UAS|cê uás]), revise quatro pilares: a classificação dos perfis de operadores no Modelo [4C|quatro cê]; o papel da camada de validação após um alerta de radar na defesa em camadas; os efeitos e as limitações de previsibilidade no uso de bloqueadores de sinal ([jammers|djâmers]); e os critérios legais, de risco e de cadeia de comando que condicionam o emprego desses equipamentos."
+    },
+    {
+      "id": "06a-sarp",
+      "tipo": "quadros",
+      "titulo": "SARP: não é só o drone",
+      "quadros": [
+        {
+          "titulo": "RPA",
+          "texto": "Aeronave",
+          "quando": "aeronave"
+        },
+        {
+          "titulo": "RPS",
+          "texto": "Estação de pilotagem remota",
+          "quando": "estação de pilotagem remota"
+        },
+        {
+          "titulo": "Enlace C2",
+          "texto": "Comando e controle",
+          "quando": "enlace C2"
+        },
+        {
+          "titulo": "Piloto",
+          "texto": "Parte do sistema",
+          "quando": "e piloto"
+        }
+      ],
+      "rodape": "Perda de enlace (failsafe): RTH, pouso no local ou voo pairado.",
+      "rodapeQuando": "Para perda de enlace",
+      "sobra": 1,
+      "narracao": "Avançando para o bloco intermediário: o [SARP|sárp] não é só o drone — envolve aeronave ([RPA|érre pê á]), estação de pilotagem remota ([RPS|érre pê ésse]), enlace [C2|cê dois] e piloto. Para perda de enlace, revise as ações de [failsafe|fêil-sêif]: [RTH|érre tê agá], pouso no local ou voo pairado."
+    },
+    {
+      "id": "06b-posvoo",
+      "tipo": "lista",
+      "fundo": "gerada: revisao-bancada",
+      "rotulo": "Bloco intermediário",
+      "titulo": "Pós-voo e meteorologia",
+      "itens": [
+        {
+          "texto": "Baterias danificadas: protocolo de armazenamento e descarte",
+          "quando": "dos protocolos de segurança"
+        },
+        {
+          "texto": "Relatório de voo: registros obrigatórios",
+          "quando": "da obrigatoriedade"
+        },
+        {
+          "texto": "Aplicativos são auxiliares: confrontar com fontes oficiais e limites do fabricante",
+          "destaque": "fontes oficiais",
+          "quando": "Em Meteorologia"
+        }
+      ],
+      "narracao": "No pós-voo, lembre-se dos protocolos de segurança para armazenamento e descarte de baterias danificadas e da obrigatoriedade dos registros no relatório de voo. Em Meteorologia, aplicativos são auxiliares e devem ser confrontados com fontes oficiais e limites do fabricante."
+    },
+    {
+      "id": "06c-kp",
+      "tipo": "alerta",
+      "tom": "ambar",
+      "sobra": 1.5,
+      "titulo": "Índice Kp ≥ 5",
+      "texto": "Tempestade geomagnética, não clima local: a precisão do posicionamento por satélite pode ser comprometida.",
+      "quandoTexto": "a partir de",
+      "narracao": "Já o índice [Kp|cá pê] mede tempestades geomagnéticas, não clima local: a partir de [Kp 5|cá pê cinco], a precisão do posicionamento por satélite pode ser comprometida."
+    },
+    {
+      "id": "06d-comunicacao",
+      "tipo": "lista",
+      "rotulo": "Bloco intermediário",
+      "titulo": "Comunicação e mapeamento",
+      "itens": [
+        {
+          "texto": "Fraseologia: MCA 100-16, conforme a ICA 100-40",
+          "destaque": "MCA 100-16",
+          "quando": "a fraseologia segue"
+        },
+        {
+          "texto": "Cotejamento: repetir dados essenciais e corrigir divergências",
+          "destaque": "Cotejamento",
+          "quando": "o cotejamento serve"
+        },
+        {
+          "texto": "POIs: identificação, descrição, fonte, data e fotos",
+          "destaque": "POIs",
+          "quando": "registre POIs"
+        },
+        {
+          "texto": "Ortomosaico: múltiplas fotos sobrepostas, processadas em fotogrametria",
+          "destaque": "Ortomosaico",
+          "quando": "o ortomosaico nasce"
+        }
+      ],
+      "narracao": "Em Comunicação, a fraseologia segue o [MCA 100-16|ême cê á cem dezesseis] conforme a [ICA 100-40|íca cem quarenta], e o cotejamento serve para repetir dados essenciais e corrigir divergências. Por fim, no Mapeamento, registre [POIs|pê ó ís] com identificação, descrição, fonte, data e fotos; e lembre-se de que o ortomosaico nasce do processamento de múltiplas fotos sobrepostas em fotogrametria."
+    },
+    {
+      "id": "07a-historia",
+      "tipo": "lista",
+      "fundo": "gerada: revisao-tatico",
+      "rotulo": "Reta final",
+      "titulo": "História e tecnologia embarcada",
+      "itens": [
+        {
+          "texto": "1898: Nikola Tesla prova o controle remoto de veículos sem conexão física",
+          "destaque": "1898",
+          "quando": "Nikola Tesla"
+        },
+        {
+          "texto": "Alertas de IA são hipóteses auxiliares: exigem validação humana",
+          "destaque": "validação humana",
+          "quando": "alertas de IA"
+        }
+      ],
+      "narracao": "Na reta final, revise os conceitos operacionais e de suporte. Na história, Nikola Tesla em [1898|mil oitocentos e noventa e oito] provou o controle remoto de veículos sem conexão física. Na tecnologia embarcada, alertas de [IA|í á] são hipóteses auxiliares que exigem validação humana."
+    },
+    {
+      "id": "07b-prova",
+      "tipo": "lista",
+      "rotulo": "Reta final",
+      "titulo": "Prova, transmissão e relatório",
+      "itens": [
+        {
+          "texto": "Fins probatórios: arquivo original da aeronave, com metadados",
+          "destaque": "arquivo original",
+          "quando": "Para fins probatórios"
+        },
+        {
+          "texto": "Ao vivo: fluxo RTMP por servidor local (MonaServer) e composição (OBS Studio)",
+          "destaque": "RTMP",
+          "quando": "já para transmissão ao vivo"
+        },
+        {
+          "texto": "Linguagem técnica, clara, objetiva e impessoal",
+          "quando": "use linguagem técnica"
+        },
+        {
+          "texto": "Separe fatos de inferências",
+          "quando": "separando fatos"
+        }
+      ],
+      "narracao": "Para fins probatórios, preserve sempre o arquivo original da aeronave com seus metadados; já para transmissão ao vivo, compreenda o fluxo [RTMP|érre tê ême pê] passando por servidor local (como [MonaServer|Môna Sérver]) e composição (como [OBS Studio|ó bê ésse istúdio]). Na produção de conhecimento, use linguagem técnica, clara, objetiva e impessoal, separando fatos de inferências."
+    },
+    {
+      "id": "07c-diferencie",
+      "tipo": "quadros",
+      "titulo": "Diferencie bem",
+      "quadros": [
+        {
+          "titulo": "Inteligência",
+          "texto": "Produz conhecimento para decisão",
+          "quando": "Inteligência produz"
+        },
+        {
+          "titulo": "Investigação",
+          "texto": "Busca provas",
+          "quando": "Investigação busca"
+        },
+        {
+          "titulo": "Mapeamento",
+          "texto": "Representação espacial do terreno",
+          "quando": "Mapeamento cria"
+        },
+        {
+          "titulo": "Monitoramento",
+          "texto": "Acompanha mudanças no tempo",
+          "quando": "Monitoramento acompanha"
+        }
+      ],
+      "narracao": "Diferencie bem: Inteligência produz conhecimento para decisão, enquanto Investigação busca provas; Mapeamento cria representação espacial do terreno, enquanto Monitoramento acompanha mudanças no tempo."
+    },
+    {
+      "id": "07d-taticas",
+      "tipo": "lista",
+      "fundo": "gerada: revisao-tatico",
+      "rotulo": "Operações",
+      "titulo": "Múltiplas UAS, cobertura e cerco",
+      "itens": [
+        {
+          "texto": "Coordenação centralizada não retira a responsabilidade do piloto pela sua aeronave",
+          "destaque": "responsabilidade do piloto",
+          "quando": "a coordenação centralizada"
+        },
+        {
+          "texto": "Desconflito estratégico: antecipa conflitos ainda no planejamento",
+          "destaque": "planejamento",
+          "quando": "o desconflito estratégico"
+        },
+        {
+          "texto": "Apoio aéreo subsidia a decisão, mas não substitui a avaliação de risco nem a autoridade do comandante no terreno",
+          "destaque": "não substitui",
+          "quando": "o apoio aéreo"
+        }
+      ],
+      "narracao": "Em operações complexas com múltiplas [UAS|uás], a coordenação centralizada não retira a responsabilidade do piloto pela segurança de sua aeronave, e o desconflito estratégico antecipa conflitos ainda no planejamento. E em Cobertura, Cerco e no Anjo da Patrulha: o apoio aéreo subsidia a decisão com consciência situacional, mas nunca substitui a avaliação de risco e a autoridade do comandante no terreno."
+    },
+    {
+      "id": "08-encerramento",
+      "tipo": "encerramento",
+      "sobra": 3,
+      "fundo": "gerada: revisao-encerramento",
+      "titulo": "Revisão concluída",
+      "frase": "Técnica, legislação e consciência situacional.",
+      "palavra": "BOA PROVA!",
+      "quandoPalavra": "excelente prova",
+      "marca": "1º CFPP-ANT · COANT / ACADEPOL",
+      "narracao": "Com esses pontos revisados, você cobre toda a matriz da avaliação. Concentração, atenção aos detalhes de segurança e legislação, e excelente prova!"
+    }
+  ]
+}

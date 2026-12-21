@@ -32,6 +32,41 @@ const Selo: React.FC<{ x: number; y: number; op: number; children: string }> = (
 );
 
 export const DESENHOS_UAS: Record<string, React.FC<Arte>> = {
+  // Blocos de prioridade da prova: os dois primeiros somam 45%.
+  prioridades: ({ p }) => {
+    const blocos: [string, number][] = [
+      ["MÁXIMA", 25],
+      ["ALTA", 20],
+      ["INTERMEDIÁRIA", 30],
+      ["NORMAL", 25],
+    ];
+    return (
+      <g>
+        {blocos.map(([nome, valor], k) => {
+          const y = 70 + k * 130;
+          const forte = k < 2 && p(1) > 0.5;
+          const cor = k < 2 ? COR.dourado : COR.terraBorda;
+          return (
+            <g key={nome} opacity={0.35 + 0.65 * p(0)}>
+              <Tag x={20} y={y} ancora="start" tam={22} cor={forte ? COR.dourado : COR.texto}>{nome}</Tag>
+              <rect x={20} y={y + 16} width={560} height={46} fill={COR.painel} stroke={COR.borda} strokeWidth={2} />
+              <rect x={20} y={y + 16} width={(560 * valor * p(0)) / 30} height={46} fill={cor} opacity={forte || k >= 2 ? 1 : 0.8} />
+              <text x={600} y={y + 54} fontFamily={FONTE_TITULO} fontWeight={700} fontSize={42} fill={forte ? COR.dourado : COR.texto}>
+                {`${Math.round(valor * p(0))}%`}
+              </text>
+            </g>
+          );
+        })}
+        <g opacity={p(1)}>
+          <path d="M716 70 L730 70 L730 262 L716 262" stroke={COR.dourado} strokeWidth={4} fill="none" />
+          <text x={745} y={185} fontFamily={FONTE_TITULO} fontWeight={700} fontSize={40} fill={COR.dourado} transform="rotate(90 745 185)" textAnchor="middle">
+            45%
+          </text>
+        </g>
+      </g>
+    );
+  },
+
   // Um piloto, uma aeronave. Depois: a segunda aeronave é barrada e a troca
   // de piloto pede procedimento.
   umpiloto: ({ q, p, d }) => {

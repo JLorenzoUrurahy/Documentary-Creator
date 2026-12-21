@@ -127,6 +127,8 @@ type CreditoFundo = {
   // Imagem cedida pelo usuário: crédito próprio, sem "Wikimedia Commons".
   credito?: string;
   emPe?: boolean;
+  // Mantém as cores da imagem (ex.: imagem gerada já na paleta do vídeo).
+  cor?: boolean;
 };
 const indiceFundos = fundos as Record<string, CreditoFundo>;
 const SEM_FUNDO: Cena["tipo"][] = ["mapa", "titulo", "perfil", "esquema", "tabela", "abertura", "alerta", "radial", "pergunta"];
@@ -176,7 +178,9 @@ const FundoDaCena: React.FC<{ cena: Cena; duracao: number; indice: number }> = (
             height: "100%",
             objectFit: "cover",
             objectPosition: "50% 25%",
-            filter: "grayscale(1) contrast(1.1) brightness(0.8)",
+            filter: dados.cor
+              ? "brightness(0.9)"
+              : "grayscale(1) contrast(1.1) brightness(0.8)",
             transform: `scale(${zoom}) translateX(${dados.emPe ? 0 : desliza}px)`,
           }}
         />
@@ -513,7 +517,8 @@ const Visor: React.FC<{ coordenadas: boolean }> = ({ coordenadas }) => {
 export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
   // Antes de desenhar qualquer coisa: cores e fonte do tema deste vídeo.
   aplicarTema(capitulo.tema);
-  const tatico = capitulo.tema === "tatico";
+  // Todo tema de vídeo avulso usa a moldura de visor.
+  const tatico = Boolean(capitulo.tema);
   const quadro = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { trechos, total } = useMemo(
