@@ -1,0 +1,751 @@
+{
+  "numero": 102,
+  "semNumero": true,
+  "tema": "tatico",
+  "titulo": "Gestão de Operações Complexas: Múltiplas UAS",
+  "subtitulo": "A complexidade está na coordenação",
+  "fontes": [
+    {
+      "titulo": "Roteiro e apostila \"Gestão de Operações Complexas: Múltiplas UAS\" (CFPP-ANT, dez. 2026), fornecidos pelo usuário",
+      "url": ""
+    }
+  ],
+  "conferir": [
+    "Abertura feita em código, sem o brasão e a assinatura oficial da Polícia Civil/COANT e sem as faixas do Cristo e do Pão de Açúcar: esses arquivos não foram fornecidos.",
+    "Sem música e sem beep de alerta: nenhum arquivo de áudio foi fornecido.",
+    "Pronúncias escolhidas: UAS \"uás\", UA \"u á\", UTM \"u tê ême\", USS \"u ésse ésse\", ECO-UTM \"éco u tê ême\", ICA \"íca\", RBAC \"érre bác\", MCA \"ême cê á\", ANAC \"anác\".",
+    "Cena das zonas UTM: as barras U1 a U4 sobem na ordem em que a narração diz básicas, iniciais, avançadas e integradas, como no roteiro; conferir na ICA 100-48 se a correspondência é essa.",
+    "Quadro operacional: os identificadores UAS-01 a UAS-03 e os estados são ilustrativos; os horários 14:32 e 14:29 vêm do roteiro.",
+    "Quiz, pergunta 2: a linha \"A responsabilidade individual do piloto permanece\" é apoio visual à resposta \"Também não\" do roteiro.",
+    "Os selos \"100.23(b)\" e \"art. 17\" aparecem como no roteiro, sem o nome da norma ao lado."
+  ],
+  "cenas": [
+    {
+      "id": "01-abertura",
+      "tipo": "abertura",
+      "espera": 0.5,
+      "sobra": 1.5,
+      "marca": "COANT SEPOL/RJ",
+      "linhas": [
+        "1º Curso de Formação de Piloto Policial",
+        "de Sistema de Aeronave Não Tripulada (UAS)",
+        "e Anti-Drone (C-UAS)"
+      ],
+      "narracao": "Este é o módulo de Gestão de Operações Complexas com Múltiplas [UAS|uás] do [1º|Primeiro] Curso de Formação de Piloto Policial de Sistema de Aeronave Não Tripulada e Anti-Drone. Ao final, você vai saber como coordenar várias equipes sem perder a segurança de voo."
+    },
+    {
+      "id": "02-capa",
+      "tipo": "capa",
+      "sobra": 1.5,
+      "titulo": "Gestão de operações complexas:",
+      "destaque": "Múltiplas UAS",
+      "subtitulo": "A complexidade está na coordenação.",
+      "quandoSubtitulo": "a complexidade",
+      "meta": "1º CFPP-ANT • COANT / ACADEPOL • DEZ 2026",
+      "narracao": "A ideia central é simples: a complexidade está na coordenação.",
+      "fundo": "Rio de Janeiro at night from above, Rio de Janeiro.jpg"
+    },
+    {
+      "id": "03-objetivos",
+      "tipo": "lista",
+      "marca": "numero",
+      "rotulo": "Objetivos do módulo",
+      "titulo": "Cinco objetivos",
+      "itens": [
+        {
+          "texto": "Diferenciar coordenação de frota de pilotagem simultânea",
+          "destaque": "coordenação",
+          "quando": "Diferenciar"
+        },
+        {
+          "texto": "Entender o acesso ao espaço aéreo e o UTM",
+          "destaque": "UTM",
+          "quando": "Entender"
+        },
+        {
+          "texto": "Organizar responsabilidades e fluxo de informação",
+          "destaque": "responsabilidades",
+          "quando": "Organizar"
+        },
+        {
+          "texto": "Reconhecer riscos que afetam várias equipes ao mesmo tempo",
+          "destaque": "riscos",
+          "quando": "Reconhecer"
+        },
+        {
+          "texto": "Avaliar indicadores e lições aprendidas",
+          "destaque": "indicadores",
+          "quando": "E avaliar"
+        }
+      ],
+      "rodape": "O sucesso não é medido pelo número de aeronaves em voo.",
+      "rodapeQuando": "E avaliar",
+      "sobra": 1,
+      "narracao": "Antes de começar, cinco objetivos guiam o módulo. Diferenciar coordenação de frota de pilotagem simultânea. Entender o acesso ao espaço aéreo e o [UTM|u tê ême]. Organizar responsabilidades e fluxo de informação. Reconhecer riscos que afetam várias equipes ao mesmo tempo. E avaliar indicadores e lições aprendidas."
+    },
+    {
+      "id": "04a-dimensoes",
+      "tipo": "tabela",
+      "titulo": "Cinco dimensões da complexidade",
+      "colunas": [
+        "Dimensão",
+        "De onde vem",
+        "O que gera"
+      ],
+      "linhas": [
+        {
+          "celulas": [
+            "Aeronáutica",
+            "Tráfego tripulado e não tripulado",
+            "Restrições e condições que mudam"
+          ],
+          "quando": "Na parte aeronáutica"
+        },
+        {
+          "celulas": [
+            "Organizacional",
+            "Vários pilotos e centros de decisão",
+            "Disputa de autoridade e informação"
+          ],
+          "quando": "Na organizacional"
+        },
+        {
+          "celulas": [
+            "Tecnológica",
+            "Plataformas, enlaces e relógios diferentes",
+            "Dados incompatíveis e falhas comuns"
+          ],
+          "quando": "Na tecnológica"
+        },
+        {
+          "celulas": [
+            "Humana",
+            "Demanda concorrente, fadiga e carga mental",
+            "Atraso e omissão"
+          ],
+          "quando": "Na humana"
+        },
+        {
+          "celulas": [
+            "Ambiental",
+            "Clima, visibilidade e obstáculos",
+            "Risco que muda durante a atividade"
+          ],
+          "quando": "Na ambiental"
+        }
+      ],
+      "narracao": "Complexidade não é só quantidade. Ela vem da soma de cinco dimensões. Na parte aeronáutica, há tráfego tripulado e não tripulado, restrições e condições que mudam. Na organizacional, vários pilotos e centros de decisão disputam autoridade e informação. Na tecnológica, plataformas, enlaces e relógios diferentes geram dados incompatíveis e falhas comuns. Na humana, demanda concorrente, fadiga e carga mental produzem atraso e omissão. Na ambiental, clima, visibilidade e obstáculos mudam o risco durante a atividade."
+    },
+    {
+      "id": "04b-alerta",
+      "tipo": "alerta",
+      "sobra": 3.5,
+      "titulo": "Frota não é enxame",
+      "texto": "Um sistema de gestão não autoriza um piloto a controlar mais de uma UA por vez.",
+      "narracao": "E atenção: frota não é enxame."
+    },
+    {
+      "id": "05a-normas",
+      "tipo": "tabela",
+      "titulo": "Base normativa",
+      "colunas": [
+        "Norma",
+        "Trata de"
+      ],
+      "linhas": [
+        {
+          "celulas": [
+            "ICA 100-40",
+            "Condições de acesso e coordenação"
+          ],
+          "quando": "A ICA 100-40"
+        },
+        {
+          "celulas": [
+            "ICA 100-48",
+            "UTM em zonas designadas"
+          ],
+          "quando": "A ICA 100-48"
+        },
+        {
+          "celulas": [
+            "RBAC 100",
+            "Operação civil, responsabilidade do piloto e pré-voo"
+          ],
+          "quando": "O RBAC 100"
+        },
+        {
+          "celulas": [
+            "Resolução 806 (ANAC)",
+            "Aeronaves de até 250 gramas e aeromodelos"
+          ],
+          "quando": "A Resolução 806"
+        },
+        {
+          "celulas": [
+            "MCA 100-16",
+            "Fraseologia padronizada"
+          ],
+          "quando": "E a MCA 100-16"
+        }
+      ],
+      "narracao": "O acesso ao espaço aéreo e a conformidade do equipamento são tratados por autoridades diferentes. A [ICA 100-40|íca cem quarenta] trata das condições de acesso e coordenação. A [ICA 100-48|íca cem quarenta e oito] trata do [UTM|u tê ême] em zonas designadas. O [RBAC 100|érre bác cem] define a operação civil, a responsabilidade do piloto e o pré-voo. A Resolução [806|oitocentos e seis] da [ANAC|anác] cobre aeronaves de até [250|duzentos e cinquenta] gramas e aeromodelos. E a [MCA 100-16|ême cê á cem dezesseis] padroniza a fraseologia."
+    },
+    {
+      "id": "05b-regra",
+      "tipo": "esquema",
+      "sobra": 6.5,
+      "rotulo": "Para memorizar",
+      "titulo": "Um piloto, uma aeronave",
+      "desenho": "umpiloto",
+      "marcos": [
+        "Mas há uma regra",
+        "um piloto",
+        "uma aeronave"
+      ],
+      "rodape": "A ICA 100-40 não é autorização irrestrita.",
+      "narracao": "Mas há uma regra que você precisa memorizar: um piloto, uma aeronave."
+    },
+    {
+      "id": "06-comando",
+      "tipo": "radial",
+      "centro": "Operação conjunta",
+      "quandoFinal": "Nenhum desses papéis",
+      "papeis": [
+        {
+          "nome": "Gestor",
+          "texto": "Responde pela governança",
+          "quando": "O gestor"
+        },
+        {
+          "nome": "Coordenação",
+          "texto": "Organiza o quadro comum e encaminha mudanças",
+          "quando": "A coordenação"
+        },
+        {
+          "nome": "Piloto em comando",
+          "texto": "Conduz a aeronave e pode interromper o voo",
+          "quando": "O piloto em comando",
+          "principal": true
+        },
+        {
+          "nome": "Observador",
+          "texto": "Apoia a segurança",
+          "quando": "O observador"
+        },
+        {
+          "nome": "Apoio técnico",
+          "texto": "Cuida da logística sem interferir no comando",
+          "quando": "O apoio técnico"
+        },
+        {
+          "nome": "Representante de segurança",
+          "texto": "Acompanha os perigos",
+          "quando": "o representante de segurança"
+        }
+      ],
+      "rodape": "Alertas devem ser acolhidos independentemente da hierarquia.",
+      "rodapeQuando": "Nenhum desses papéis",
+      "sobra": 1.5,
+      "narracao": "Uma operação conjunta precisa de papéis claros. O gestor responde pela governança. A coordenação organiza o quadro comum e encaminha mudanças. O piloto em comando conduz a aeronave e pode interromper o voo. O observador apoia a segurança. O apoio técnico cuida da logística sem interferir no comando. E o representante de segurança acompanha os perigos. Nenhum desses papéis retira a autoridade final do piloto."
+    },
+    {
+      "id": "07a-passos",
+      "tipo": "etapas",
+      "rotulo": "Planejamento baseado em risco",
+      "titulo": "Quatro passos",
+      "etapas": [
+        {
+          "nome": "Definir",
+          "texto": "Finalidade e requisitos",
+          "quando": "Definir"
+        },
+        {
+          "nome": "Avaliar",
+          "texto": "Perigos e condições",
+          "quando": "Avaliar"
+        },
+        {
+          "nome": "Validar",
+          "texto": "Controles e autorização",
+          "quando": "Validar"
+        },
+        {
+          "nome": "Revisar",
+          "texto": "Mudanças antes de decidir",
+          "quando": "Revisar"
+        }
+      ],
+      "narracao": "Planejamento segue quatro passos. Definir finalidade e requisitos. Avaliar perigos e condições. Validar controles e autorização. Revisar mudanças antes de decidir."
+    },
+    {
+      "id": "07b-conjunto",
+      "tipo": "esquema",
+      "sobra": 1.5,
+      "rotulo": "Perigos que atingem todos",
+      "titulo": "A operação como um todo",
+      "desenho": "rotas",
+      "itens": [
+        "Perda de comunicação coletiva",
+        "Dados divergentes",
+        "Falha comum de infraestrutura",
+        "Mudança de condições"
+      ],
+      "marcos": [
+        "O ponto mais importante",
+        "se uma falha afetar"
+      ],
+      "rodape": "Pergunta de controle: o plano continua seguro?",
+      "rodapeQuando": "o plano continua seguro",
+      "rodapeAlerta": true,
+      "narracao": "O ponto mais importante é avaliar a operação como um todo. Voos que parecem aceitáveis sozinhos podem gerar risco novo quando voam juntos. Então faça sempre a pergunta de controle: se uma falha afetar várias equipes ao mesmo tempo, o plano continua seguro?"
+    },
+    {
+      "id": "08a-utm",
+      "tipo": "quadros",
+      "titulo": "UTM: mais que um mapa de aeronaves",
+      "quadros": [
+        {
+          "titulo": "Zona UTM",
+          "texto": "Espaço onde o serviço é prestado",
+          "quando": "A zona UTM"
+        },
+        {
+          "titulo": "USS",
+          "texto": "Provedor autorizado",
+          "quando": "O USS"
+        },
+        {
+          "titulo": "ECO-UTM",
+          "texto": "Compartilha as informações",
+          "quando": "O ECO-UTM"
+        },
+        {
+          "titulo": "Desconflito",
+          "texto": "Estratégico: no planejamento. Tático: em tempo real, onde estiver previsto.",
+          "quando": "O desconflito estratégico"
+        }
+      ],
+      "narracao": "O [UTM|u tê ême] não é só um mapa de aeronaves. Ele envolve serviços, responsabilidades e integração de dados. A zona [UTM|u tê ême] é o espaço onde o serviço é prestado. O [USS|u ésse ésse] é o provedor autorizado. O [ECO-UTM|éco u tê ême] compartilha as informações. O desconflito estratégico acontece no planejamento. O tático, em tempo real, onde estiver previsto."
+    },
+    {
+      "id": "08b-zonas",
+      "tipo": "esquema",
+      "sobra": 1.5,
+      "rotulo": "ICA 100-48",
+      "titulo": "Zonas UTM",
+      "desenho": "zonas",
+      "itens": [
+        {
+          "texto": "Básicas, iniciais, avançadas e integradas",
+          "quando": "zonas básicas"
+        },
+        {
+          "texto": "Painel de frota não é acesso autorizado ao espaço aéreo",
+          "quando": "um painel de frota"
+        }
+      ],
+      "marcos": [
+        "zonas básicas",
+        "iniciais",
+        "avançadas",
+        "integradas"
+      ],
+      "rodape": "Painel não substitui autorização, ATS ou responsabilidade do piloto.",
+      "rodapeQuando": "não substitui",
+      "rodapeAlerta": true,
+      "narracao": "A [ICA 100-48|íca cem quarenta e oito] prevê zonas básicas, iniciais, avançadas e integradas. E lembre: um painel de frota não substitui o acesso autorizado ao espaço aéreo."
+    },
+    {
+      "id": "09-quadro",
+      "tipo": "esquema",
+      "sobra": 1,
+      "rotulo": "Todos leem o dado da mesma forma",
+      "titulo": "Quadro operacional compartilhado",
+      "desenho": "quadro",
+      "itens": [
+        {
+          "texto": "Identidade, estado, horário, condição e conformidade",
+          "quando": "identidade"
+        },
+        {
+          "texto": "Dado ausente é desconhecido, nunca presumido",
+          "quando": "Informação ausente"
+        },
+        {
+          "texto": "Telemetria, fonia e vídeo são sistemas diferentes",
+          "quando": "telemetria"
+        }
+      ],
+      "marcos": [
+        "identidade",
+        "Informação ausente",
+        "telemetria, fonia e vídeo",
+        "A perda de vídeo",
+        "Consciência situacional"
+      ],
+      "rodape": "Consciência situacional não é certeza absoluta.",
+      "rodapeQuando": "Consciência situacional",
+      "narracao": "Na operação conjunta, todos precisam entender o dado da mesma forma. Cada aeronave no quadro deve ter identidade, estado, horário da atualização, condição de segurança e conformidade. Informação ausente é tratada como desconhecida, nunca presumida. E lembre que telemetria, fonia e vídeo são sistemas diferentes. A perda de vídeo não prova que o comando também caiu. Consciência situacional não é certeza absoluta."
+    },
+    {
+      "id": "10a-recursos",
+      "tipo": "lista",
+      "marca": "check",
+      "rotulo": "Disponibilidade e logística",
+      "titulo": "O que está apto a voar",
+      "itens": [
+        {
+          "texto": "Aeronaves",
+          "quando": "aeronaves"
+        },
+        {
+          "texto": "Sensores",
+          "quando": "sensores"
+        },
+        {
+          "texto": "Baterias",
+          "quando": "baterias"
+        },
+        {
+          "texto": "Tripulações",
+          "quando": "tripulações"
+        },
+        {
+          "texto": "Comunicação",
+          "quando": "comunicação"
+        },
+        {
+          "texto": "Dados",
+          "quando": "dados"
+        }
+      ],
+      "narracao": "A capacidade real da frota depende do que está realmente apto a voar. Mantenha controle de aeronaves, sensores, baterias, tripulações, comunicação e dados.",
+      "fundo": "Saturday, Eastbourne 999 Weekend 2025 65.jpg"
+    },
+    {
+      "id": "10b-exemplo",
+      "tipo": "esquema",
+      "sobra": 2,
+      "rotulo": "Exemplo",
+      "titulo": "Disponibilidade técnica",
+      "desenho": "frota",
+      "itens": [
+        {
+          "texto": "12 aeronaves na frota",
+          "quando": "doze aeronaves"
+        },
+        {
+          "texto": "3 em manutenção e 2 aguardando verificação",
+          "quando": "Três estão"
+        },
+        {
+          "texto": "7 potencialmente disponíveis",
+          "quando": "Sobram sete"
+        }
+      ],
+      "marcos": [
+        "doze aeronaves",
+        "Três estão",
+        "duas aguardam",
+        "Isso dá"
+      ],
+      "rodape": "Indicador administrativo. Não equivale à quantidade autorizada de voos.",
+      "rodapeQuando": "Mas isso não autoriza",
+      "narracao": "Veja o exemplo: a frota tem doze aeronaves. Três estão em manutenção e duas aguardam verificação. Sobram sete potencialmente disponíveis. Isso dá [58,3%|cinquenta e oito vírgula três por cento] de disponibilidade técnica. Mas isso não autoriza sete voos simultâneos."
+    },
+    {
+      "id": "11a-crm",
+      "tipo": "lista",
+      "rotulo": "Mais informação, mais carga",
+      "titulo": "Gestão de recursos da tripulação",
+      "itens": [
+        {
+          "texto": "Briefing claro",
+          "quando": "briefing claro"
+        },
+        {
+          "texto": "Confirmação de mensagens críticas",
+          "quando": "confirmação de mensagens"
+        },
+        {
+          "texto": "Controle de fadiga",
+          "quando": "controle de fadiga"
+        },
+        {
+          "texto": "Alertas sem medo de hierarquia",
+          "quando": "alertas sem medo"
+        }
+      ],
+      "narracao": "Mais informação significa mais carga. Por isso a gestão de recursos da tripulação pede [briefing|brífin] claro, confirmação de mensagens críticas, controle de fadiga e alertas sem medo de hierarquia.",
+      "fundo": "CBP unmanned aerial vehicle control.jpg"
+    },
+    {
+      "id": "11b-contingencias",
+      "tipo": "tabela",
+      "titulo": "Para cada falha, um princípio",
+      "colunas": [
+        "Cenário",
+        "Princípio de resposta"
+      ],
+      "linhas": [
+        {
+          "celulas": [
+            "Falha localizada",
+            "Isole e aplique o procedimento"
+          ],
+          "quando": "Falha localizada"
+        },
+        {
+          "celulas": [
+            "Falha compartilhada",
+            "Reconheça o impacto coletivo e reavalie a operação"
+          ],
+          "quando": "Falha compartilhada"
+        },
+        {
+          "celulas": [
+            "Dado desatualizado",
+            "Não trate como confirmado"
+          ],
+          "quando": "Dado desatualizado"
+        },
+        {
+          "celulas": [
+            "Aeronave tripulada ou nova restrição",
+            "Siga a coordenação aeronáutica"
+          ],
+          "quando": "Aeronave tripulada"
+        },
+        {
+          "celulas": [
+            "Risco crítico",
+            "Priorize a segurança e registre a decisão"
+          ],
+          "quando": "Risco crítico",
+          "alerta": true
+        }
+      ],
+      "rodape": "Contingências dependem do equipamento e devem estar validadas no plano do operador.",
+      "rodapeQuando": "Risco crítico",
+      "sobra": 1.5,
+      "narracao": "Para cada falha existe um princípio de resposta. Falha localizada: isole e aplique o procedimento. Falha compartilhada: reconheça o impacto coletivo e reavalie a operação. Dado desatualizado: não trate como confirmado. Aeronave tripulada ou nova restrição: siga a coordenação aeronáutica. Risco crítico: priorize a segurança e registre a decisão."
+    },
+    {
+      "id": "12a-indicadores",
+      "tipo": "lista",
+      "rotulo": "Registros e melhoria contínua",
+      "titulo": "Indicadores",
+      "itens": [
+        {
+          "texto": "Disponibilidade",
+          "quando": "disponibilidade"
+        },
+        {
+          "texto": "Conformidade documental",
+          "quando": "conformidade documental"
+        },
+        {
+          "texto": "Intercorrências",
+          "quando": "intercorrências"
+        },
+        {
+          "texto": "Pendências resolvidas",
+          "quando": "pendências resolvidas"
+        },
+        {
+          "texto": "Briefings realizados",
+          "quando": "briefings realizados"
+        }
+      ],
+      "rodape": "Servem para melhorar a segurança, nunca para inflar números.",
+      "rodapeQuando": "Indicadores servem",
+      "narracao": "Registros mostram conformidade e revelam onde melhorar. Acompanhe disponibilidade, conformidade documental, intercorrências, pendências resolvidas e [briefings|brífins] realizados. Indicadores servem para melhorar a segurança, nunca para inflar números."
+    },
+    {
+      "id": "12b-debriefing",
+      "tipo": "lista",
+      "marca": "numero",
+      "rotulo": "Debriefing",
+      "titulo": "Quatro perguntas",
+      "itens": [
+        {
+          "texto": "O que estava previsto e o que aconteceu?",
+          "quando": "o que estava previsto"
+        },
+        {
+          "texto": "Que informação chegou atrasada?",
+          "destaque": "atrasada",
+          "quando": "que informação"
+        },
+        {
+          "texto": "Que riscos vieram de dependências comuns?",
+          "quando": "que riscos"
+        },
+        {
+          "texto": "Qual melhoria será feita, por quem e até quando?",
+          "quando": "qual melhoria"
+        }
+      ],
+      "narracao": "No [debriefing|debrífin], pergunte o que estava previsto e o que aconteceu, que informação chegou atrasada, que riscos vieram de dependências comuns e qual melhoria será feita, por quem e até quando.",
+      "fundo": "Briefing da Operação Ágata 2022 pelo Comandante do 8º Distrito Naval, Vice-Almirante Guilherme da Silva Costa (52115318849).jpg"
+    },
+    {
+      "id": "12c-controle",
+      "tipo": "alerta",
+      "tom": "ambar",
+      "sobra": 2,
+      "titulo": "Interrupção justificada não é falha. É controle.",
+      "texto": "Interrupção justificada = perigo controlado antes do incidente.",
+      "quandoTexto": "É controle",
+      "narracao": "E lembre: uma interrupção justificada não é falha. É controle."
+    },
+    {
+      "id": "13a-caso",
+      "tipo": "lista",
+      "rotulo": "Estudo de caso",
+      "titulo": "Enchente: apoio à defesa civil",
+      "itens": [
+        {
+          "texto": "Duas instituições com UAS apoiam a defesa civil",
+          "quando": "Uma unidade de defesa civil"
+        },
+        {
+          "texto": "Missão: documentar danos de enchente",
+          "quando": "documentar danos"
+        },
+        {
+          "texto": "Clima variável, equipes de salvamento e informação geográfica compartilhada",
+          "quando": "Há clima variável"
+        }
+      ],
+      "narracao": "Vamos testar. Uma unidade de defesa civil pede apoio de duas instituições com [UAS|uás] para documentar danos de enchente. Há clima variável, equipes de salvamento e informação geográfica compartilhada.",
+      "fundo": "05.05.2024 - Sobrevoo das áreas afetadas pelas chuvas na Região metropolitana de Porto Alegre.jpg"
+    },
+    {
+      "id": "13b-pergunta",
+      "tipo": "pergunta",
+      "numero": 1,
+      "total": 4,
+      "pergunta": "Um painel com várias aeronaves autoriza um piloto a comandar todas?",
+      "sobra": 2,
+      "narracao": "Primeira pergunta: um painel com várias aeronaves autoriza um piloto a comandar todas?"
+    },
+    {
+      "id": "13b-resposta",
+      "tipo": "pergunta",
+      "numero": 1,
+      "total": 4,
+      "pergunta": "Um painel com várias aeronaves autoriza um piloto a comandar todas?",
+      "revelada": true,
+      "resposta": "Não.",
+      "justificativa": "A regra continua: uma UA por piloto.",
+      "sobra": 0.8,
+      "narracao": "Não. A regra continua uma [UA|u á] por piloto."
+    },
+    {
+      "id": "13c-pergunta",
+      "tipo": "pergunta",
+      "numero": 2,
+      "total": 4,
+      "pergunta": "A coordenação elimina a responsabilidade individual do piloto?",
+      "sobra": 2,
+      "narracao": "Segunda: a coordenação elimina a responsabilidade individual do piloto?"
+    },
+    {
+      "id": "13c-resposta",
+      "tipo": "pergunta",
+      "numero": 2,
+      "total": 4,
+      "pergunta": "A coordenação elimina a responsabilidade individual do piloto?",
+      "revelada": true,
+      "resposta": "Também não.",
+      "justificativa": "A responsabilidade individual do piloto permanece.",
+      "sobra": 2.8,
+      "narracao": "Também não."
+    },
+    {
+      "id": "13d-pergunta",
+      "tipo": "pergunta",
+      "numero": 3,
+      "total": 4,
+      "pergunta": "O que caracteriza o desconflito estratégico?",
+      "sobra": 2,
+      "narracao": "Terceira: o que caracteriza o desconflito estratégico?"
+    },
+    {
+      "id": "13d-resposta",
+      "tipo": "pergunta",
+      "numero": 3,
+      "total": 4,
+      "pergunta": "O que caracteriza o desconflito estratégico?",
+      "revelada": true,
+      "resposta": "Ele acontece no planejamento.",
+      "sobra": 1.8,
+      "narracao": "Ele acontece no planejamento."
+    },
+    {
+      "id": "13e-pergunta",
+      "tipo": "pergunta",
+      "numero": 4,
+      "total": 4,
+      "pergunta": "Um dado crítico está desatualizado. O que fazer?",
+      "sobra": 2,
+      "narracao": "Quarta: um dado crítico está desatualizado. O que fazer?"
+    },
+    {
+      "id": "13e-resposta",
+      "tipo": "pergunta",
+      "numero": 4,
+      "total": 4,
+      "pergunta": "Um dado crítico está desatualizado. O que fazer?",
+      "revelada": true,
+      "resposta": "Identifique a incerteza, confirme o dado e revise a decisão.",
+      "sobra": 1.8,
+      "narracao": "Identifique a incerteza, confirme o dado e revise a decisão."
+    },
+    {
+      "id": "14a-checklist",
+      "tipo": "lista",
+      "marca": "check",
+      "rotulo": "Antes de qualquer operação conjunta",
+      "titulo": "Checklist final",
+      "itens": [
+        {
+          "texto": "A conformidade foi confirmada?",
+          "quando": "A conformidade"
+        },
+        {
+          "texto": "As responsabilidades estão atribuídas?",
+          "quando": "As responsabilidades"
+        },
+        {
+          "texto": "As informações foram verificadas?",
+          "quando": "As informações"
+        },
+        {
+          "texto": "As contingências são conhecidas?",
+          "quando": "As contingências"
+        },
+        {
+          "texto": "A decisão está registrada?",
+          "quando": "A decisão está registrada"
+        }
+      ],
+      "narracao": "Antes de qualquer operação conjunta, faça o checklist. A conformidade foi confirmada? As responsabilidades estão atribuídas? As informações foram verificadas? As contingências são conhecidas? A decisão está registrada?",
+      "fundo": "Flying a drone at dusk in the city (Unsplash).jpg"
+    },
+    {
+      "id": "14b-duvidas",
+      "tipo": "encerramento",
+      "sobra": 3,
+      "titulo": "Checklist final e dúvidas",
+      "frase": "A complexidade deixa de ser ameaça e vira capacidade.",
+      "palavra": "DÚVIDAS?",
+      "quandoPalavra": "Ficou alguma dúvida",
+      "marca": "COANT SEPOL/RJ",
+      "narracao": "Com isso, a complexidade deixa de ser ameaça e vira capacidade. Ficou alguma dúvida?",
+      "fundo": "Flying a drone at dusk in the city (Unsplash).jpg"
+    }
+  ]
+}

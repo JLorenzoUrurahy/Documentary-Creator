@@ -11,6 +11,7 @@ import {
 import { Audio } from "@remotion/media";
 import {
   ALTURA,
+  aplicarTema,
   COR,
   FONTE_TEXTO,
   FONTE_TITULO,
@@ -32,6 +33,15 @@ import {
 } from "./cenas/basicas";
 import { Mapa } from "./cenas/Mapa";
 import { Esquema, Etapas, Quadros, Tabela } from "./cenas/tecnicas";
+import {
+  Abertura,
+  Alerta,
+  Capa,
+  Encerramento,
+  ListaMarcada,
+  Pergunta,
+  Radial,
+} from "./cenas/uas";
 import {
   criarRitmo,
   montarLegendas,
@@ -70,6 +80,20 @@ const desenhar = (cena: Cena, ritmo: Ritmo) => {
       return <Quadros cena={cena} ritmo={ritmo} />;
     case "esquema":
       return <Esquema cena={cena} ritmo={ritmo} />;
+    case "abertura":
+      return <Abertura cena={cena} ritmo={ritmo} />;
+    case "capa":
+      return <Capa cena={cena} ritmo={ritmo} />;
+    case "lista":
+      return <ListaMarcada cena={cena} ritmo={ritmo} />;
+    case "alerta":
+      return <Alerta cena={cena} ritmo={ritmo} />;
+    case "radial":
+      return <Radial cena={cena} ritmo={ritmo} />;
+    case "pergunta":
+      return <Pergunta cena={cena} ritmo={ritmo} />;
+    case "encerramento":
+      return <Encerramento cena={cena} ritmo={ritmo} />;
   }
 };
 
@@ -105,7 +129,9 @@ type CreditoFundo = {
   emPe?: boolean;
 };
 const indiceFundos = fundos as Record<string, CreditoFundo>;
-const SEM_FUNDO: Cena["tipo"][] = ["mapa", "titulo", "perfil", "esquema", "tabela"];
+const SEM_FUNDO: Cena["tipo"][] = ["mapa", "titulo", "perfil", "esquema", "tabela", "abertura", "alerta", "radial", "pergunta"];
+// Cenas de tela cheia: sem o cabeçalho do capítulo.
+const TELA_CHEIA: Cena["tipo"][] = ["titulo", "abertura", "capa", "encerramento"];
 
 // Imagem de uso livre atrás da cena: preto e branco, escurecida, com
 // aproximação lenta. O crédito fica no canto, acima da barra de progresso.
@@ -157,7 +183,7 @@ const FundoDaCena: React.FC<{ cena: Cena; duracao: number; indice: number }> = (
         {dados.emPe ? (
           <AbsoluteFill
             style={{
-              background: `linear-gradient(90deg, ${COR.fundo} 0%, rgba(12,13,16,0) 35%)`,
+              background: `linear-gradient(90deg, ${COR.fundo} 0%, rgba(${COR.fundoRgb},0) 35%)`,
             }}
           />
         ) : null}
@@ -165,12 +191,12 @@ const FundoDaCena: React.FC<{ cena: Cena; duracao: number; indice: number }> = (
       {/* Escurece à esquerda e embaixo, onde ficam o texto e a legenda. */}
       <AbsoluteFill
         style={{
-          background: `linear-gradient(90deg, rgba(12,13,16,0.92) 0%, rgba(12,13,16,0.74) 50%, rgba(12,13,16,0.3) 100%)`,
+          background: `linear-gradient(90deg, rgba(${COR.fundoRgb},0.92) 0%, rgba(${COR.fundoRgb},0.74) 50%, rgba(${COR.fundoRgb},0.3) 100%)`,
         }}
       />
       <AbsoluteFill
         style={{
-          background: `linear-gradient(180deg, rgba(12,13,16,0.6) 0%, rgba(12,13,16,0) 20%, rgba(12,13,16,0) 72%, rgba(12,13,16,0.85) 100%)`,
+          background: `linear-gradient(180deg, rgba(${COR.fundoRgb},0.6) 0%, rgba(${COR.fundoRgb},0) 20%, rgba(${COR.fundoRgb},0) 72%, rgba(${COR.fundoRgb},0.85) 100%)`,
         }}
       />
       <div
@@ -270,7 +296,8 @@ const CenaNaTela: React.FC<{
   trecho: Trecho;
   audio: AudioCapitulo;
   indice: number;
-}> = ({ trecho, audio, indice }) => {
+  temaTatico?: boolean;
+}> = ({ trecho, audio, indice, temaTatico }) => {
   const quadro = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { cena, duracao } = trecho;
@@ -278,12 +305,28 @@ const CenaNaTela: React.FC<{
   const legendas = useMemo(() => montarLegendas(palavras), [palavras]);
   const ritmo = criarRitmo(quadro, duracao, fps, palavras);
 
+  // Pergunta e resposta do quiz são duas cenas com a mesma tela: sem corte entre elas.
+  const emenda = cena.tipo === "pergunta";
   const opacidade = interpolate(
     quadro,
     [0, 10, duracao - 8, duracao],
-    [0, 1, 1, 0],
+    [
+      emenda && cena.revelada ? 1 : 0,
+      1,
+      1,
+      // O encerramento escurece sozinho até o preto.
+      (emenda && !cena.revelada) || cena.tipo === "encerramento" ? 1 : 0,
+    ],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
   );
+  const pRodape = cena.rodape
+    ? surgir(
+        ritmo,
+        cena.rodapeQuando
+          ? ritmo.entra(cena.rodapeQuando, 0, 1)
+          : Math.round(duracao * 0.55),
+      )
+    : 0;
   const segundo = quadro / fps;
   const legenda = legendas.find(
     (bloco, n) =>
@@ -298,7 +341,53 @@ const CenaNaTela: React.FC<{
       <AbsoluteFill style={{ opacity: opacidade }}>
         {desenhar(cena, ritmo)}
         <LogosDaCena cena={cena} ritmo={ritmo} />
+        {cena.rodape ? (
+          <div
+            style={{
+              position: "absolute",
+              left: MARGEM,
+              top: 800,
+              display: "flex",
+              alignItems: "center",
+              gap: 18,
+              opacity: pRodape,
+              transform: `translateY(${(1 - pRodape) * 10}px)`,
+            }}
+          >
+            <div
+              style={{
+                width: 10,
+                height: 40,
+                backgroundColor: cena.rodapeAlerta ? COR.alerta : COR.dourado,
+              }}
+            />
+            <div
+              style={{
+                fontFamily: FONTE_TEXTO,
+                fontWeight: 600,
+                fontSize: 32,
+                color: cena.rodapeAlerta ? COR.alerta : COR.suave,
+              }}
+            >
+              {cena.rodape}
+            </div>
+          </div>
+        ) : null}
       </AbsoluteFill>
+      {temaTatico && !(emenda && cena.revelada) && quadro < 16 ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            width: LARGURA,
+            top: (ALTURA * quadro) / 16,
+            height: 4,
+            backgroundColor: COR.dourado,
+            boxShadow: `0 0 26px 6px ${COR.dourado}`,
+            opacity: 0.8,
+          }}
+        />
+      ) : null}
       {gravado ? (
         <Sequence from={Math.round((cena.espera ?? 0) * fps)} layout="none">
           <Audio src={staticFile(gravado.arquivo)} />
@@ -379,7 +468,52 @@ const Ano: React.FC<{ trechos: Trecho[] }> = ({ trechos }) => {
   );
 };
 
+// Moldura de visor do tema "tatico": cantos em L e coordenadas no alto.
+const Visor: React.FC<{ coordenadas: boolean }> = ({ coordenadas }) => {
+  const c = 34;
+  const t = 46;
+  const canto = (x: number, y: number, sx: number, sy: number) => (
+    <path
+      key={`${x}-${y}`}
+      d={`M${x} ${y + sy * t} L${x} ${y} L${x + sx * t} ${y}`}
+      stroke={COR.dourado}
+      strokeWidth={3}
+      fill="none"
+      opacity={0.55}
+    />
+  );
+  return (
+    <AbsoluteFill>
+      <svg width={LARGURA} height={ALTURA}>
+        {canto(c, c, 1, 1)}
+        {canto(LARGURA - c, c, -1, 1)}
+        {canto(c, ALTURA - c - 6, 1, -1)}
+        {canto(LARGURA - c, ALTURA - c - 6, -1, -1)}
+      </svg>
+      {coordenadas ? (
+        <div
+          style={{
+            position: "absolute",
+            right: MARGEM,
+            top: 66,
+            fontFamily: FONTE_TITULO,
+            fontWeight: 500,
+            fontSize: 22,
+            letterSpacing: 3,
+            color: COR.suave,
+          }}
+        >
+          LAT 22.9 S / LON 43.2 W
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
 export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
+  // Antes de desenhar qualquer coisa: cores e fonte do tema deste vídeo.
+  aplicarTema(capitulo.tema);
+  const tatico = capitulo.tema === "tatico";
   const quadro = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { trechos, total } = useMemo(
@@ -388,7 +522,7 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
   );
   const naAbertura = trechos.some(
     (t) =>
-      t.cena.tipo === "titulo" &&
+      TELA_CHEIA.includes(t.cena.tipo) &&
       quadro >= t.inicio &&
       quadro < t.inicio + t.duracao,
   );
@@ -402,7 +536,12 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
           from={trecho.inicio}
           durationInFrames={trecho.duracao}
         >
-          <CenaNaTela trecho={trecho} audio={audio} indice={indice} />
+          <CenaNaTela
+            trecho={trecho}
+            audio={audio}
+            indice={indice}
+            temaTatico={tatico}
+          />
         </Sequence>
       ))}
       {naAbertura ? null : (
@@ -413,8 +552,8 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
             top: 62,
             fontFamily: FONTE_TITULO,
             fontWeight: 500,
-            fontSize: 28,
-            letterSpacing: 6,
+            fontSize: tatico ? 22 : 28,
+            letterSpacing: tatico ? 3 : 6,
             textTransform: "uppercase",
             color: COR.suave,
           }}
@@ -430,6 +569,7 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
           {capitulo.titulo}
         </div>
       )}
+      {tatico ? <Visor coordenadas={!naAbertura} /> : null}
       <Ano trechos={trechos} />
       <div
         style={{

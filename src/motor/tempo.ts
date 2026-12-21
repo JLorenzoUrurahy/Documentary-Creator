@@ -38,11 +38,11 @@ export const palavrasDaCena = (
 export const segundosDaCena = (cena: Cena, audio: AudioCapitulo) => {
   const gravado = audio[cena.id];
   if (gravado) {
-    return (cena.espera ?? 0) + gravado.duracao + PAUSA;
+    return (cena.espera ?? 0) + gravado.duracao + PAUSA + (cena.sobra ?? 0);
   }
   const palavras = palavrasDaCena(cena, audio);
   if (palavras.length > 0) {
-    return palavras[palavras.length - 1].f + PAUSA;
+    return palavras[palavras.length - 1].f + PAUSA + (cena.sobra ?? 0);
   }
   return cena.duracao ?? 4;
 };
@@ -127,6 +127,10 @@ export type Ritmo = {
   // ou espalhado ao longo da cena pela posição na lista.
   entra: (quando: string | undefined, indice: number, total: number) => number;
 };
+
+// Quadro em que a fala da cena termina (fim da cena menos a pausa e a sobra).
+export const fimDaFala = (ritmo: Ritmo, sobra = 0) =>
+  ritmo.duracao - Math.round((PAUSA + sobra) * ritmo.fps);
 
 export const criarRitmo = (
   quadro: number,

@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate } from "remotion";
-import { COR, FONTE_TEXTO, FONTE_TITULO } from "../../estilo";
+import { COR, ESCALA_TITULO, FONTE_TEXTO, FONTE_TITULO } from "../../estilo";
+import { DESENHOS_UAS } from "./uas-desenhos";
 import type {
   CenaEsquema,
   CenaEtapas,
@@ -25,6 +26,7 @@ export const Tabela: React.FC<{ cena: CenaTabela; ritmo: Ritmo }> = ({
         style={{
           position: "absolute",
           ...area,
+          height: (area.height as number) - (cena.rodape ? 70 : 0),
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
@@ -94,9 +96,9 @@ export const Tabela: React.FC<{ cena: CenaTabela; ritmo: Ritmo }> = ({
                         ? {
                             fontFamily: FONTE_TITULO,
                             fontWeight: 700,
-                            fontSize: 38,
+                            fontSize: Math.round(38 * ESCALA_TITULO),
                             textTransform: "uppercase",
-                            color: COR.dourado,
+                            color: linha.alerta ? COR.alerta : COR.dourado,
                             lineHeight: 1.1,
                           }
                         : {
@@ -233,7 +235,7 @@ export const Etapas: React.FC<{ cena: CenaEtapas; ritmo: Ritmo }> = ({
 // ---------------------------------------------------------------- Quadros
 
 const corDoTom = (tom?: "bom" | "ruim" | "neutro") =>
-  tom === "bom" ? COR.verde : tom === "ruim" ? COR.vermelho : COR.azul;
+  tom === "bom" ? COR.verde : tom === "ruim" ? COR.alerta : COR.azul;
 
 export const Quadros: React.FC<{ cena: CenaQuadros; ritmo: Ritmo }> = ({
   cena,
@@ -318,7 +320,7 @@ export const Quadros: React.FC<{ cena: CenaQuadros; ritmo: Ritmo }> = ({
 // Peças dos desenhos. Tudo em um quadro de 800 x 640.
 type Peca = { x: number; y: number; s?: number; cor?: string; op?: number };
 
-const Drone: React.FC<Peca & { q: number; rot?: number }> = ({
+export const Drone: React.FC<Peca & { q: number; rot?: number }> = ({
   x,
   y,
   s = 1,
@@ -349,7 +351,7 @@ const Drone: React.FC<Peca & { q: number; rot?: number }> = ({
 );
 
 // Drone visto de cima, pequeno.
-const Mini: React.FC<Peca> = ({ x, y, s = 1, cor = COR.texto, op = 1 }) => (
+export const Mini: React.FC<Peca> = ({ x, y, s = 1, cor = COR.texto, op = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} opacity={op}>
     <path d="M-12 -12 L12 12 M12 -12 L-12 12" stroke={cor} strokeWidth={4} strokeLinecap="round" />
     {[
@@ -364,7 +366,7 @@ const Mini: React.FC<Peca> = ({ x, y, s = 1, cor = COR.texto, op = 1 }) => (
   </g>
 );
 
-const Piloto: React.FC<Peca> = ({ x, y, s = 1, cor = COR.texto, op = 1 }) => (
+export const Piloto: React.FC<Peca> = ({ x, y, s = 1, cor = COR.texto, op = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} opacity={op}>
     <circle cx={0} cy={-62} r={15} fill={cor} />
     <path d="M-24 0 Q-24 -42 0 -42 Q24 -42 24 0 Z" fill={cor} />
@@ -433,7 +435,7 @@ const Ondas: React.FC<{
   </g>
 );
 
-const Tag: React.FC<{
+export const Tag: React.FC<{
   x: number;
   y: number;
   children: React.ReactNode;
@@ -478,17 +480,18 @@ const Cidade: React.FC<{ base?: number; op?: number; alto?: number }> = ({
   </g>
 );
 
-const Xis: React.FC<{ x: number; y: number; r?: number; op?: number }> = ({ x, y, r = 16, op = 1 }) => (
+export const Xis: React.FC<{ x: number; y: number; r?: number; op?: number }> = ({ x, y, r = 16, op = 1 }) => (
   <path
     d={`M${x - r} ${y - r} L${x + r} ${y + r} M${x + r} ${y - r} L${x - r} ${y + r}`}
-    stroke={COR.vermelho}
+    stroke={COR.alerta}
     strokeWidth={6}
     strokeLinecap="round"
     opacity={op}
   />
 );
 
-type Arte = { q: number; p: (n: number) => number };
+// "d(n)": quadros passados desde o marco n (negativo antes dele).
+export type Arte = { q: number; p: (n: number) => number; d: (n: number) => number };
 const mistura = (a: number, b: number, t: number) => a + (b - a) * t;
 const flutua = (q: number, amp = 6) => Math.sin(q / 14) * amp;
 
@@ -1003,9 +1006,11 @@ export const Esquema: React.FC<{ cena: CenaEsquema; ritmo: Ritmo }> = ({
   ritmo,
 }) => {
   const marcos = cena.marcos ?? [];
-  const p = (n: number) =>
-    surgir(ritmo, ritmo.entra(marcos[n], n, Math.max(1, marcos.length || 3)));
-  const Desenho = DESENHOS[cena.desenho];
+  const inicio = (n: number) =>
+    ritmo.entra(marcos[n], n, Math.max(1, marcos.length || 3));
+  const p = (n: number) => surgir(ritmo, inicio(n));
+  const d = (n: number) => ritmo.quadro - inicio(n);
+  const Desenho = DESENHOS[cena.desenho] ?? DESENHOS_UAS[cena.desenho];
   const cheio = (cena.itens?.length ?? 0) > 3;
   return (
     <AbsoluteFill>
@@ -1013,6 +1018,7 @@ export const Esquema: React.FC<{ cena: CenaEsquema; ritmo: Ritmo }> = ({
         style={{
           position: "absolute",
           ...area,
+          height: (area.height as number) - (cena.rodape ? 70 : 0),
           display: "flex",
           alignItems: "center",
           gap: 70,
@@ -1039,7 +1045,7 @@ export const Esquema: React.FC<{ cena: CenaEsquema; ritmo: Ritmo }> = ({
           viewBox="0 0 800 640"
           style={{ flexShrink: 0, opacity: surgir(ritmo, 6), overflow: "hidden" }}
         >
-          {Desenho ? <Desenho q={ritmo.quadro} p={p} /> : null}
+          {Desenho ? <Desenho q={ritmo.quadro} p={p} d={d} /> : null}
         </svg>
       </div>
     </AbsoluteFill>

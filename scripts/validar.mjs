@@ -17,7 +17,7 @@ if (!alvo) {
 const arquivo = /^\d+$/.test(alvo) ? join(raiz, "src/capitulos", `capitulo-${alvo}.json`) : alvo;
 const capitulo = JSON.parse(readFileSync(arquivo, "utf8"));
 
-const TIPOS = ["titulo", "mapa", "cartao", "comparacao", "perfil", "linha", "linhagem", "citacao", "tabela", "etapas", "quadros", "esquema"];
+const TIPOS = ["titulo", "mapa", "cartao", "comparacao", "perfil", "linha", "linhagem", "citacao", "tabela", "etapas", "quadros", "esquema", "abertura", "capa", "lista", "alerta", "radial", "pergunta", "encerramento"];
 const mostrado = (texto) => texto.replace(/\[([^|\]]+)\|[^\]]+\]/g, "$1");
 const normalizar = (texto) =>
   texto
@@ -52,7 +52,7 @@ capitulo.cenas.forEach((cena, n) => {
   const fala = normalizar(mostrado(narracao));
   const palavras = fala ? fala.split(" ").length : 0;
   palavrasTotal += palavras;
-  if (cena.tipo !== "titulo" && !narracao) erros.push(`${onde}: sem narração`);
+  if (!["titulo", "pergunta"].includes(cena.tipo) && !narracao) erros.push(`${onde}: sem narração`);
   if (palavras > 120) avisos.push(`${onde}: ${palavras} palavras (longa)`);
 
   // Junta tudo o que pode ter "quando" na cena.
@@ -66,6 +66,8 @@ capitulo.cenas.forEach((cena, n) => {
     ...(cena.linhas ?? []),
     ...(cena.etapas ?? []),
     ...(cena.quadros ?? []),
+    ...(cena.papeis ?? []),
+    ...["rodapeQuando", "quandoSubtitulo", "quandoTexto", "quandoFinal", "quandoPalavra"].map((c) => ({ quando: cena[c] })),
     ...(cena.marcos ?? []).map((quando) => ({ quando })),
     ...(cena.logos ?? []),
     ...(cena.esquerda?.itens ?? []),

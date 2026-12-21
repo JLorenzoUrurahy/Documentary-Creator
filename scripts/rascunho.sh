@@ -22,7 +22,7 @@ for (const cena of capitulo.cenas) {
   const palavras = cena.narracao
     ? cena.narracao.replace(/\[([^|\]]+)\|[^\]]+\]/g, "$1").split(/\s+/).filter(Boolean).length
     : 0;
-  const segundos = (cena.espera ?? 0) + (audio[cena.id] ? audio[cena.id].duracao + 0.7 : palavras ? palavras / 2.5 + 0.7 : cena.duracao ?? 4);
+  const segundos = (cena.espera ?? 0) + (cena.sobra ?? 0) + (audio[cena.id] ? audio[cena.id].duracao + 0.7 : palavras ? palavras / 2.5 + 0.7 : cena.duracao ?? 4);
   const duracao = Math.ceil(segundos * 30);
   saida.push(Math.round(inicio + duracao * 0.9));
   inicio += duracao;

@@ -31,6 +31,7 @@ O usuário dá o tema num parágrafo e espera o vídeo. Siga sozinho por todas a
 - Anos e palavras estrangeiras: `[1882|mil oitocentos e oitenta e dois]` e `[newaza|ne-uaza]` mostram a primeira forma na legenda e falam a segunda. Sempre escreva anos assim.
 - `comparacao` com `tom` `bom` e `ruim` serve para prós e contras.
 - `linhagem` com `incerto: true` desenha a ligação tracejada: use quando os historiadores contestam.
+- Vídeos avulsos (aulas, explicativos) usam números a partir de 101, com `semNumero: true`, e saem com outro nome em `out/` para não entrarem em `npm run juntar`. Tipos técnicos disponíveis: `tabela`, `etapas`, `quadros`, `esquema`, `lista`, `alerta`, `radial`, `pergunta`, `abertura`, `capa`, `encerramento`. `"tema": "tatico"` no capítulo troca cores e fonte (ver `src/estilo.ts`). `espera` e `sobra` dão silêncio antes e depois da fala; `rodape` põe uma nota no pé da cena. `node scripts/legenda.mjs N arquivo.srt` gera a legenda.
 - Para um visual que os tipos não cobrem, crie um tipo novo em `src/tipos.ts` e um componente em `src/motor/cenas/`, no mesmo estilo.
 
 ## Padrões

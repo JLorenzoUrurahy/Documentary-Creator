@@ -7,6 +7,7 @@ import {
   COR,
   FONTE_TEXTO,
   FONTE_TITULO,
+  ESCALA_TITULO,
   LARGURA,
   MARGEM,
   TOPO,
@@ -66,7 +67,7 @@ export const TituloCena: React.FC<{
       style={{
         fontFamily: FONTE_TITULO,
         fontWeight: 700,
-        fontSize: tamanho,
+        fontSize: Math.round(tamanho * ESCALA_TITULO),
         lineHeight: 1.05,
         color: COR.texto,
         textTransform: "uppercase",

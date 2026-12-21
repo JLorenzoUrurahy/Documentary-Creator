@@ -28,6 +28,13 @@ type Base = {
   duracao?: number;
   // Segundos de silêncio antes da fala (ex.: para dar tempo de ler uma tabela).
   espera?: number;
+  // Segundos a mais depois da fala (ex.: tempo de resposta de um quiz).
+  sobra?: number;
+  // Nota curta no pé da cena. Entra em "rodapeQuando" ou no meio da cena.
+  rodape?: string;
+  rodapeQuando?: string;
+  // Nota em cor de alerta.
+  rodapeAlerta?: boolean;
   // Nome de um arquivo da Wikimedia Commons (ex.: "Belem-TeatroPaz1.jpg") para
   // o fundo da cena. scripts/fundos.mjs baixa só os de uso livre e anota o
   // crédito, que aparece na tela. Não vale para mapa, título e perfil.
@@ -118,7 +125,7 @@ export type CenaTabela = Base & {
   tipo: "tabela";
   titulo?: string;
   colunas: string[];
-  linhas: { celulas: string[]; quando?: string }[];
+  linhas: { celulas: string[]; quando?: string; alerta?: boolean }[];
 };
 
 // Sequência de etapas que acendem uma a uma.
@@ -149,7 +156,85 @@ export type CenaEsquema = Base & {
   marcos?: string[];
 };
 
+// ----- Cenas do vídeo avulso "Múltiplas UAS" (src/motor/cenas/uas.tsx)
+
+// Abertura institucional: formas diagonais, drone, marca e nome do curso.
+// Trechos entre parênteses nas linhas saem na cor de destaque.
+export type CenaAbertura = Base & {
+  tipo: "abertura";
+  marca: string;
+  linhas: string[];
+};
+
+// Capa do módulo: título, parte em destaque, subtítulo e linha de dados.
+export type CenaCapa = Base & {
+  tipo: "capa";
+  titulo: string;
+  destaque?: string;
+  subtitulo?: string;
+  quandoSubtitulo?: string;
+  meta?: string;
+};
+
+// Lista com marcador: "check" (checklist), "numero" ou "barra".
+export type CenaLista = Base & {
+  tipo: "lista";
+  rotulo?: string;
+  titulo: string;
+  marca?: "check" | "numero" | "barra";
+  // "destaque": trecho do texto que sai na cor de destaque.
+  itens: { texto: string; destaque?: string; quando?: string }[];
+};
+
+// Cartela de alerta, no centro da tela.
+export type CenaAlerta = Base & {
+  tipo: "alerta";
+  tom?: "alerta" | "ambar";
+  titulo: string;
+  texto?: string;
+  quandoTexto?: string;
+};
+
+// Organograma radial: um centro e papéis ao redor (metade de cada lado).
+export type CenaRadial = Base & {
+  tipo: "radial";
+  titulo?: string;
+  centro: string;
+  papeis: { nome: string; texto?: string; quando?: string; principal?: boolean }[];
+  // Trecho em que o papel principal pulsa e as ligações engrossam.
+  quandoFinal?: string;
+};
+
+// Cartão de quiz. Use duas cenas seguidas: a pergunta (com "sobra" para o
+// tempo de resposta) e a mesma pergunta com "revelada" e a resposta.
+export type CenaPergunta = Base & {
+  tipo: "pergunta";
+  numero: number;
+  total: number;
+  pergunta: string;
+  revelada?: boolean;
+  resposta?: string;
+  justificativa?: string;
+};
+
+// Fecho: frase, palavra grande e marca no canto. Termina em preto.
+export type CenaEncerramento = Base & {
+  tipo: "encerramento";
+  titulo?: string;
+  frase?: string;
+  palavra: string;
+  quandoPalavra?: string;
+  marca?: string;
+};
+
 export type Cena =
+  | CenaAbertura
+  | CenaCapa
+  | CenaLista
+  | CenaAlerta
+  | CenaRadial
+  | CenaPergunta
+  | CenaEncerramento
   | CenaTabela
   | CenaEtapas
   | CenaQuadros
@@ -167,6 +252,8 @@ export type Capitulo = {
   numero: number;
   // Vídeo avulso: não mostra o número no cabeçalho.
   semNumero?: boolean;
+  // Tema de src/estilo.ts (ex.: "tatico"). Sem tema, vale o padrão.
+  tema?: string;
   titulo: string;
   subtitulo?: string;
   fontes: { titulo: string; url: string }[];
