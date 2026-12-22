@@ -1,0 +1,475 @@
+{
+ "numero": 201,
+ "idiomas": [
+  "pt"
+ ],
+ "titulo": "A história secreta da CIA",
+ "thumbnail": "Documento com tarjas pretas e o texto ELES ADMITIRAM",
+ "gancho": {
+  "cena": "a01-gancho",
+  "quando": "prestes a publicar"
+ },
+ "promessa": {
+  "cena": "a01-gancho",
+  "quando": "O presidente Gerald"
+ },
+ "primeiraEntrega": {
+  "cena": "a01-gancho",
+  "quando": "é publicado mesmo"
+ },
+ "climax": {
+  "cena": "h02-alvos",
+  "quando": "A conclusão da comissão"
+ },
+ "respostaCentral": {
+  "cena": "i02-resposta",
+  "quando": "três respostas"
+ },
+ "lacos": [
+  {
+   "pergunta": "O que o relatório revelava?",
+   "abre": {
+    "cena": "a01-gancho",
+    "quando": "O que ele revelava"
+   },
+   "fecha": {
+    "cena": "h02-alvos"
+   }
+  },
+  {
+   "pergunta": "Como informar virou derrubar governos?",
+   "abre": {
+    "cena": "a02-pergunta",
+    "quando": "outra coisa"
+   },
+   "fecha": {
+    "cena": "i02-resposta",
+    "quando": "três respostas"
+   }
+  }
+ ],
+ "microganchos": [
+  {
+   "cena": "b01-donovan",
+   "quando": "não por muito tempo"
+  },
+  {
+   "cena": "b02-lei",
+   "quando": "a ordem que muda"
+  },
+  {
+   "cena": "b03-nsc",
+   "quando": "traz uma condição"
+  },
+  {
+   "cena": "b04-negar",
+   "quando": "primeira grande vitória"
+  },
+  {
+   "cena": "c02-mossadegh",
+   "quando": "Parecia o fim"
+  },
+  {
+   "cena": "c03-admissao",
+   "quando": "cobertas de preto"
+  },
+  {
+   "cena": "d01-guatemala"
+  },
+  {
+   "cena": "d02-arbenz",
+   "quando": "listas de pessoas"
+  },
+  {
+   "cena": "d03-custo",
+   "quando": "uma lição perigosa"
+  },
+  {
+   "cena": "f01-brasil"
+  },
+  {
+   "cena": "f02-separar"
+  },
+  {
+   "cena": "g02-colby"
+  },
+  {
+   "cena": "g02-colby",
+   "quando": "É até onde"
+  },
+  {
+   "cena": "h03-freio",
+   "quando": "A regra do jogo"
+  },
+  {
+   "cena": "i01-hoje",
+   "quando": "a pergunta é antiga"
+  }
+ ],
+ "inscrever": {
+  "cena": "b04-negar",
+  "quando": "Pense no que"
+ },
+ "proximo": "Como os drones transformaram as guerras",
+ "trilha": [
+  {
+   "arquivo": "youtube/sons/tensao.mp3",
+   "volume": 0.4,
+   "licenca": "Sintetizada por scripts/sons.sh"
+  }
+ ],
+ "silencios": [
+  {
+   "cena": "a01-gancho",
+   "quando": "é publicado mesmo",
+   "segundos": 2.5
+  },
+  {
+   "cena": "h02-alvos",
+   "quando": "A conclusão da comissão",
+   "segundos": 4
+  }
+ ],
+ "efeitos": [
+  {
+   "cena": "a01-gancho",
+   "som": "impacto"
+  },
+  {
+   "cena": "a01-gancho",
+   "quando": "prestes a publicar",
+   "som": "transicao"
+  },
+  {
+   "cena": "a01-gancho",
+   "quando": "O presidente Gerald",
+   "som": "transicao"
+  },
+  {
+   "cena": "a01-gancho",
+   "quando": "Diz que a divulgação",
+   "som": "impacto"
+  },
+  {
+   "cena": "a02-pergunta",
+   "quando": "ouvir, analisar",
+   "som": "papel"
+  },
+  {
+   "cena": "t00-titulo",
+   "som": "impacto"
+  },
+  {
+   "cena": "c01-ira",
+   "som": "transicao"
+  }
+ ],
+ "funcoes": {
+  "a01-gancho": [
+   "curiosidade"
+  ],
+  "t00-titulo": [
+   "avancar"
+  ],
+  "a02-pergunta": [
+   "informar"
+  ],
+  "b01-donovan": [
+   "informar"
+  ],
+  "b02-lei": [
+   "informar"
+  ],
+  "b03-nsc": [
+   "informar"
+  ],
+  "b04-negar": [
+   "informar"
+  ],
+  "c01-ira": [
+   "informar"
+  ],
+  "c02-mossadegh": [
+   "informar"
+  ],
+  "c03-admissao": [
+   "evidencia"
+  ],
+  "d01-guatemala": [
+   "informar"
+  ],
+  "d02-arbenz": [
+   "informar"
+  ],
+  "d03-custo": [
+   "emocao"
+  ],
+  "e01-cuba": [
+   "informar"
+  ],
+  "f01-brasil": [
+   "informar"
+  ],
+  "f02-separar": [
+   "informar"
+  ],
+  "g01-joias": [
+   "evidencia"
+  ],
+  "g02-colby": [
+   "informar"
+  ],
+  "h01-church": [
+   "informar"
+  ],
+  "h02-alvos": [
+   "evidencia"
+  ],
+  "h03-freio": [
+   "informar"
+  ],
+  "i01-hoje": [
+   "informar"
+  ],
+  "i02-resposta": [
+   "informar"
+  ],
+  "i03-proximo": [
+   "curiosidade"
+  ],
+  "z99-final": [
+   "informar"
+  ]
+ },
+ "planos": {
+  "a01-gancho": [
+   {
+    "tipo": "imagem",
+    "arquivo": "Washington D C August 1975 - Capitol and National Mall.jpg",
+    "segundos": 3.4,
+    "movimento": "aproxima",
+    "texto": "Washington, 1975"
+   },
+   {
+    "tipo": "tipografia",
+    "quando": "prestes a publicar",
+    "segundos": 3.2,
+    "linhas": [
+     "Um relatório",
+     "explosivo"
+    ]
+   },
+   {
+    "tipo": "satelite",
+    "base": "nasa",
+    "quando": "planos para assassinar",
+    "segundos": 5.5,
+    "de": {
+     "centro": [
+      -55,
+      -2
+     ],
+     "zoom": 2.0
+    },
+    "ate": {
+     "centro": [
+      -50,
+      -6
+     ],
+     "zoom": 2.5
+    },
+    "lugares": [
+     {
+      "nome": "Cuba",
+      "coord": [
+       -79,
+       21.8
+      ]
+     },
+     {
+      "nome": "Congo",
+      "coord": [
+       23.6,
+       -2.9
+      ]
+     },
+     {
+      "nome": "Chile",
+      "coord": [
+       -70.6,
+       -33.4
+      ]
+     }
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "Aerial view of CIA headquarters, Langley, Virginia 14760v.jpg",
+    "quando": "agência de inteligência",
+    "segundos": 3.5,
+    "movimento": "afasta"
+   },
+   {
+    "tipo": "imagem",
+    "arquivo": "President Gerald R. Ford Working at his Desk in the Oval Office - NARA - 12082712.jpg",
+    "quando": "O presidente Gerald",
+    "segundos": 6,
+    "movimento": "aproxima",
+    "foco": [
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "tipo": "tipografia",
+    "quando": "Diz que a divulgação",
+    "segundos": 4,
+    "linhas": [
+     "Um dano grave",
+     "à nação"
+    ]
+   },
+   {
+    "tipo": "tipografia",
+    "quando": "O que ele revelava",
+    "segundos": 3,
+    "linhas": [
+     "O que ele",
+     "revelava?"
+    ]
+   }
+  ],
+  "a02-pergunta": [
+   {
+    "tipo": "imagem",
+    "arquivo": "Aerial view of CIA headquarters, Langley, Virginia 14271v.jpg",
+    "segundos": 4.5,
+    "movimento": "direita"
+   },
+   {
+    "tipo": "tipografia",
+    "quando": "ouvir, analisar",
+    "segundos": 3.6,
+    "linhas": [
+     "Ouvir",
+     "Analisar",
+     "Informar"
+    ]
+   },
+   {
+    "tipo": "satelite",
+    "base": "nasa",
+    "quando": "Este vídeo conta",
+    "segundos": 6,
+    "de": {
+     "centro": [
+      10,
+      25
+     ],
+     "zoom": 2.0
+    },
+    "ate": {
+     "centro": [
+      -20,
+      20
+     ],
+     "zoom": 2.4
+    },
+    "paises": [
+     "Iran",
+     "Guatemala",
+     "Brazil",
+     "Cuba"
+    ]
+   }
+  ],
+  "c01-ira": [
+   {
+    "tipo": "satelite",
+    "base": "nasa",
+    "segundos": 6,
+    "de": {
+     "centro": [
+      52,
+      31
+     ],
+     "zoom": 4.0
+    },
+    "ate": {
+     "centro": [
+      53,
+      32
+     ],
+     "zoom": 4.7
+    },
+    "paises": [
+     "Iran"
+    ],
+    "lugares": [
+     {
+      "nome": "Teerã",
+      "coord": [
+       51.4,
+       35.7
+      ],
+      "destaque": true
+     }
+    ]
+   },
+   {
+    "tipo": "satelite",
+    "base": "sentinel",
+    "quando": "companhia anglo-iraniana",
+    "segundos": 5,
+    "de": {
+     "centro": [
+      48.35,
+      30.3
+     ],
+     "zoom": 9.2
+    },
+    "ate": {
+     "centro": [
+      48.3,
+      30.34
+     ],
+     "zoom": 10.1
+    },
+    "lugares": [
+     {
+      "nome": "Abadã",
+      "coord": [
+       48.3,
+       30.34
+      ],
+      "destaque": true
+     }
+    ]
+   }
+  ],
+  "d01-guatemala": [
+   {
+    "tipo": "tamanho",
+    "quando": "Na Guatemala",
+    "segundos": 5,
+    "a": {
+     "pais": "Iran",
+     "rotulo": "Irã"
+    },
+    "b": {
+     "pais": "Guatemala",
+     "rotulo": "Guatemala"
+    }
+   }
+  ],
+  "d02-arbenz": [
+   {
+    "tipo": "numero",
+    "quando": "quatrocentos e oitenta",
+    "segundos": 4,
+    "valor": 480,
+    "legenda": "homens treinados pela CIA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "modo-youtube",
+  "private": true,
+  "description": "Dependências só do modo Vídeo do YouTube. O projeto principal não usa nada daqui.",
+  "dependencies": {
+    "maplibre-gl": "^5.0.0"
+  }
+}
