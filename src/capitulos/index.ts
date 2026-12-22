@@ -33,6 +33,9 @@ import audio102 from "./capitulo-102.audio.json";
 // 103: vídeo avulso "Revisão pré-prova" (tema "revisao"; sai em out/revisao-pre-prova.mp4).
 import capitulo103 from "./capitulo-103.json";
 import audio103 from "./capitulo-103.audio.json";
+// 201: Latitude Zero, "A história secreta da CIA" (tema "latitude"; sai em out/latitude-zero-201.mp4).
+import capitulo201 from "./capitulo-201.json";
+import audio201 from "./capitulo-201.audio.json";
 
 // Para cada capítulo novo: importar o .json e o .audio.json e somar à lista.
 // O .audio.json é criado por "npm run narrar -- N"; antes disso o vídeo usa
@@ -53,4 +56,5 @@ export const capitulos: PropsCapitulo[] = [
   { capitulo: capitulo101 as Capitulo, audio: audio101 as AudioCapitulo },
   { capitulo: capitulo102 as Capitulo, audio: audio102 as AudioCapitulo },
   { capitulo: capitulo103 as Capitulo, audio: audio103 as AudioCapitulo },
+  { capitulo: capitulo201 as Capitulo, audio: audio201 as AudioCapitulo },
 ];

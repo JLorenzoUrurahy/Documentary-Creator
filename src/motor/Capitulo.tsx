@@ -574,7 +574,10 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
           {capitulo.titulo}
         </div>
       )}
-      {tatico ? <Visor coordenadas={!naAbertura} /> : null}
+      {tatico ? <Visor
+          // No tema "latitude" o ano da cena já ocupa esse canto.
+          coordenadas={!naAbertura && capitulo.tema !== "latitude"}
+        /> : null}
       <Ano trechos={trechos} />
       <div
         style={{
