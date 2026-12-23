@@ -38,7 +38,7 @@ export const MapaSatelite: React.FC<{ plano: PlanoSatelite; duracao: number }> =
   const quadro = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { delayRender, continueRender } = useDelayRender();
-  const [espera] = useState(() => delayRender("Montando o mapa de satélite"));
+  const [espera] = useState(() => delayRender("Montando o mapa de satélite", { timeoutInMilliseconds: 150_000 }));
   const [mapa, setMapa] = useState<maplibregl.Map | null>(null);
   const base = plano.base ?? "sentinel";
   const de = plano.de;

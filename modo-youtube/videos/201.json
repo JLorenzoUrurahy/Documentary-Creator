@@ -113,9 +113,59 @@
  "proximo": "Como os drones transformaram as guerras",
  "trilha": [
   {
-   "arquivo": "youtube/sons/tensao.mp3",
-   "volume": 0.4,
-   "licenca": "Sintetizada por scripts/sons.sh"
+   "arquivo": "youtube/musicas/misterio.mp3",
+   "de": "a01-gancho",
+   "ate": "a02-pergunta",
+   "volume": 0.5,
+   "licenca": "Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  {
+   "arquivo": "youtube/musicas/investigacao.mp3",
+   "de": "b01-donovan",
+   "ate": "b04-negar",
+   "volume": 0.5,
+   "licenca": "Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  {
+   "arquivo": "youtube/musicas/tensao.mp3",
+   "de": "c01-ira",
+   "ate": "c03-admissao",
+   "volume": 0.5,
+   "licenca": "Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  {
+   "arquivo": "youtube/musicas/sombrio.mp3",
+   "de": "d01-guatemala",
+   "ate": "d03-custo",
+   "volume": 0.5,
+   "licenca": "Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  {
+   "arquivo": "youtube/musicas/perseguicao.mp3",
+   "de": "e01-cuba",
+   "ate": "f02-separar",
+   "volume": 0.5,
+   "licenca": "Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  {
+   "arquivo": "youtube/musicas/nota.mp3",
+   "de": "g01-joias",
+   "ate": "g02-colby",
+   "volume": 0.5,
+   "licenca": "Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  {
+   "arquivo": "youtube/musicas/climax.mp3",
+   "de": "h01-church",
+   "ate": "h03-freio",
+   "volume": 0.5,
+   "licenca": "Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  {
+   "arquivo": "youtube/musicas/reflexao.mp3",
+   "de": "i01-hoje",
+   "volume": 0.5,
+   "licenca": "Kevin MacLeod (incompetech.com), CC BY 4.0"
   }
  ],
  "silencios": [

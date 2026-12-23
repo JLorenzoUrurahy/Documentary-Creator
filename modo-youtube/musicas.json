@@ -1,0 +1,10 @@
+{
+ "misterio": { "titulo": "Lightless Dawn", "uso": "abertura, pista, dúvida" },
+ "investigacao": { "titulo": "Rising Tide", "uso": "contexto e origens, com pulso" },
+ "tensao": { "titulo": "Crypto", "uso": "operação secreta, espera" },
+ "perseguicao": { "titulo": "I Can Feel it Coming", "uso": "acontecimentos em sequência" },
+ "sombrio": { "titulo": "Despair and Triumph", "uso": "consequências, perdas" },
+ "climax": { "titulo": "Stormfront", "uso": "revelação principal, percussão forte" },
+ "reflexao": { "titulo": "Immersed", "uso": "resposta central e encerramento" },
+ "nota": { "titulo": "Long Note Three", "uso": "base discreta sob fala densa" }
+}

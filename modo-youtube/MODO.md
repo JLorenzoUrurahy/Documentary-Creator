@@ -24,12 +24,14 @@ Se `modo-youtube/node_modules/` não existir, rode `bash modo-youtube/instalar.s
 6. **Narração.** `npm run narrar -- N --custo` e depois `npm run narrar -- N`. Rode a conferência de novo, agora com os tempos reais.
 7. **Render.** `bash modo-youtube/render.sh N`, em segundo plano. Sem `--gl=swangle` o mapa de satélite não abre na nuvem.
 8. **Controle de qualidade.** Percorra a seção 8 do protocolo com uma folha de quadros do MP4 e diga ao usuário o que não pôde conferir, como a pronúncia ouvida.
-9. **Entrega.** MP4, legenda `.srt` (`node scripts/legenda.mjs N out/youtube-N.srt`), título, ideia de thumbnail e a legenda do post seguida do final padrão do canal. No YouTube Studio, a tela final entra nos últimos 20 s: um vídeo em cada moldura e a inscrição no círculo.
+9. **Entrega.** MP4, legenda `.srt` (`node scripts/legenda.mjs N out/youtube-N.srt`), título, ideia de thumbnail e a legenda do post (com os créditos das músicas) seguida do final padrão do canal. No YouTube Studio, a tela final entra nos últimos 20 s: um vídeo em cada moldura e a inscrição no círculo.
 
 ## Som
 
 - Os efeitos (`impacto`, `transicao`, `subida`, `clique`, `papel`) e a base `tensao.mp3` são sintetizados por `scripts/sons.sh`: não têm dono.
-- Música de verdade, só arquivo que o usuário forneceu ou autorizou. Ponha em `public/youtube/N/` e anote a licença no campo `trilha`.
+- Música: `node modo-youtube/scripts/musica.mjs --lista` mostra 8 faixas de Kevin MacLeod (incompetech.com) por clima. No campo `trilha`, use `youtube/musicas/<nome>.mp3` com `de` e `ate`, e troque de faixa quando a história muda de fase, crescendo até o clímax. `musica.mjs N` baixa.
+- A licença é CC BY 4.0: livre para monetizar, mas o crédito na descrição é obrigatório. Cole a saída de `musica.mjs N --creditos` na legenda do post, antes do final padrão. Sem ele, o YouTube pode acusar direitos autorais.
+- Outra música, só arquivo que o usuário forneceu ou faixa com licença conferida na página do autor. Se um download falhar, use `youtube/sons/tensao.mp3`.
 - A trilha baixa sozinha sob a voz. `silencios` a corta por alguns segundos antes de uma revelação.
 
 ## Imagens
