@@ -4,7 +4,7 @@
 //
 //   node scripts/validar.mjs 2
 //   node scripts/validar.mjs caminho/para/arquivo.json   (aceita um bloco avulso)
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -17,7 +17,7 @@ if (!alvo) {
 const arquivo = /^\d+$/.test(alvo) ? join(raiz, "src/capitulos", `capitulo-${alvo}.json`) : alvo;
 const capitulo = JSON.parse(readFileSync(arquivo, "utf8"));
 
-const TIPOS = ["titulo", "mapa", "cartao", "comparacao", "perfil", "linha", "linhagem", "citacao", "tabela", "etapas", "quadros", "esquema", "abertura", "capa", "lista", "alerta", "radial", "pergunta", "encerramento"];
+const TIPOS = ["titulo", "mapa", "cidade", "cartao", "comparacao", "perfil", "linha", "linhagem", "citacao", "tabela", "etapas", "quadros", "esquema", "abertura", "capa", "lista", "alerta", "radial", "pergunta", "encerramento"];
 const mostrado = (texto) => texto.replace(/\[([^|\]]+)\|[^\]]+\]/g, "$1");
 const normalizar = (texto) =>
   texto
@@ -88,7 +88,12 @@ capitulo.cenas.forEach((cena, n) => {
       if (no.pai && !nos.has(no.pai)) erros.push(`${onde}: nó "${no.id}" aponta para pai inexistente`);
     });
   }
-  if (cena.tipo === "mapa") {
+  if (cena.tipo === "cidade") {
+    if (!existsSync(join(raiz, "public/osm", `${cena.area}.json`))) {
+      erros.push(`${onde}: falta public/osm/${cena.area}.json (rode node scripts/osm.mjs ${cena.area} <latitude> <longitude>)`);
+    }
+  }
+  if (cena.tipo === "mapa" || cena.tipo === "cidade") {
     const pontos = [...(cena.lugares ?? []).map((l) => l.coord), ...(cena.rotas ?? []).flatMap((r) => r.pontos)];
     for (const ponto of pontos) {
       if (!Array.isArray(ponto) || Math.abs(ponto[0]) > 180 || Math.abs(ponto[1]) > 90) {

@@ -100,6 +100,19 @@ export type CenaMapa = Base & {
   rotas?: { pontos: Coord[]; quando?: string; ate?: string }[];
 };
 
+// Cidade em 3D com dados do OpenStreetMap. "area" é o nome usado em
+// scripts/osm.mjs (public/osm/<area>.json). "camera": ângulos em graus de
+// onde a órbita começa e termina; distância e altura em múltiplos do raio.
+export type CenaCidade = Base & {
+  tipo: "cidade";
+  titulo?: string;
+  area: string;
+  camera?: { de?: number; ate?: number; distancia?: number; altura?: number };
+  // Nomes de prédios (como estão no OpenStreetMap) que não devem ser desenhados.
+  ocultar?: string[];
+  lugares?: { nome: string; coord: Coord; altura?: number; quando?: string; destaque?: boolean }[];
+};
+
 export type CenaLinhagem = Base & {
   tipo: "linhagem";
   titulo?: string;
@@ -245,6 +258,7 @@ export type Cena =
   | CenaPerfil
   | CenaLinha
   | CenaMapa
+  | CenaCidade
   | CenaLinhagem
   | CenaCitacao;
 

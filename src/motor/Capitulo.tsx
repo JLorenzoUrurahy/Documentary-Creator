@@ -32,6 +32,7 @@ import {
   Titulo,
 } from "./cenas/basicas";
 import { Mapa } from "./cenas/Mapa";
+import { Cidade } from "./cenas/Cidade";
 import { Esquema, Etapas, Quadros, Tabela } from "./cenas/tecnicas";
 import {
   Abertura,
@@ -68,6 +69,8 @@ const desenhar = (cena: Cena, ritmo: Ritmo) => {
       return <Linha cena={cena} ritmo={ritmo} />;
     case "mapa":
       return <Mapa cena={cena} ritmo={ritmo} />;
+    case "cidade":
+      return <Cidade cena={cena} ritmo={ritmo} />;
     case "linhagem":
       return <Linhagem cena={cena} ritmo={ritmo} />;
     case "citacao":

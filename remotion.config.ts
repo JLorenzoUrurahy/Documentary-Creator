@@ -10,4 +10,7 @@ import { Config } from "@remotion/cli/config";
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
+// three.js (cena "cidade") precisa de WebGL; "swangle" desenha por software e
+// funciona também sem placa de vídeo (nuvem). Com placa, "angle" é mais rápido.
+Config.setChromiumOpenGlRenderer("swangle");
 Config.setDefaultPremountInSeconds(2);

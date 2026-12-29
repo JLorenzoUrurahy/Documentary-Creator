@@ -23,8 +23,9 @@ O usuário dá o tema num parágrafo e espera o vídeo. Siga sozinho por todas a
 
 ## Como escrever um capítulo
 
-- Tipos de cena: `titulo`, `mapa`, `cartao`, `comparacao`, `perfil`, `linha`, `linhagem`, `citacao`. Varie: nunca mais de duas cenas seguidas do mesmo tipo.
+- Tipos de cena: `titulo`, `mapa`, `cidade`, `cartao`, `comparacao`, `perfil`, `linha`, `linhagem`, `citacao`. Varie: nunca mais de duas cenas seguidas do mesmo tipo.
 - Cada cena narrada tem de 60 a 110 palavras. O tamanho do capítulo segue `roteiro/PLANO.md`. Um capítulo de 30 minutos tem 4 blocos de 12 a 13 cenas (cerca de 4.200 palavras); pesquise e escreva os blocos em paralelo com subagentes, um arquivo por bloco, e junte depois.
+- `cidade` mostra um lugar em 3D (three.js) com prédios, ruas, rios e parques do OpenStreetMap, câmera em órbita e `lugares` marcados. Antes, baixe a área com `node scripts/osm.mjs <nome> <latitude> <longitude> [raio até 1500]`, que grava `public/osm/<nome>.json` (entra no git). O mapa é o de hoje: em cena histórica é ambientação, não reconstituição. Monumento pode sair como bloco: o script lista os prédios altos com nome e `ocultar` tira os que atrapalham. O crédito do OpenStreetMap aparece sozinho e é obrigatório (ODbL). Renderiza devagar (cerca de 4 quadros por segundo): use em uma ou duas cenas por capítulo.
 - Em todo `perfil` de pessoa real, preencha `wiki` com o título do artigo dela na Wikipedia: é o que permite buscar a foto.
 - A segunda cena é sempre o `titulo` do capítulo, sem narração, com `duracao: 5`. A primeira é um gancho. A última puxa o capítulo seguinte.
 - `"quando": "trecho da narração"` faz o elemento entrar na hora em que o trecho é falado. Use em todo item, lugar, evento e nó. O trecho precisa existir na narração da cena, com as mesmas palavras.
