@@ -42,17 +42,18 @@ Duração aproximada: 2 min 13 s.
 
 ## Conferir antes de publicar
 
-- [CONFERIR] Área oficial (2.166.086 km²) e parcela sob gelo (cerca de 80%): conferir na fonte antes de publicar.
+- [CONFERIR] Parcela sob gelo: o Conselho Nórdico diz quase 80%; o Statistics Greenland, cerca de 81%. A narração diz cerca de quatro quintos.
 - [CONFERIR] População: 56.740 em 1º de janeiro de 2026 (Statistics Greenland); atualizar se sair número novo.
 - [CONFERIR] A oferta de 1946: a maioria das fontes atribui a Byrnes (telegrama no FRUS); o History.com cita William Trimble. Não há resposta formal da Dinamarca nos arquivos: o roteiro diz só que o negócio nunca saiu.
 - [CONFERIR] Thule: a Wikipedia dá obras de 1951 a 1953; a enciclopédia dinamarquesa diz que a base ficou pronta em 1952. O roteiro cita só o acordo de 1951.
-- [CONFERIR] 2025: conferir as declarações mais recentes de Washington sobre a ilha na semana da publicação.
+- [CONFERIR] 2025 e depois: em janeiro de 2026 a Chatham House já discutia um acordo-quadro de Washington sobre a Groenlândia, que não pesquisei. Atualizar a última cena da linha do tempo antes de publicar.
 
 ## Fontes
 
 - [FRUS 1947, vol. III, doc. 414 (Departamento de Estado dos EUA)](https://history.state.gov/historicaldocuments/frus1947v03/d414)
 - [Deseret News / AP, 2 mai. 1991: Records show U.S. bid to buy Greenland](https://www.deseret.com/1991/5/2/18918559/records-show-u-s-bid-to-buy-greenland/)
-- [NPR / WGBH, 22 ago. 2019: Did Harry Truman really try to buy Greenland?](https://www.wgbh.org/news/2019-08-22/fact-check-did-harry-truman-really-try-to-buy-greenland-back-in-the-day)
+- [National Geographic: a história das tentativas dos EUA de comprar a Groenlândia](https://www.nationalgeographic.com/history/article/greenland-us-purchase-history-wwii)
+- [Council on Foreign Relations: Greenland's independence and U.S. interests (Lei de Autogoverno de 2009)](https://www.cfr.org/article/greenlands-independence-what-would-mean-us-interests)
 - [Statistics Greenland: população em 1º de janeiro de 2026](https://stat.gl/publ/en/BE/202601/contents/Population estimates.htm)
 - [Conselho Nórdico: Facts about Greenland](https://www.norden.org/en/information/facts-about-Greenland)
 - [U.S. Space Force, 6 abr. 2023: Thule Air Base gets new name](https://www.spaceforce.mil/News/Article/3355840)
