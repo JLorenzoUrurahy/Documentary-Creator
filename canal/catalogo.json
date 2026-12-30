@@ -1,0 +1,1591 @@
+{
+ "canal": "Latitude Zero",
+ "origem": "Dossiê editorial \"Latitude Zero: 200 ideias de documentários\" (ARKEN, 2026)",
+ "pilares": [
+  {
+   "numero": "01",
+   "tema": "Geopolítica e poder global",
+   "playlist": {
+    "pt": "Poder Global",
+    "en": "Global Power",
+    "es": "Poder Global"
+   },
+   "fatia": 20,
+   "cenas": [
+    "atlas",
+    "mapa",
+    "numero",
+    "comparacao"
+   ]
+  },
+  {
+   "numero": "02",
+   "tema": "Inteligência, espionagem e segredos de Estado",
+   "playlist": {
+    "pt": "Arquivos Secretos",
+    "en": "Classified Files",
+    "es": "Archivos Secretos"
+   },
+   "fatia": 15,
+   "cenas": [
+    "dossie",
+    "mural",
+    "perfil",
+    "linha"
+   ]
+  },
+  {
+   "numero": "03",
+   "tema": "Geografia, fronteiras e países incomuns",
+   "playlist": {
+    "pt": "Além das Fronteiras",
+    "en": "Beyond the Borders",
+    "es": "Más Allá de las Fronteras"
+   },
+   "fatia": 10,
+   "cenas": [
+    "atlas",
+    "mapa",
+    "numero",
+    "cidade"
+   ]
+  },
+  {
+   "numero": "04",
+   "tema": "Defesa, tecnologia militar e guerras do futuro",
+   "playlist": {
+    "pt": "Guerras do Futuro",
+    "en": "Future Warfare",
+    "es": "Guerras del Futuro"
+   },
+   "fatia": 15,
+   "cenas": [
+    "esquema",
+    "tabela",
+    "comparacao",
+    "atlas"
+   ]
+  },
+  {
+   "numero": "05",
+   "tema": "História, ascensão e queda de impérios",
+   "playlist": {
+    "pt": "Ascensão e Queda",
+    "en": "Rise & Fall",
+    "es": "Auge y Caída"
+   },
+   "fatia": 8,
+   "cenas": [
+    "linha",
+    "atlas",
+    "perfil",
+    "citacao"
+   ]
+  },
+  {
+   "numero": "06",
+   "tema": "Crime organizado e redes criminosas internacionais",
+   "playlist": {
+    "pt": "Impérios do Crime",
+    "en": "Criminal Empires",
+    "es": "Imperios del Crimen"
+   },
+   "fatia": 7,
+   "cenas": [
+    "mural",
+    "linhagem",
+    "mapa",
+    "perfil"
+   ]
+  },
+  {
+   "numero": "07",
+   "tema": "Megaestruturas, engenharia e logística mundial",
+   "playlist": {
+    "pt": "Engenharia do Mundo",
+    "en": "World Engineering",
+    "es": "Ingeniería del Mundo"
+   },
+   "fatia": 5,
+   "cenas": [
+    "cidade",
+    "etapas",
+    "numero",
+    "atlas"
+   ]
+  },
+  {
+   "numero": "08",
+   "tema": "Negócios, bilionários e impérios empresariais",
+   "playlist": {
+    "pt": "Impérios Empresariais",
+    "en": "Corporate Empires",
+    "es": "Imperios Empresariales"
+   },
+   "fatia": 5,
+   "cenas": [
+    "numero",
+    "linha",
+    "tabela",
+    "perfil"
+   ]
+  },
+  {
+   "numero": "09",
+   "tema": "Investigações, desaparecimentos e mistérios reais",
+   "playlist": {
+    "pt": "Casos Não Resolvidos",
+    "en": "Unsolved Files",
+    "es": "Casos Sin Resolver"
+   },
+   "fatia": 10,
+   "cenas": [
+    "mural",
+    "dossie",
+    "linha",
+    "pergunta"
+   ]
+  },
+  {
+   "numero": "10",
+   "tema": "Inteligência artificial e tecnologias disruptivas",
+   "playlist": {
+    "pt": "Inteligência do Futuro",
+    "en": "Future Intelligence",
+    "es": "Inteligencia del Futuro"
+   },
+   "fatia": 5,
+   "cenas": [
+    "etapas",
+    "quadros",
+    "comparacao",
+    "numero"
+   ]
+  }
+ ],
+ "prioridades": [
+  "02.01",
+  "01.02",
+  "04.01",
+  "03.05",
+  "09.02",
+  "10.01",
+  "01.13",
+  "04.13",
+  "08.03",
+  "01.04",
+  "04.17",
+  "05.17",
+  "02.05",
+  "10.02",
+  "10.06",
+  "07.04",
+  "05.05",
+  "06.06",
+  "08.04",
+  "09.01"
+ ],
+ "ideias": [
+  {
+   "codigo": "01.01",
+   "en": "Why Is Afghanistan So Difficult to Control?",
+   "pt": "Por que é tão difícil controlar o Afeganistão?",
+   "es": "¿Por qué es tan difícil controlar Afganistán?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.02",
+   "en": "Why Greenland Matters So Much",
+   "pt": "Por que a Groenlândia é tão importante?",
+   "es": "¿Por qué Groenlandia es tan importante?",
+   "situacao": "pronto",
+   "episodio": 201
+  },
+  {
+   "codigo": "01.03",
+   "en": "The Global Race for the Arctic",
+   "pt": "A corrida mundial pelo Ártico",
+   "es": "La carrera mundial por el Ártico",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.04",
+   "en": "Why Brazil Could Become a Superpower",
+   "pt": "Por que o Brasil poderia se tornar uma superpotência?",
+   "es": "¿Por qué Brasil podría convertirse en una superpotencia?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.05",
+   "en": "The Geography That Makes China Vulnerable",
+   "pt": "A geografia que torna a China vulnerável",
+   "es": "La geografía que hace vulnerable a China",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.06",
+   "en": "Why the World Cannot Ignore the Strait of Hormuz",
+   "pt": "Por que o mundo não pode ignorar o Estreito de Ormuz?",
+   "es": "¿Por qué el mundo no puede ignorar el estrecho de Ormuz?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.07",
+   "en": "Why Africa Is a New Arena for Great Power Competition",
+   "pt": "Por que a África é o próximo palco da disputa entre potências?",
+   "es": "¿Por qué África es un nuevo escenario de disputa entre potencias?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.08",
+   "en": "Why the United States Became a Superpower",
+   "pt": "Por que os Estados Unidos se tornaram uma superpotência?",
+   "es": "¿Por qué Estados Unidos se convirtió en una superpotencia?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.09",
+   "en": "How Singapore Turned Geography Into Power",
+   "pt": "Como Singapura transformou geografia em poder",
+   "es": "Cómo Singapur convirtió la geografía en poder",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.10",
+   "en": "Why the South China Sea Matters to the Entire World",
+   "pt": "Por que o Mar do Sul da China importa para o mundo inteiro?",
+   "es": "¿Por qué el mar de China Meridional importa al mundo entero?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.11",
+   "en": "Why Turkey Is One of the World's Most Strategic Countries",
+   "pt": "Por que a Turquia é um dos países mais estratégicos do planeta?",
+   "es": "¿Por qué Turquía es uno de los países más estratégicos del planeta?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.12",
+   "en": "Why China Invests Billions in Africa",
+   "pt": "Por que a China investe bilhões na África?",
+   "es": "¿Por qué China invierte miles de millones en África?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.13",
+   "en": "What If the Dollar Lost Its Global Dominance?",
+   "pt": "O que aconteceria se o dólar perdesse sua hegemonia mundial?",
+   "es": "¿Qué pasaría si el dólar perdiera su hegemonía mundial?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.14",
+   "en": "How Saudi Arabia Plans for a Post-Oil Future",
+   "pt": "Como a Arábia Saudita pretende sobreviver ao fim da era do petróleo?",
+   "es": "¿Cómo planea Arabia Saudita sobrevivir al fin de la era del petróleo?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.15",
+   "en": "Why Great Powers Compete for Influence Over Taiwan",
+   "pt": "Por que tantas potências disputam influência sobre Taiwan?",
+   "es": "¿Por qué tantas potencias compiten por influir en Taiwán?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.16",
+   "en": "India's Quiet Power: A New Superpower in the Making?",
+   "pt": "O poder silencioso da Índia: nasce uma nova superpotência?",
+   "es": "El poder silencioso de India: ¿una nueva superpotencia?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.17",
+   "en": "Why the World Depends on Rare Earth Elements",
+   "pt": "Por que o mundo depende tanto das terras raras?",
+   "es": "¿Por qué el mundo depende tanto de las tierras raras?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.18",
+   "en": "The Strategic Importance of the Amazon",
+   "pt": "A verdadeira importância estratégica da Amazônia",
+   "es": "La verdadera importancia estratégica de la Amazonía",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.19",
+   "en": "Why France Still Has Territories Across the World",
+   "pt": "Por que a França ainda possui territórios espalhados pelo mundo?",
+   "es": "¿Por qué Francia aún posee territorios repartidos por el mundo?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "01.20",
+   "en": "BRICS: A Challenge to Western Dominance or Just a Promise?",
+   "pt": "BRICS: uma ameaça à hegemonia ocidental ou apenas uma promessa?",
+   "es": "BRICS: ¿un desafío a la hegemonía occidental o solo una promesa?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.01",
+   "en": "The Secret History of the CIA",
+   "pt": "A história secreta da CIA",
+   "es": "La historia secreta de la CIA",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.02",
+   "en": "How the KGB Became a Global Power",
+   "pt": "Como a KGB se tornou uma potência global",
+   "es": "Cómo la KGB se convirtió en una potencia mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.03",
+   "en": "The Spy Who Changed the Cold War",
+   "pt": "O espião que mudou a Guerra Fria",
+   "es": "El espía que cambió la Guerra Fría",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.04",
+   "en": "Inside the Five Eyes Alliance",
+   "pt": "Por dentro da aliança Five Eyes",
+   "es": "Dentro de la alianza Five Eyes",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.05",
+   "en": "The Secret History of Project MKUltra",
+   "pt": "A história secreta do Projeto MKUltra",
+   "es": "La historia secreta del Proyecto MKUltra",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.06",
+   "en": "The Double Agent Who Fooled the Nazis",
+   "pt": "O agente duplo que enganou os nazistas",
+   "es": "El agente doble que engañó a los nazis",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.07",
+   "en": "How Mossad Became a Global Intelligence Power",
+   "pt": "Como o Mossad se tornou uma potência mundial de inteligência",
+   "es": "Cómo el Mosad se convirtió en una potencia mundial de inteligencia",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.08",
+   "en": "The Secret World Beneath Cold War Berlin",
+   "pt": "O mundo secreto sob a Berlim da Guerra Fria",
+   "es": "El mundo secreto bajo el Berlín de la Guerra Fría",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.09",
+   "en": "Breaking Enigma: The Secret That Changed World War II",
+   "pt": "Decifrando Enigma: o segredo que mudou a Segunda Guerra Mundial",
+   "es": "Descifrando Enigma: el secreto que cambió la Segunda Guerra Mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.10",
+   "en": "The Soviet Spy Network Inside the Manhattan Project",
+   "pt": "A rede de espionagem soviética dentro do Projeto Manhattan",
+   "es": "La red de espionaje soviético dentro del Proyecto Manhattan",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.11",
+   "en": "The Cambridge Five: Soviet Spies Inside Britain's Elite",
+   "pt": "Cambridge Five: os espiões soviéticos infiltrados na elite britânica",
+   "es": "Los cinco de Cambridge: espías soviéticos en la élite británica",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.12",
+   "en": "The Stasi: The State That Spied on Its Own Citizens",
+   "pt": "A história da Stasi: o Estado que vigiava seus próprios cidadãos",
+   "es": "La Stasi: el Estado que espiaba a sus propios ciudadanos",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.13",
+   "en": "Edward Snowden and the Exposure of Global Surveillance",
+   "pt": "Edward Snowden e a revelação da vigilância global",
+   "es": "Edward Snowden y la revelación de la vigilancia global",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.14",
+   "en": "The Secret History of Spy Satellites",
+   "pt": "A história secreta dos satélites espiões",
+   "es": "La historia secreta de los satélites espía",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.15",
+   "en": "Operation Mincemeat: The Deception That Fooled Nazi Germany",
+   "pt": "Operação Mincemeat: como uma mentira enganou a Alemanha nazista",
+   "es": "Operación Carne Picada: el engaño que burló a la Alemania nazi",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.16",
+   "en": "The History of British Intelligence: Inside MI6",
+   "pt": "A história da inteligência britânica: por dentro do MI6",
+   "es": "La historia de la inteligencia británica: dentro del MI6",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.17",
+   "en": "The Silent War Between the CIA and the KGB",
+   "pt": "A guerra silenciosa entre a CIA e a KGB",
+   "es": "La guerra silenciosa entre la CIA y la KGB",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.18",
+   "en": "Oleg Penkovsky: The Spy Who Helped Avert Nuclear War",
+   "pt": "O espião que ajudou a evitar uma guerra nuclear: Oleg Penkovsky",
+   "es": "Oleg Penkovski: el espía que ayudó a evitar una guerra nuclear",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.19",
+   "en": "The History of Industrial and Technological Espionage",
+   "pt": "A história da espionagem industrial e tecnológica",
+   "es": "La historia del espionaje industrial y tecnológico",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "02.20",
+   "en": "The Declassified Files That Changed Our Understanding of the Cold War",
+   "pt": "Os arquivos desclassificados que mudaram nossa compreensão da Guerra Fria",
+   "es": "Los archivos desclasificados que cambiaron nuestra visión de la Guerra Fría",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.01",
+   "en": "Why So Many Canadians Live Near the US Border",
+   "pt": "Por que tantos canadenses vivem perto da fronteira americana?",
+   "es": "¿Por qué tantos canadienses viven cerca de la frontera estadounidense?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.02",
+   "en": "Why Russia Is So Large",
+   "pt": "Por que a Rússia é tão grande?",
+   "es": "¿Por qué Rusia es tan grande?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.03",
+   "en": "The Strangest Border in Europe",
+   "pt": "A fronteira mais estranha da Europa",
+   "es": "La frontera más extraña de Europa",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.04",
+   "en": "The Countries That Could Disappear",
+   "pt": "Os países que podem desaparecer",
+   "es": "Los países que podrían desaparecer",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.05",
+   "en": "Why Australia Is Almost Empty",
+   "pt": "Por que a Austrália é quase vazia?",
+   "es": "¿Por qué Australia está casi vacía?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.06",
+   "en": "Why Africa Is Bigger Than You Think",
+   "pt": "Por que a África é maior do que você imagina?",
+   "es": "¿Por qué África es más grande de lo que imaginas?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.07",
+   "en": "Why Russia Owns an Isolated Territory Between European Countries",
+   "pt": "Por que a Rússia possui um território isolado entre países europeus?",
+   "es": "¿Por qué Rusia posee un territorio aislado entre países europeos?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.08",
+   "en": "Borneo: The Island Divided Between Three Countries",
+   "pt": "Bornéu: a ilha dividida entre três países",
+   "es": "Borneo: la isla dividida entre tres países",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.09",
+   "en": "Why Most of Egypt Is Uninhabited",
+   "pt": "Por que a maior parte do Egito é desabitada?",
+   "es": "¿Por qué la mayor parte de Egipto está deshabitada?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.10",
+   "en": "Why Brazil Has Four Time Zones",
+   "pt": "Por que o Brasil possui quatro fusos horários?",
+   "es": "¿Por qué Brasil tiene cuatro husos horarios?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.11",
+   "en": "Why Two Countries Exist Inside Italy",
+   "pt": "Por que existem dois países dentro da Itália?",
+   "es": "¿Por qué existen dos países dentro de Italia?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.12",
+   "en": "How Alaska Became Part of the United States",
+   "pt": "Como o Alasca se tornou território dos Estados Unidos?",
+   "es": "¿Cómo pasó Alaska a formar parte de Estados Unidos?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.13",
+   "en": "Why Bolivia Lost Its Access to the Sea",
+   "pt": "Por que a Bolívia perdeu seu acesso ao mar?",
+   "es": "¿Por qué Bolivia perdió su acceso al mar?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.14",
+   "en": "The Strange Border Between Belgium and the Netherlands",
+   "pt": "A estranha fronteira entre a Bélgica e os Países Baixos",
+   "es": "La extraña frontera entre Bélgica y los Países Bajos",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.15",
+   "en": "Why Brazil Built Its Capital in the Middle of the Country",
+   "pt": "Por que a capital do Brasil foi construída no meio do país?",
+   "es": "¿Por qué Brasil construyó su capital en el interior del país?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.16",
+   "en": "Countries Without Broad International Recognition",
+   "pt": "Os países que existem sem reconhecimento internacional amplo",
+   "es": "Los países sin amplio reconocimiento internacional",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.17",
+   "en": "Why Indonesia Is Building a New Capital",
+   "pt": "Por que a Indonésia está construindo uma nova capital?",
+   "es": "¿Por qué Indonesia está construyendo una nueva capital?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.18",
+   "en": "The Territory Spain and France Govern in Turns",
+   "pt": "O território que a Espanha e a França administram alternadamente",
+   "es": "El territorio que España y Francia administran por turnos",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.19",
+   "en": "Why Chile Is So Long and Narrow",
+   "pt": "Por que o Chile é tão comprido e estreito?",
+   "es": "¿Por qué Chile es tan largo y estrecho?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "03.20",
+   "en": "How a Narrow Corridor Can Change a Nation's Future",
+   "pt": "Como um pequeno corredor territorial pode mudar o destino de uma nação?",
+   "es": "¿Cómo puede un pequeño corredor territorial cambiar el destino de una nación?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.01",
+   "en": "How Drones Changed Modern Warfare",
+   "pt": "Como os drones transformaram as guerras modernas",
+   "es": "Cómo los drones transformaron las guerras modernas",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.02",
+   "en": "The Rise of Autonomous Defense Systems",
+   "pt": "A ascensão dos sistemas autônomos de defesa",
+   "es": "El auge de los sistemas autónomos de defensa",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.03",
+   "en": "Why Aircraft Carriers Are So Expensive",
+   "pt": "Por que os porta-aviões são tão caros?",
+   "es": "¿Por qué los portaaviones son tan caros?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.04",
+   "en": "The Future of Military Satellites",
+   "pt": "O futuro dos satélites militares",
+   "es": "El futuro de los satélites militares",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.05",
+   "en": "The Global Race for Sixth-Generation Fighters",
+   "pt": "A corrida mundial pelos caças de sexta geração",
+   "es": "La carrera mundial por los cazas de sexta generación",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.06",
+   "en": "Why the World Is Racing to Develop Counter-Drone Technology",
+   "pt": "Por que o mundo está correndo para desenvolver tecnologias antidrones?",
+   "es": "¿Por qué el mundo corre para desarrollar tecnologías antidrones?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.07",
+   "en": "The Hidden Infrastructure Behind Modern Warfare",
+   "pt": "A infraestrutura invisível por trás das guerras modernas",
+   "es": "La infraestructura invisible detrás de las guerras modernas",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.08",
+   "en": "How Stealth Technology Changed Military Aviation",
+   "pt": "Como a tecnologia stealth transformou a aviação militar",
+   "es": "Cómo la tecnología furtiva transformó la aviación militar",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.09",
+   "en": "Why Nuclear Submarines Are So Expensive",
+   "pt": "Por que os submarinos nucleares são tão caros?",
+   "es": "¿Por qué los submarinos nucleares son tan caros?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.10",
+   "en": "How Space Became the Next Military Frontier",
+   "pt": "Como o espaço se tornou a próxima fronteira militar",
+   "es": "Cómo el espacio se convirtió en la próxima frontera militar",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.11",
+   "en": "The New Global Arms Race",
+   "pt": "A nova corrida armamentista mundial",
+   "es": "La nueva carrera armamentística mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.12",
+   "en": "How AI Is Transforming the Defense Industry",
+   "pt": "Como a inteligência artificial está transformando a indústria de defesa",
+   "es": "Cómo la inteligencia artificial transforma la industria de defensa",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.13",
+   "en": "Area 51: The History of Secret Military Projects",
+   "pt": "A história dos projetos militares secretos da Área 51",
+   "es": "Área 51: la historia de los proyectos militares secretos",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.14",
+   "en": "The Evolution of Unmanned Aircraft: From Prototypes to Modern Drones",
+   "pt": "A evolução das aeronaves não tripuladas: dos primeiros protótipos aos drones modernos",
+   "es": "La evolución de las aeronaves no tripuladas: de los prototipos a los drones modernos",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.15",
+   "en": "Why NATO Continues to Invest in Air Defense",
+   "pt": "Por que a OTAN continua investindo em defesa aérea?",
+   "es": "¿Por qué la OTAN sigue invirtiendo en defensa aérea?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.16",
+   "en": "The SR-71 Blackbird: The Aircraft That Defied Speed Limits",
+   "pt": "A história do SR-71 Blackbird: o avião que desafiou os limites da velocidade",
+   "es": "SR-71 Blackbird: el avión que desafió los límites de la velocidad",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.17",
+   "en": "How Israel Became a Defense Technology Powerhouse",
+   "pt": "Como Israel se tornou uma potência em tecnologia de defesa",
+   "es": "Cómo Israel se convirtió en una potencia tecnológica de defensa",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.18",
+   "en": "The Future of Electronic Warfare",
+   "pt": "O futuro da guerra eletrônica",
+   "es": "El futuro de la guerra electrónica",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.19",
+   "en": "The Global Race for Hypersonic Technology",
+   "pt": "A corrida global pela tecnologia hipersônica",
+   "es": "La carrera mundial por la tecnología hipersónica",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "04.20",
+   "en": "How the Defense Industry Shapes the Global Economy and Innovation",
+   "pt": "Como a indústria de defesa influencia a economia e a inovação tecnológica mundial",
+   "es": "Cómo la industria de defensa influye en la economía y la innovación mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.01",
+   "en": "Why the Roman Empire Collapsed",
+   "pt": "Por que o Império Romano entrou em colapso?",
+   "es": "¿Por qué colapsó el Imperio romano?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.02",
+   "en": "The Rise and Fall of the British Empire",
+   "pt": "A ascensão e queda do Império Britânico",
+   "es": "El auge y la caída del Imperio británico",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.03",
+   "en": "How Portugal Built a Global Empire",
+   "pt": "Como Portugal construiu um império global",
+   "es": "Cómo Portugal construyó un imperio global",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.04",
+   "en": "The Forgotten Empire of Mali",
+   "pt": "O império esquecido do Mali",
+   "es": "El imperio olvidado de Malí",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.05",
+   "en": "Why the Soviet Union Disappeared",
+   "pt": "Por que a União Soviética desapareceu?",
+   "es": "¿Por qué desapareció la Unión Soviética?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.06",
+   "en": "How the Mongols Built History's Largest Contiguous Land Empire",
+   "pt": "Como os mongóis construíram o maior império terrestre contínuo da história",
+   "es": "Cómo los mongoles construyeron el mayor imperio terrestre continuo de la historia",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.07",
+   "en": "The Empire That Ruled Constantinople for Centuries",
+   "pt": "O império que controlou Constantinopla durante séculos",
+   "es": "El imperio que dominó Constantinopla durante siglos",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.08",
+   "en": "How Japan Became an Imperial Power",
+   "pt": "Como o Japão se tornou uma potência imperial",
+   "es": "Cómo Japón se convirtió en una potencia imperial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.09",
+   "en": "Why the Spanish Empire Lost Its Dominance",
+   "pt": "Por que o Império Espanhol perdeu sua hegemonia?",
+   "es": "¿Por qué el Imperio español perdió su hegemonía?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.10",
+   "en": "The Incas: Building an Empire Without Wheeled Transport",
+   "pt": "A civilização inca: como construir um império sem transporte sobre rodas",
+   "es": "Los incas: cómo construir un imperio sin transporte sobre ruedas",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.11",
+   "en": "The Rise and Fall of the Ottoman Empire",
+   "pt": "A ascensão e queda do Império Otomano",
+   "es": "El auge y la caída del Imperio otomano",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.12",
+   "en": "How Alexander the Great Transformed the Ancient World",
+   "pt": "Como Alexandre, o Grande, transformou o mundo antigo",
+   "es": "Cómo Alejandro Magno transformó el mundo antiguo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.13",
+   "en": "How Germany Rebuilt Its Economic Influence After World War II",
+   "pt": "Por que a Alemanha conquistou tamanha influência econômica após a Segunda Guerra Mundial?",
+   "es": "¿Cómo reconstruyó Alemania su influencia económica tras la Segunda Guerra Mundial?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.14",
+   "en": "The Story of the Civilization That Built the Pyramids",
+   "pt": "A história da civilização que construiu as pirâmides",
+   "es": "La historia de la civilización que construyó las pirámides",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.15",
+   "en": "How the Vikings Reached America Before Columbus",
+   "pt": "Como os vikings chegaram à América antes de Colombo",
+   "es": "Cómo los vikingos llegaron a América antes que Colón",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.16",
+   "en": "The Mysterious Decline of the Maya Cities",
+   "pt": "A misteriosa queda das cidades maias",
+   "es": "La misteriosa caída de las ciudades mayas",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.17",
+   "en": "How China Went From Ancient Empire to Global Power",
+   "pt": "Como a China passou de império milenar a potência global",
+   "es": "Cómo China pasó de imperio milenario a potencia global",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.18",
+   "en": "The Extraordinary History of the Persian Empire",
+   "pt": "A extraordinária história do Império Persa",
+   "es": "La extraordinaria historia del Imperio persa",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.19",
+   "en": "How the Empire of Brazil Rose and Fell",
+   "pt": "Como o Império do Brasil nasceu e desapareceu",
+   "es": "Cómo nació y desapareció el Imperio de Brasil",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "05.20",
+   "en": "Austria-Hungary: The Great Power That Vanished From the Map",
+   "pt": "O Império Austro-Húngaro: a potência que desapareceu do mapa",
+   "es": "El Imperio austrohúngaro: la potencia que desapareció del mapa",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.01",
+   "en": "How the Italian Mafia Became Global",
+   "pt": "Como a máfia italiana se tornou global",
+   "es": "Cómo la mafia italiana se convirtió en una organización global",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.02",
+   "en": "The Rise and Fall of the Medellín Cartel",
+   "pt": "A ascensão e queda do Cartel de Medellín",
+   "es": "El auge y la caída del Cartel de Medellín",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.03",
+   "en": "The History of the Japanese Yakuza",
+   "pt": "A história da Yakuza japonesa",
+   "es": "La historia de la Yakuza japonesa",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.04",
+   "en": "The Global Economics of Organized Crime",
+   "pt": "A economia mundial do crime organizado",
+   "es": "La economía mundial del crimen organizado",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.05",
+   "en": "How Criminal Organizations Influence Governments",
+   "pt": "Como organizações criminosas influenciam governos",
+   "es": "Cómo las organizaciones criminales influyen en los gobiernos",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.06",
+   "en": "The Rise of Brazil's PCC",
+   "pt": "A ascensão do PCC brasileiro",
+   "es": "El auge del PCC brasileño",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.07",
+   "en": "How Prohibition Created a Criminal Empire",
+   "pt": "Como a Lei Seca criou um império criminoso",
+   "es": "Cómo la Ley Seca creó un imperio criminal",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.08",
+   "en": "The Hidden History of the Chinese Triads",
+   "pt": "A história oculta das tríades chinesas",
+   "es": "La historia oculta de las tríadas chinas",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.09",
+   "en": "How the World Fights Money Laundering",
+   "pt": "Como o mundo combate a lavagem de dinheiro",
+   "es": "Cómo el mundo combate el lavado de dinero",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.10",
+   "en": "Inside the Global Fight Against Art Trafficking",
+   "pt": "Por dentro do combate mundial ao tráfico de obras de arte",
+   "es": "Dentro de la lucha mundial contra el tráfico de obras de arte",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.11",
+   "en": "How the 'Ndrangheta Became One of the World's Most Influential Criminal Organizations",
+   "pt": "Como a 'Ndrangheta se tornou uma das organizações criminosas mais influentes do mundo",
+   "es": "Cómo la 'Ndrangheta se convirtió en una de las organizaciones criminales más influyentes del mundo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.12",
+   "en": "The Origins and Expansion of Comando Vermelho",
+   "pt": "A origem e a expansão do Comando Vermelho",
+   "es": "El origen y la expansión del Comando Vermelho",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.13",
+   "en": "The History of Organized Crime in Post-Soviet Russia",
+   "pt": "A história do crime organizado na Rússia pós-soviética",
+   "es": "La historia del crimen organizado en la Rusia postsoviética",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.14",
+   "en": "How Corruption Enabled Criminal Networks to Expand Globally",
+   "pt": "Como a corrupção permitiu a expansão de redes criminosas internacionais",
+   "es": "Cómo la corrupción permitió la expansión de redes criminales internacionales",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.15",
+   "en": "The Illegal Wildlife Trade and Its Consequences",
+   "pt": "O mercado ilegal de animais silvestres e suas consequências",
+   "es": "El comercio ilegal de fauna silvestre y sus consecuencias",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.16",
+   "en": "Why Maritime Piracy Still Exists in the 21st Century",
+   "pt": "Por que a pirataria marítima ainda existe no século XXI?",
+   "es": "¿Por qué la piratería marítima sigue existiendo en el siglo XXI?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.17",
+   "en": "The Global Counterfeiting Industry",
+   "pt": "A indústria global das falsificações",
+   "es": "La industria mundial de las falsificaciones",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.18",
+   "en": "How the FBI Confronted the American Mafia",
+   "pt": "Como o FBI enfrentou a máfia americana",
+   "es": "Cómo el FBI se enfrentó a la mafia estadounidense",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.19",
+   "en": "How Cryptocurrencies Transformed Financial Investigations",
+   "pt": "Como a expansão das criptomoedas transformou as investigações financeiras",
+   "es": "Cómo las criptomonedas transformaron las investigaciones financieras",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "06.20",
+   "en": "The Economic Power of Criminal Organizations in Latin America",
+   "pt": "O poder econômico das organizações criminosas na América Latina",
+   "es": "El poder económico de las organizaciones criminales en América Latina",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.01",
+   "en": "What Happens If the Suez Canal Closes?",
+   "pt": "O que acontece se o Canal de Suez fechar?",
+   "es": "¿Qué ocurre si se cierra el canal de Suez?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.02",
+   "en": "Why Japan Builds Artificial Islands",
+   "pt": "Por que o Japão constrói ilhas artificiais?",
+   "es": "¿Por qué Japón construye islas artificiales?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.03",
+   "en": "The World's Most Expensive Infrastructure Projects",
+   "pt": "Os projetos de infraestrutura mais caros do mundo",
+   "es": "Los proyectos de infraestructura más caros del mundo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.04",
+   "en": "How Undersea Cables Connect the World",
+   "pt": "Como cabos submarinos conectam o mundo",
+   "es": "Cómo los cables submarinos conectan el mundo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.05",
+   "en": "How Dubai Became a Metropolis in the Desert",
+   "pt": "Como Dubai se transformou em uma metrópole no deserto",
+   "es": "Cómo Dubái se convirtió en una metrópoli en el desierto",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.06",
+   "en": "Why the Panama Canal Is So Important",
+   "pt": "Por que o Canal do Panamá é tão importante?",
+   "es": "¿Por qué el canal de Panamá es tan importante?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.07",
+   "en": "How the World Moves Its Shipping Containers",
+   "pt": "Como o mundo movimenta seus contêineres de carga",
+   "es": "Cómo el mundo transporta sus contenedores de carga",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.08",
+   "en": "The Tunnel That Connected Britain to Europe",
+   "pt": "O túnel que conectou o Reino Unido à Europa",
+   "es": "El túnel que conectó el Reino Unido con Europa",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.09",
+   "en": "How Brazil and Paraguay Built a Giant Power Plant",
+   "pt": "Como Brasil e Paraguai construíram uma usina gigantesca",
+   "es": "Cómo Brasil y Paraguay construyeron una central eléctrica gigantesca",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.10",
+   "en": "How the Netherlands Built a Country Against the Ocean",
+   "pt": "Como os Países Baixos construíram um país contra o oceano",
+   "es": "Cómo los Países Bajos construyeron un país frente al océano",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.11",
+   "en": "How China Built Its Vast High-Speed Rail Network",
+   "pt": "Como a China construiu sua gigantesca rede de trens de alta velocidade",
+   "es": "Cómo China construyó su gigantesca red ferroviaria de alta velocidad",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.12",
+   "en": "Why Kansai Airport Was Built on an Artificial Island",
+   "pt": "Por que o Aeroporto de Kansai foi construído sobre uma ilha artificial?",
+   "es": "¿Por qué el aeropuerto de Kansai se construyó sobre una isla artificial?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.13",
+   "en": "The Incredible Engineering Behind the Three Gorges Dam",
+   "pt": "A gigantesca engenharia por trás da Barragem das Três Gargantas",
+   "es": "La gigantesca ingeniería detrás de la presa de las Tres Gargantas",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.14",
+   "en": "How GPS Works and Why the World Depends on It",
+   "pt": "Como o sistema GPS funciona e por que o mundo depende dele?",
+   "es": "¿Cómo funciona el GPS y por qué el mundo depende de él?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.15",
+   "en": "NEOM: Is Saudi Arabia's Futuristic City Really Possible?",
+   "pt": "NEOM: a cidade futurista da Arábia Saudita é realmente viável?",
+   "es": "NEOM: ¿es realmente viable la ciudad futurista de Arabia Saudita?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.16",
+   "en": "How the Trans-Siberian Railway Connected a Continent",
+   "pt": "Como a Ferrovia Transiberiana conectou um continente",
+   "es": "Cómo el ferrocarril transiberiano conectó un continente",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.17",
+   "en": "The Giant Data Centers That Sustain the Internet",
+   "pt": "Os gigantescos centros de dados que sustentam a internet",
+   "es": "Los gigantescos centros de datos que sostienen internet",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.18",
+   "en": "Inside the Engineering of the Global Shipping System",
+   "pt": "Por dentro da engenharia do maior sistema de transporte marítimo do planeta",
+   "es": "Dentro de la ingeniería del sistema mundial de transporte marítimo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.19",
+   "en": "How Las Vegas Survives in the Middle of the Desert",
+   "pt": "Como Las Vegas consegue existir no meio do deserto",
+   "es": "Cómo Las Vegas sobrevive en medio del desierto",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "07.20",
+   "en": "The Extraordinary Engineering of the International Space Station",
+   "pt": "A extraordinária engenharia da Estação Espacial Internacional",
+   "es": "La extraordinaria ingeniería de la Estación Espacial Internacional",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.01",
+   "en": "How Nokia Lost the World",
+   "pt": "Como a Nokia perdeu o mundo",
+   "es": "Cómo Nokia perdió el mundo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.02",
+   "en": "The Rise and Fall of BlackBerry",
+   "pt": "A ascensão e queda da BlackBerry",
+   "es": "El auge y la caída de BlackBerry",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.03",
+   "en": "How BlackRock Became So Powerful",
+   "pt": "Como a BlackRock se tornou tão poderosa",
+   "es": "Cómo BlackRock llegó a ser tan poderosa",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.04",
+   "en": "The Company That Once Ruled India",
+   "pt": "A empresa que um dia governou a Índia",
+   "es": "La empresa que una vez gobernó India",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.05",
+   "en": "How Ferrari Became a Luxury Empire",
+   "pt": "Como a Ferrari se tornou um império do luxo",
+   "es": "Cómo Ferrari se convirtió en un imperio del lujo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.06",
+   "en": "The Rise and Fall of Kodak",
+   "pt": "A ascensão e queda da Kodak",
+   "es": "El auge y la caída de Kodak",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.07",
+   "en": "How LEGO Survived the Brink of Bankruptcy",
+   "pt": "Como a LEGO sobreviveu à beira da falência",
+   "es": "Cómo LEGO sobrevivió al borde de la quiebra",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.08",
+   "en": "How Samsung Became a Global Empire",
+   "pt": "Como a Samsung se tornou um império global",
+   "es": "Cómo Samsung se convirtió en un imperio global",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.09",
+   "en": "The Company That Transformed the Global Oil Industry",
+   "pt": "A empresa que transformou a indústria mundial do petróleo",
+   "es": "La empresa que transformó la industria petrolera mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.10",
+   "en": "The Rise and Collapse of WeWork",
+   "pt": "A ascensão e o colapso da WeWork",
+   "es": "El auge y el colapso de WeWork",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.11",
+   "en": "How Amazon Became a Global Giant",
+   "pt": "Como a Amazon se tornou uma gigante mundial",
+   "es": "Cómo Amazon se convirtió en un gigante mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.12",
+   "en": "How Netflix Defeated Blockbuster",
+   "pt": "Como a Netflix derrotou a Blockbuster",
+   "es": "Cómo Netflix derrotó a Blockbuster",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.13",
+   "en": "The Rise and Fall of Pan Am: The End of an Aviation Empire",
+   "pt": "A ascensão e queda da Pan Am: o fim de um império da aviação",
+   "es": "El auge y la caída de Pan Am: el fin de un imperio de la aviación",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.14",
+   "en": "How Disney Built Its Entertainment Empire",
+   "pt": "Como a Disney construiu seu império do entretenimento",
+   "es": "Cómo Disney construyó su imperio del entretenimiento",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.15",
+   "en": "The Story of the Rockefeller Family",
+   "pt": "A história da família Rockefeller",
+   "es": "La historia de la familia Rockefeller",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.16",
+   "en": "How Red Bull Built an Empire Beyond Drinks",
+   "pt": "Como a Red Bull construiu um império muito além das bebidas",
+   "es": "Cómo Red Bull construyó un imperio más allá de las bebidas",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.17",
+   "en": "How Apple Escaped Bankruptcy and Changed the World",
+   "pt": "Como a Apple escapou da falência e transformou o mundo",
+   "es": "Cómo Apple escapó de la quiebra y cambió el mundo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.18",
+   "en": "How Toyota Became an Industrial Powerhouse",
+   "pt": "Como a Toyota se tornou uma potência industrial",
+   "es": "Cómo Toyota se convirtió en una potencia industrial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.19",
+   "en": "The Rise of Embraer: How Brazil Conquered the Skies",
+   "pt": "A ascensão da Embraer: como o Brasil conquistou os céus",
+   "es": "El auge de Embraer: cómo Brasil conquistó los cielos",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "08.20",
+   "en": "How the Collapse of Lehman Brothers Shook the Global Economy",
+   "pt": "Como o colapso da Lehman Brothers abalou a economia mundial",
+   "es": "Cómo el colapso de Lehman Brothers sacudió la economía mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.01",
+   "en": "The Mystery of D.B. Cooper",
+   "pt": "O mistério de D.B. Cooper",
+   "es": "El misterio de D.B. Cooper",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.02",
+   "en": "What Do We Really Know About Flight MH370?",
+   "pt": "O que realmente sabemos sobre o desaparecimento do voo MH370?",
+   "es": "¿Qué sabemos realmente sobre la desaparición del vuelo MH370?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.03",
+   "en": "The Investigation That Exposed Watergate",
+   "pt": "A investigação que revelou o escândalo Watergate",
+   "es": "La investigación que destapó el escándalo Watergate",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.04",
+   "en": "The Great Unsolved Art Heist: The Gardner Case",
+   "pt": "O grande roubo de arte ainda não solucionado: o caso Gardner",
+   "es": "El gran robo de arte sin resolver: el caso Gardner",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.05",
+   "en": "The Mystery of the Lost Franklin Expedition",
+   "pt": "O mistério da expedição perdida de Franklin",
+   "es": "El misterio de la expedición perdida de Franklin",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.06",
+   "en": "The Strange Disappearance of the Mary Celeste's Crew",
+   "pt": "O estranho desaparecimento da tripulação do Mary Celeste",
+   "es": "La extraña desaparición de la tripulación del Mary Celeste",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.07",
+   "en": "How the Titanic Was Finally Found",
+   "pt": "Como o Titanic finalmente foi encontrado",
+   "es": "Cómo se encontró finalmente el Titanic",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.08",
+   "en": "The Mystery of the Dyatlov Pass Incident",
+   "pt": "O mistério do incidente do Passo Dyatlov",
+   "es": "El misterio del incidente del paso Diátlov",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.09",
+   "en": "The Investigation That Uncovered the Panama Papers",
+   "pt": "A investigação que revelou os Panama Papers",
+   "es": "La investigación que reveló los Papeles de Panamá",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.10",
+   "en": "The Secret Identity of the Man in the Iron Mask",
+   "pt": "A identidade secreta do Homem da Máscara de Ferro",
+   "es": "La identidad secreta del hombre de la máscara de hierro",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.11",
+   "en": "The Disappearance of Amelia Earhart",
+   "pt": "O desaparecimento de Amelia Earhart",
+   "es": "La desaparición de Amelia Earhart",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.12",
+   "en": "What Happened to the Lost Colonists of Roanoke?",
+   "pt": "O que aconteceu com os colonos desaparecidos de Roanoke?",
+   "es": "¿Qué ocurrió con los colonos desaparecidos de Roanoke?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.13",
+   "en": "The Mysterious Disappearance of the Flannan Isles Lighthouse Keepers",
+   "pt": "O misterioso desaparecimento de três faroleiros nas Ilhas Flannan",
+   "es": "La misteriosa desaparición de tres fareros en las islas Flannan",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.14",
+   "en": "The Enigmatic Voynich Manuscript",
+   "pt": "O enigmático Manuscrito Voynich",
+   "es": "El enigmático manuscrito Voynich",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.15",
+   "en": "The Search for Argentina's ARA San Juan Submarine",
+   "pt": "A busca pelo submarino argentino ARA San Juan",
+   "es": "La búsqueda del submarino argentino ARA San Juan",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.16",
+   "en": "How Forensic Science Helped Identify the Somerton Man",
+   "pt": "Como a ciência forense ajudou a solucionar o caso do Homem de Somerton",
+   "es": "Cómo la ciencia forense ayudó a resolver el caso del Hombre de Somerton",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.17",
+   "en": "The Story of the Three Prisoners Who Vanished After Escaping Alcatraz",
+   "pt": "A história dos três presos que desapareceram após fugir de Alcatraz",
+   "es": "La historia de los tres presos que desaparecieron tras escapar de Alcatraz",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.18",
+   "en": "The Investigation That Exposed Bernie Madoff's Billion-Dollar Fraud",
+   "pt": "A investigação que revelou a fraude bilionária de Bernie Madoff",
+   "es": "La investigación que reveló el fraude multimillonario de Bernie Madoff",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.19",
+   "en": "The Chernobyl Disaster: What Investigations Revealed",
+   "pt": "O desastre de Chernobyl: o que as investigações revelaram",
+   "es": "El desastre de Chernóbil: lo que revelaron las investigaciones",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "09.20",
+   "en": "The Search for Atlantis: History, Science and Myth",
+   "pt": "A busca pelos restos da lendária Atlântida: entre história, ciência e mito",
+   "es": "La búsqueda de la legendaria Atlántida: historia, ciencia y mito",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.01",
+   "en": "Why the World Is Fighting Over Microchips",
+   "pt": "Por que o mundo está disputando os microchips?",
+   "es": "¿Por qué el mundo se disputa los microchips?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.02",
+   "en": "How Taiwan Became Essential to the Global Economy",
+   "pt": "Como Taiwan se tornou essencial para a economia mundial",
+   "es": "Cómo Taiwán se volvió esencial para la economía mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.03",
+   "en": "The Race for Artificial General Intelligence",
+   "pt": "A corrida pela inteligência artificial geral",
+   "es": "La carrera por la inteligencia artificial general",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.04",
+   "en": "What Happens When Robots Replace Human Labor?",
+   "pt": "O que acontece quando robôs substituem o trabalho humano?",
+   "es": "¿Qué ocurre cuando los robots sustituyen el trabajo humano?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.05",
+   "en": "The Hidden Cost of Artificial Intelligence",
+   "pt": "O custo oculto da inteligência artificial",
+   "es": "El coste oculto de la inteligencia artificial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.06",
+   "en": "ASML: Why One Company Matters So Much to the Chip Industry",
+   "pt": "ASML: por que uma única empresa é tão importante para a indústria mundial de chips?",
+   "es": "ASML: ¿por qué una sola empresa es tan importante para la industria mundial de chips?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.07",
+   "en": "How Quantum Computing Could Change the World",
+   "pt": "Como a computação quântica pode mudar o mundo",
+   "es": "Cómo la computación cuántica podría cambiar el mundo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.08",
+   "en": "The Global Race to Build Humanoid Robots",
+   "pt": "A corrida mundial para construir robôs humanoides",
+   "es": "La carrera mundial por construir robots humanoides",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.09",
+   "en": "Why Big Tech Is Betting on Nuclear Energy",
+   "pt": "Por que as gigantes da tecnologia estão apostando na energia nuclear?",
+   "es": "¿Por qué las grandes tecnológicas apuestan por la energía nuclear?",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.10",
+   "en": "The Hidden Infrastructure That Powers the Internet",
+   "pt": "A infraestrutura invisível que mantém a internet funcionando",
+   "es": "La infraestructura invisible que mantiene internet funcionando",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.11",
+   "en": "How NVIDIA Became an AI Powerhouse",
+   "pt": "Como a NVIDIA se tornou uma potência da inteligência artificial",
+   "es": "Cómo NVIDIA se convirtió en una potencia de la inteligencia artificial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.12",
+   "en": "The Tech War Between the United States and China",
+   "pt": "A guerra tecnológica entre Estados Unidos e China",
+   "es": "La guerra tecnológica entre Estados Unidos y China",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.13",
+   "en": "The Future of Brain Implants and Brain-Computer Interfaces",
+   "pt": "O futuro dos implantes cerebrais e das interfaces homem-máquina",
+   "es": "El futuro de los implantes cerebrales y las interfaces cerebro-computadora",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.14",
+   "en": "Deepfakes: How AI Is Changing Trust in Information",
+   "pt": "Deepfakes: como a inteligência artificial está transformando a confiança na informação",
+   "es": "Deepfakes: cómo la inteligencia artificial transforma la confianza en la información",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.15",
+   "en": "How Satellite Communication Could Change the Global Internet",
+   "pt": "Como a comunicação por satélite pode mudar a internet mundial",
+   "es": "Cómo la comunicación por satélite podría transformar internet a escala mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.16",
+   "en": "The Race for Nuclear Fusion Energy",
+   "pt": "A corrida pela energia de fusão nuclear",
+   "es": "La carrera por la energía de fusión nuclear",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.17",
+   "en": "How AI Agents Could Transform Work",
+   "pt": "Como os agentes autônomos de inteligência artificial podem transformar o trabalho",
+   "es": "Cómo los agentes autónomos de inteligencia artificial podrían transformar el trabajo",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.18",
+   "en": "The History of the Internet: From Research Project to Global Infrastructure",
+   "pt": "A história da internet: de projeto de pesquisa a infraestrutura global",
+   "es": "La historia de internet: de proyecto de investigación a infraestructura mundial",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.19",
+   "en": "The Technology Race to Build Fully Autonomous Vehicles",
+   "pt": "A corrida tecnológica pela criação de veículos totalmente autônomos",
+   "es": "La carrera tecnológica por crear vehículos totalmente autónomos",
+   "situacao": "a fazer"
+  },
+  {
+   "codigo": "10.20",
+   "en": "The Future of Digital Surveillance: Are We Building a Permanently Monitored Society?",
+   "pt": "O futuro da vigilância digital: estamos construindo uma sociedade permanentemente monitorada?",
+   "es": "El futuro de la vigilancia digital: ¿estamos construyendo una sociedad permanentemente vigilada?",
+   "situacao": "a fazer"
+  }
+ ]
+}

@@ -33,6 +33,22 @@ Cada capítulo é um arquivo de dados em `src/capitulos/capitulo-N.json`: mudar 
 
 Na primeira vez, o Claude Code pede para confiar na pasta e instala sozinho os plugins `lemo-opuscar` e `hyperframes`.
 
+## Canal Latitude Zero
+
+O projeto também produz os episódios do canal Latitude Zero: documentários de 8 a 15 minutos, em português, com versões em inglês e espanhol, Shorts verticais, miniaturas e o pacote de publicação do YouTube. O método está em `canal/CANAL.md` e o catálogo de 200 temas em `canal/catalogo.json`.
+
+| Comando | O que faz |
+| --- | --- |
+| `npm run catalogo` | Mostra a fila de temas prioritários e a situação de cada um |
+| `npm run registrar` | Cria as composições dos episódios (vídeo, Shorts e miniaturas, por idioma) |
+| `npm run narrar -- 201-en` | Grava a versão em inglês do episódio 201 |
+| `npx remotion render corte-201-a out/episodio-201/short-a.mp4` | Gera um Short vertical |
+| `npx remotion still capa-201-a out/episodio-201/capa-a.png` | Gera uma miniatura |
+| `npm run dublagem -- 201-en out/episodio-201/faixa-en.m4a` | Monta a faixa de áudio em inglês para o mesmo vídeo |
+| `npm run youtube -- 201` | Grava títulos, descrição com capítulos, tags e legendas em `canal/episodios/201/` |
+
+O visual de mapa em papel, mural de investigação e documento usa o kit do [vox-style-suite](https://github.com/mrgoraya/vox-style-suite) (MIT), copiado para `src/vox/`.
+
 ## O que vem no pack
 
 | Item | O que é | Onde fica |
@@ -47,6 +63,7 @@ Na primeira vez, o Claude Code pede para confiar na pasta e instala sozinho os p
 | [opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) | 18 prompts e 54 casos | `pack/` |
 | [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | 703 prompts de vídeos virais | `pack/` |
 | [historical-basemaps](https://github.com/aourednik/historical-basemaps) | Fronteiras do mundo por ano | `pack/` |
+| [vox-style-suite](https://github.com/mrgoraya/vox-style-suite) | Três visuais de documentário em Remotion (origem de `src/vox/`) | `pack/` |
 
 A pasta `pack/` não entra no git: o script baixa e atualiza. Para instalar os 19 pacotes do motion-skills de uma vez: `bash scripts/instalar-pack.sh --skills`.
 

@@ -1,0 +1,350 @@
+{
+  "numero": 201,
+  "semNumero": true,
+  "tema": "latitude",
+  "idioma": "es",
+  "catalogo": "01.02",
+  "pilar": "Poder Global",
+  "titulo": "¿Por qué Groenlandia es tan importante?",
+  "subtitulo": "Piloto del canal",
+  "fontes": [
+    {
+      "titulo": "FRUS 1947, vol. III, doc. 414 (Departamento de Estado dos EUA)",
+      "url": "https://history.state.gov/historicaldocuments/frus1947v03/d414"
+    },
+    {
+      "titulo": "Deseret News / AP, 2 mai. 1991: Records show U.S. bid to buy Greenland",
+      "url": "https://www.deseret.com/1991/5/2/18918559/records-show-u-s-bid-to-buy-greenland/"
+    },
+    {
+      "titulo": "NPR / WGBH, 22 ago. 2019: Did Harry Truman really try to buy Greenland?",
+      "url": "https://www.wgbh.org/news/2019-08-22/fact-check-did-harry-truman-really-try-to-buy-greenland-back-in-the-day"
+    },
+    {
+      "titulo": "Statistics Greenland: população em 1º de janeiro de 2026",
+      "url": "https://stat.gl/publ/en/BE/202601/contents/Population estimates.htm"
+    },
+    {
+      "titulo": "Conselho Nórdico: Facts about Greenland",
+      "url": "https://www.norden.org/en/information/facts-about-Greenland"
+    },
+    {
+      "titulo": "U.S. Space Force, 6 abr. 2023: Thule Air Base gets new name",
+      "url": "https://www.spaceforce.mil/News/Article/3355840"
+    },
+    {
+      "titulo": "Lex.dk (enciclopédia dinamarquesa): Pituffik Space Base",
+      "url": "https://lex.dk/Pituffik_Space_Base"
+    },
+    {
+      "titulo": "NPR, 6 abr. 2021: A row over rare earth deposits could bring down Greenland's government",
+      "url": "https://www.npr.org/2021/04/06/984768012/a-row-over-rare-earth-deposits-could-bring-down-greenlands-government"
+    }
+  ],
+  "conferir": [
+    "Área oficial (2.166.086 km²) e parcela sob gelo (cerca de 80%): conferir na fonte antes de publicar.",
+    "População: 56.740 em 1º de janeiro de 2026 (Statistics Greenland); atualizar se sair número novo.",
+    "A oferta de 1946: a maioria das fontes atribui a Byrnes (telegrama no FRUS); o History.com cita William Trimble. Não há resposta formal da Dinamarca nos arquivos: o roteiro diz só que o negócio nunca saiu.",
+    "Thule: a Wikipedia dá obras de 1951 a 1953; a enciclopédia dinamarquesa diz que a base ficou pronta em 1952. O roteiro cita só o acordo de 1951.",
+    "2025: conferir as declarações mais recentes de Washington sobre a ilha na semana da publicação."
+  ],
+  "youtube": {
+    "titulos": [
+      "¿Por qué Groenlandia es tan importante?",
+      "Por qué EE. UU. quiere Groenlandia desde 1946",
+      "Groenlandia: la isla casi vacía que todos se disputan"
+    ],
+    "descricao": "En 1946, Estados Unidos ofreció 100 millones de dólares en oro por Groenlandia. Casi ochenta años después, la isla sigue en el centro de la disputa por el Ártico. En este piloto de Latitude Zero: el tamaño de la isla, su lugar en el mapa, la base de Pituffik, las tierras raras y la cronología del interés estadounidense.",
+    "tags": [
+      "Groenlandia",
+      "geopolítica",
+      "Ártico",
+      "Pituffik",
+      "Thule",
+      "tierras raras",
+      "Dinamarca",
+      "Estados Unidos",
+      "documental",
+      "Latitude Zero"
+    ]
+  },
+  "miniatura": {
+    "texto": "Por qué todos quieren Groenlandia",
+    "destaque": "Groenlandia",
+    "fundo": "Nuuk city below Sermitsiaq.JPG",
+    "selo": "Piloto"
+  },
+  "cortes": [
+    {
+      "id": "a",
+      "titulo": "EE. UU. ya intentó comprar Groenlandia",
+      "cenas": [
+        "p01"
+      ]
+    },
+    {
+      "id": "b",
+      "titulo": "¿Por qué esta isla es tan estratégica?",
+      "cenas": [
+        "p04",
+        "p05"
+      ]
+    }
+  ],
+  "cenas": [
+    {
+      "id": "p01",
+      "tipo": "dossie",
+      "ano": 1946,
+      "narracao": "Diciembre de 1946. En Nueva York, el secretario de Estado estadounidense le hace al ministro danés una propuesta que quedaría décadas en secreto: cien millones de dólares en oro por Groenlandia. El negocio nunca se cerró. Pero la pregunta quedó: ¿por qué esta isla vale tanto?",
+      "cabecalho": "Departamento de Estado",
+      "assunto": "Asunto: Groenlandia",
+      "carimbo": "Secreto",
+      "quandoCarimbo": "décadas en secreto",
+      "origem": "FRUS 1947, vol. III",
+      "linhas": [
+        {
+          "texto": "NUEVA YORK, 14 DE DICIEMBRE DE 1946",
+          "quando": "En Nueva York"
+        },
+        {
+          "texto": "DE: SECRETARIO BYRNES",
+          "quando": "el secretario de Estado estadounidense"
+        },
+        {
+          "texto": "PARA: MINISTRO RASMUSSEN, DINAMARCA",
+          "quando": "al ministro danés"
+        },
+        {
+          "texto": "PROPUESTA: COMPRA DE GROENLANDIA",
+          "quando": "una propuesta"
+        },
+        {
+          "texto": "VALOR: US$ 100.000.000 EN ORO",
+          "quando": "cien millones de dólares en oro"
+        },
+        {
+          "texto": "SITUACIÓN: SIN ACUERDO",
+          "quando": "El negocio nunca se cerró"
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "tipo": "titulo",
+      "numero": 201,
+      "rotulo": "Poder Global",
+      "titulo": "¿Por qué Groenlandia es tan importante?",
+      "subtitulo": "Piloto del canal",
+      "duracao": 5
+    },
+    {
+      "id": "p03",
+      "tipo": "numero",
+      "marco": "La isla más grande del mundo",
+      "narracao": "Groenlandia es la isla más grande del mundo: más de dos millones de kilómetros cuadrados, cerca de cuatro quintos bajo el hielo. Y casi nadie vive allí: son cerca de cincuenta y siete mil personas, en un territorio autónomo que pertenece al Reino de Dinamarca.",
+      "rotulo": "kilómetros cuadrados",
+      "valor": "2.166.086",
+      "quandoValor": "más de dos millones",
+      "legenda": "La isla más grande del mundo",
+      "fonte": "Statistics Greenland; Consejo Nórdico",
+      "itens": [
+        {
+          "texto": "cerca del 80% bajo el hielo",
+          "quando": "cerca de cuatro quintos"
+        },
+        {
+          "texto": "56.740 habitantes (2026)",
+          "quando": "cerca de cincuenta y siete mil personas"
+        },
+        {
+          "texto": "territorio autónomo de Dinamarca",
+          "quando": "en un territorio autónomo"
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "tipo": "atlas",
+      "marco": "El mapa visto desde arriba",
+      "narracao": "Ahora mira el mapa. Groenlandia está en la ruta más corta entre Norteamérica y Rusia. Y forma, con Islandia y el Reino Unido, el paso que la flota rusa del norte debe cruzar para llegar al Atlántico.",
+      "titulo": "El paso del Atlántico Norte",
+      "vista": {
+        "lon": -22,
+        "lat": 67,
+        "escala": 2.2
+      },
+      "ate": {
+        "lon": -16,
+        "lat": 64,
+        "escala": 2.7
+      },
+      "paises": [
+        {
+          "nome": "Greenland",
+          "rotulo": "Groenlandia",
+          "quando": "Groenlandia está"
+        },
+        {
+          "nome": "Iceland",
+          "rotulo": "Islandia",
+          "quando": "con Islandia"
+        },
+        {
+          "nome": "United Kingdom",
+          "rotulo": "Reino Unido",
+          "quando": "el Reino Unido"
+        }
+      ],
+      "mares": [
+        {
+          "nome": "Océano Atlántico",
+          "coord": [
+            -36,
+            50
+          ]
+        }
+      ],
+      "lugares": [
+        {
+          "nome": "Múrmansk",
+          "coord": [
+            33.08,
+            68.97
+          ],
+          "quando": "la flota rusa del norte",
+          "destaque": true
+        }
+      ],
+      "rotas": [
+        {
+          "pontos": [
+            [
+              33.1,
+              69.2
+            ],
+            [
+              20,
+              73
+            ],
+            [
+              2,
+              70
+            ],
+            [
+              -9,
+              65.5
+            ],
+            [
+              -16,
+              60
+            ],
+            [
+              -27,
+              52
+            ]
+          ],
+          "quando": "el paso que",
+          "ate": "llegar al Atlántico",
+          "navio": true
+        }
+      ]
+    },
+    {
+      "id": "p05",
+      "tipo": "mural",
+      "ano": 1951,
+      "marco": "La base en la cima del mundo",
+      "narracao": "Por eso Estados Unidos está allí desde la Guerra Fría. Un acuerdo de defensa de 1951 abrió el camino para la base de Thule, en el noroeste de la isla. Hoy se llama Pituffik, pertenece a la Fuerza Espacial y vigila misiles y satélites.",
+      "titulo": "La base en la cima del mundo",
+      "data": {
+        "pequeno": "acuerdo de defensa",
+        "grande": "1951",
+        "quando": "Un acuerdo de defensa"
+      },
+      "pecas": [
+        {
+          "foto": "Thule Air Base aerial view.jpg",
+          "legenda": "Thule",
+          "quando": "la base de Thule"
+        },
+        {
+          "nota": "Desde el 6 de abril de 2023: Pituffik Space Base",
+          "quando": "Hoy se llama Pituffik"
+        },
+        {
+          "foto": "Amalgam Dart 21-02 210323-F-ID757-1001.jpg",
+          "legenda": "Pista de Thule, 2021",
+          "quando": "vigila misiles"
+        }
+      ]
+    },
+    {
+      "id": "p06",
+      "tipo": "cartao",
+      "ano": 2026,
+      "marco": "Bajo el hielo",
+      "fundo": "Narsaq vue aérienne.jpg",
+      "narracao": "Hay un segundo motivo, bajo el suelo. En el sur de la isla están algunos de los mayores depósitos de tierras raras aún sin explotar del mundo: los minerales de los imanes, de los motores eléctricos y de las armas. Y, con el hielo del Ártico en retirada, nuevas rutas de navegación pasan al lado.",
+      "rotulo": "Recursos",
+      "titulo": "Lo que hay bajo el hielo",
+      "itens": [
+        {
+          "texto": "Tierras raras: Kvanefjeld y Tanbreez, en el sur",
+          "quando": "tierras raras"
+        },
+        {
+          "texto": "Usos: imanes, motores eléctricos, armas",
+          "quando": "los minerales de los imanes"
+        },
+        {
+          "texto": "Nuevas rutas de navegación por el Ártico",
+          "quando": "nuevas rutas de navegación"
+        }
+      ]
+    },
+    {
+      "id": "p07",
+      "tipo": "linha",
+      "marco": "Ochenta años de interés",
+      "narracao": "El interés estadounidense nunca se fue. En 1946, la oferta en oro. En 1951, el acuerdo de defensa. En 2009, Groenlandia ganó autogobierno y el derecho a decidir su propia independencia. Y en 2019, y de nuevo en 2025, Washington volvió a hablar de quedarse con la isla.",
+      "titulo": "Ochenta años de interés",
+      "eventos": [
+        {
+          "ano": "1946",
+          "texto": "Oferta de US$ 100 millones en oro",
+          "quando": "la oferta en oro"
+        },
+        {
+          "ano": "1951",
+          "texto": "Acuerdo de defensa con Dinamarca",
+          "quando": "el acuerdo de defensa"
+        },
+        {
+          "ano": "2009",
+          "texto": "Autogobierno y derecho a la independencia",
+          "quando": "ganó autogobierno"
+        },
+        {
+          "ano": "2019",
+          "texto": "Washington habla de comprar la isla",
+          "quando": "Y en 2019"
+        },
+        {
+          "ano": "2025",
+          "texto": "El tema vuelve a la mesa",
+          "quando": "de nuevo en 2025"
+        }
+      ]
+    },
+    {
+      "id": "p08",
+      "tipo": "encerramento",
+      "narracao": "Posición, minerales y rutas: eso es lo que convierte una isla casi vacía en uno de los lugares más disputados del planeta. Y la última palabra es de quienes viven allí. En el próximo episodio: la carrera mundial por el Ártico.",
+      "titulo": "Posición · Minerales · Rutas",
+      "frase": "Próximo episodio: la carrera mundial por el Ártico",
+      "palavra": "LATITUDE ZERO",
+      "quandoPalavra": "En el próximo episodio"
+    }
+  ]
+}

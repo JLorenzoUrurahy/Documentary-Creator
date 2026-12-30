@@ -45,6 +45,9 @@ type Base = {
   logos?: { id: string; quando?: string }[];
   // Cena em que a logo cobriria o desenho: scripts/logos.mjs pula.
   semLogos?: boolean;
+  // Abre um capítulo do YouTube nesta cena (nome curto). scripts/youtube.mjs
+  // calcula o minuto e escreve a lista na descrição.
+  marco?: string;
 };
 
 export type CenaTitulo = Base & {
@@ -240,7 +243,75 @@ export type CenaEncerramento = Base & {
   marca?: string;
 };
 
+// ----- Cenas do canal Latitude Zero (src/motor/cenas/latitude.tsx), feitas
+// com o kit do vox-style-suite (src/vox). Todas em papel claro.
+
+// Mapa gravado de atlas antigo. Países acendem hachurados no vermelho do canal.
+// "nome" do país: como está no Natural Earth, em inglês (ex.: "Greenland",
+// "United States of America"); scripts/validar.mjs confere e sugere.
+export type CenaAtlas = Base & {
+  tipo: "atlas";
+  // Cartão rasgado no canto, com o número da figura e o título datilografado.
+  titulo?: string;
+  vista: Vista;
+  ate?: Vista;
+  paises?: { nome: string; rotulo?: string; quando?: string }[];
+  // Nomes de mares e oceanos, em itálico.
+  mares?: { nome: string; coord: Coord }[];
+  lugares?: { nome: string; coord: Coord; quando?: string; destaque?: boolean }[];
+  // "cheia": linha contínua (rota real); sem isso, tracejada. "navio": um
+  // naviozinho anda na ponta.
+  rotas?: { pontos: Coord[]; quando?: string; ate?: string; cheia?: boolean; navio?: boolean }[];
+  // Palavra a caneta, circulada (ex.: "AQUI"), sobre um ponto do mapa.
+  marca?: { texto: string; coord: Coord; quando?: string };
+};
+
+// Mural de investigação: parede de papel, fotos de arquivo em janelas
+// rasgadas, recortes de jornal, bilhetes e barbante vermelho ligando as peças.
+// Até 5 peças. "foto" é um arquivo da Wikimedia Commons (como em "fundo").
+export type PecaMural =
+  | { foto: string; legenda?: string; quando?: string }
+  | { manchete: string; jornal?: string; sub?: string; quando?: string }
+  | { nota: string; quando?: string };
+export type CenaMural = Base & {
+  tipo: "mural";
+  titulo?: string;
+  // Data grande no canto: linha pequena marcada com marca-texto e o número.
+  data?: { pequeno: string; grande: string; quando?: string };
+  pecas: PecaMural[];
+  // Sem barbante entre as peças.
+  semFio?: boolean;
+};
+
+// Folha datilografada de arquivo. "tarja": trecho da linha coberto por tarja
+// preta. O carimbo entra em "quandoCarimbo". É reconstituição gráfica (a cena
+// avisa na tela), não fac-símile: "origem" diz de onde vem o texto.
+export type CenaDossie = Base & {
+  tipo: "dossie";
+  cabecalho?: string;
+  assunto?: string;
+  carimbo?: string;
+  quandoCarimbo?: string;
+  linhas: { texto: string; quando?: string; tarja?: string }[];
+  origem?: string;
+};
+
+// Um número grande em letras recortadas, com legenda, itens e fonte.
+export type CenaNumero = Base & {
+  tipo: "numero";
+  rotulo?: string;
+  valor: string;
+  quandoValor?: string;
+  legenda: string;
+  itens?: Item[];
+  fonte?: string;
+};
+
 export type Cena =
+  | CenaAtlas
+  | CenaMural
+  | CenaDossie
+  | CenaNumero
   | CenaAbertura
   | CenaCapa
   | CenaLista
@@ -274,6 +345,25 @@ export type Capitulo = {
   // Pontos que o usuário precisa conferir antes de publicar.
   conferir?: string[];
   cenas: Cena[];
+  // ----- Episódios do canal (números a partir de 201). Ver canal/CANAL.md.
+  // Idioma deste arquivo. O original é capitulo-N.json; as versões são
+  // capitulo-N-en.json e capitulo-N-es.json.
+  idioma?: "pt" | "en" | "es";
+  // Código do tema em canal/catalogo.json (ex.: "01.02") e nome do pilar.
+  catalogo?: string;
+  pilar?: string;
+  youtube?: {
+    // Três opções de título, a melhor primeiro.
+    titulos: string[];
+    // Um ou dois parágrafos. Capítulos, fontes, créditos e avisos entram sozinhos.
+    descricao: string;
+    tags?: string[];
+  };
+  // Miniatura (composição capa-N): até 4 palavras, uma em destaque, e a
+  // imagem de fundo (arquivo da Wikimedia Commons, como em "fundo").
+  miniatura?: { texto: string; destaque?: string; fundo?: string; selo?: string };
+  // Shorts (composições corte-N-<id>): cenas seguidas do episódio, em pé.
+  cortes?: { id: string; titulo: string; cenas: string[]; chamada?: string }[];
 };
 
 export type Palavra = { p: string; i: number; f: number };
@@ -284,6 +374,8 @@ export type AudioCena = {
   duracao: number;
   palavras: Palavra[];
   hash: string;
+  // Velocidade do áudio de uma dublagem encaixada no tempo do original.
+  ritmo?: number;
 };
 
 export type AudioCapitulo = Record<string, AudioCena>;

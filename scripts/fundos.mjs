@@ -120,7 +120,7 @@ if (argumentos[0] === "--buscar") {
 
 const numero = argumentos[0];
 const refazer = argumentos.includes("--refazer");
-if (!/^\d+$/.test(numero ?? "")) {
+if (!/^\d+(-[a-z]{2})?$/.test(numero ?? "")) {
   console.error('Uso: node scripts/fundos.mjs <capítulo> [--refazer]  |  --conferir "Arquivo.jpg"');
   process.exit(1);
 }
@@ -129,7 +129,15 @@ const indice = existsSync(arquivoIndice) ? JSON.parse(readFileSync(arquivoIndice
 const capitulo = JSON.parse(readFileSync(join(raiz, "src/capitulos", `capitulo-${numero}.json`), "utf8"));
 mkdirSync(join(raiz, "public/fundos"), { recursive: true });
 
-const nomes = [...new Set(capitulo.cenas.map((cena) => cena.fundo).filter(Boolean))];
+// Fundos das cenas, fotos das peças do mural e imagem da miniatura.
+const nomes = [
+  ...new Set(
+    [
+      ...capitulo.cenas.flatMap((cena) => [cena.fundo, ...(cena.pecas ?? []).map((peca) => peca.foto)]),
+      capitulo.miniatura?.fundo,
+    ].filter(Boolean),
+  ),
+];
 let novas = 0;
 let recusadas = 0;
 for (const nome of nomes) {

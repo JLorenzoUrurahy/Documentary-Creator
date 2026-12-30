@@ -16,6 +16,7 @@ REPOS=(
   "yihui-dev/awesome-opus5-5-videos"
   "iart-ai/motion-skills"
   "aourednik/historical-basemaps"
+  "mrgoraya/vox-style-suite"
 )
 
 # Todos os pacotes do motion-skills. Os quatro primeiros já vêm instalados no projeto.

@@ -35,6 +35,44 @@ export const palavrasDaCena = (
     }));
 };
 
+// Dublagem: até onde a fala de outro idioma pode ser acelerada para caber
+// no tempo do original.
+export const ACELERA = 1.12;
+
+// Encaixa os idiomas de um episódio na mesma linha do tempo, para que as
+// faixas de áudio sirvam no mesmo vídeo (várias faixas no YouTube). A cena
+// dura a fala do original; uma dublagem mais longa é acelerada até ACELERA e,
+// se ainda não couber, a cena estica. Devolve a narração deste idioma já no
+// tempo da cena: "duracao" é o espaço da fala e "ritmo" a velocidade do áudio.
+// "original": a narração original, quando "audio" é uma dublagem.
+// "outras": as demais dublagens do episódio.
+export const encaixar = (
+  audio: AudioCapitulo,
+  original: AudioCapitulo | null,
+  outras: AudioCapitulo[] = [],
+): AudioCapitulo => {
+  const dublagens = original ? [audio, ...outras] : outras;
+  const base = original ?? audio;
+  return Object.fromEntries(
+    Object.entries(audio).map(([id, gravado]) => {
+      const espaco = Math.max(
+        base[id]?.duracao ?? 0,
+        ...dublagens.map((d) => (d[id]?.duracao ?? 0) / ACELERA),
+      );
+      const ritmo = original ? Math.min(ACELERA, Math.max(1, gravado.duracao / espaco)) : 1;
+      return [
+        id,
+        {
+          ...gravado,
+          duracao: espaco,
+          ritmo,
+          palavras: gravado.palavras.map((w) => ({ ...w, i: w.i / ritmo, f: w.f / ritmo })),
+        },
+      ];
+    }),
+  );
+};
+
 export const segundosDaCena = (cena: Cena, audio: AudioCapitulo) => {
   const gravado = audio[cena.id];
   if (gravado) {

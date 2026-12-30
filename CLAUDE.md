@@ -35,6 +35,17 @@ O usuário dá o tema num parágrafo e espera o vídeo. Siga sozinho por todas a
 - Vídeos avulsos (aulas, explicativos) usam números a partir de 101, com `semNumero: true`, e saem com outro nome em `out/` para não entrarem em `npm run juntar`. Tipos técnicos disponíveis: `tabela`, `etapas`, `quadros`, `esquema`, `lista`, `alerta`, `radial`, `pergunta`, `abertura`, `capa`, `encerramento`. `"tema": "tatico"` no capítulo troca cores e fonte (ver `src/estilo.ts`). `espera` e `sobra` dão silêncio antes e depois da fala; `rodape` põe uma nota no pé da cena. `node scripts/legenda.mjs N arquivo.srt` gera a legenda.
 - Para um visual que os tipos não cobrem, crie um tipo novo em `src/tipos.ts` e um componente em `src/motor/cenas/`, no mesmo estilo.
 
+## Canal Latitude Zero (episódios a partir de 201)
+
+O dono do projeto tem um canal de documentários sem apresentador, em português, inglês e espanhol. Quando o pedido for um episódio do canal (ou um tema do catálogo), leia `canal/CANAL.md` e siga o passo a passo de lá. Em resumo:
+
+- O catálogo de 200 temas e a fila de prioridades: `npm run catalogo`.
+- Episódio em `src/capitulos/capitulo-2NN.json` com `"tema": "latitude"`, `"semNumero": true`, `"idioma": "pt"`, `catalogo`, `pilar`, `marco` nas cenas que abrem trecho, `youtube`, `miniatura` e `cortes`. Versões em `capitulo-2NN-en.json` e `capitulo-2NN-es.json`, com as mesmas cenas.
+- Tipos de cena do canal: `atlas` (mapa gravado em papel), `mural` (mural de investigação com fotos de uso livre), `dossie` (documento com carimbo e tarjas), `numero` (número em letras recortadas). Código em `src/motor/cenas/latitude.tsx`, sobre o kit de `src/vox/` (MIT, ver `src/vox/LICENSE`).
+- `node scripts/registrar.mjs` depois de criar ou apagar um arquivo de episódio: gera `src/capitulos/canal.ts` e as composições `capitulo-`, `limpo-`, `corte-` e `capa-`.
+- Os idiomas dividem a linha do tempo do original; a dublagem é acelerada em até 12% para caber. `npm run dublagem` monta a faixa de áudio de cada idioma e `npm run youtube -- N` grava o pacote de publicação em `canal/episodios/N/`.
+- A entrega de um episódio vai em `out/episodio-N/`: vídeo, Shorts, miniaturas e faixas de áudio.
+
 ## Padrões
 
 - 1920x1080, 30 quadros por segundo. Cores e fontes em `src/estilo.ts`: mudar ali muda o documentário inteiro.
@@ -47,4 +58,4 @@ O usuário dá o tema num parágrafo e espera o vídeo. Siga sozinho por todas a
 
 - **Skills** (`.claude/skills/`): Remotion oficial e, do motion-skills, mapa, explicativo, gráficos de dados e YouTube.
 - **Plugins** (`.claude/settings.json`): `lemo-opuscar` (66 estilos de cinema) e `hyperframes` (HTML que vira MP4).
-- **Referências** em `pack/` (fora do git, só leitura): `ClaudeAnimationBase`, `PDoomVideo`, `functional-emotions-video` (método de capítulos com subagentes em paralelo), `opus-video-prompts`, `awesome-opus5-5-videos`, `motion-skills`, `historical-basemaps`.
+- **Referências** em `pack/` (fora do git, só leitura): `vox-style-suite` (origem do kit de `src/vox/`), `ClaudeAnimationBase`, `PDoomVideo`, `functional-emotions-video` (método de capítulos com subagentes em paralelo), `opus-video-prompts`, `awesome-opus5-5-videos`, `motion-skills`, `historical-basemaps`.

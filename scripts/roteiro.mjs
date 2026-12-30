@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const numero = process.argv[2];
-if (!/^\d+$/.test(numero ?? "")) {
+if (!/^\d+(-[a-z]{2})?$/.test(numero ?? "")) {
   console.error("Uso: node scripts/roteiro.mjs <número do capítulo>");
   process.exit(1);
 }

@@ -1286,5 +1286,33 @@
   "credito": "gerada por IA (GPT Image)",
   "emPe": false,
   "cor": true
+ },
+ "Thule Air Base aerial view.jpg": {
+  "arquivo": "fundos/thule-air-base-aerial-view.jpg",
+  "autor": "TSGT Lee E. Schading / U.S. Air Force",
+  "licenca": "domínio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Thule_Air_Base_aerial_view.jpg",
+  "emPe": false
+ },
+ "Amalgam Dart 21-02 210323-F-ID757-1001.jpg": {
+  "arquivo": "fundos/amalgam-dart-21-02-210323-f-id757-1001.jpg",
+  "autor": "U.S. Air Force photo by Lt. Col. Christopher Iavarone",
+  "licenca": "domínio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Amalgam_Dart_21-02_210323-F-ID757-1001.jpg",
+  "emPe": false
+ },
+ "Narsaq vue aérienne.jpg": {
+  "arquivo": "fundos/narsaq-vue-aerienne.jpg",
+  "autor": "NASA ICE NASA/Joe MacGregor",
+  "licenca": "CC BY 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Narsaq_vue_a%C3%A9rienne.jpg",
+  "emPe": false
+ },
+ "Nuuk city below Sermitsiaq.JPG": {
+  "arquivo": "fundos/nuuk-city-below-sermitsiaq.jpg",
+  "autor": "Oliver Schauf",
+  "licenca": "domínio público",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nuuk_city_below_Sermitsiaq.JPG",
+  "emPe": false
  }
 }

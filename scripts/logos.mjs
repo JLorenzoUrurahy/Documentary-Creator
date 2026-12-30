@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const numero = process.argv[2];
 const opcoes = new Set(process.argv.slice(3));
-if (!/^\d+$/.test(numero ?? "")) {
+if (!/^\d+(-[a-z]{2})?$/.test(numero ?? "")) {
   console.error("Uso: node scripts/logos.mjs <capítulo> [--ver] [--tirar]");
   process.exit(1);
 }
