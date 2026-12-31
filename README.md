@@ -27,6 +27,9 @@ A narração precisa da variável de ambiente `ELEVENLABS_API_KEY`. A voz e o mo
 | `npm run narrar -- 1` | Grava a narração do capítulo 1 (só as cenas que mudaram) |
 | `npm run roteiro -- 1` | Gera `roteiro/capitulo-1.md` com narração, fontes e pontos a conferir |
 | `npx remotion render capitulo-1 out/capitulo-1.mp4` | Gera o vídeo do capítulo |
+| `npm run cortes -- 1` | Confere os cortes para Shorts de `roteiro/cortes/capitulo-1.json` e calcula início e fim |
+| `npm run creditos -- 1` | Gera `roteiro/creditos-1.md`: créditos para a descrição do vídeo e imagens sem origem registrada |
+| `npm run cortes -- 1 --cortar` | Recorta os trechos escolhidos para `out/cortes/capitulo-1/` |
 | `npm run juntar` | Junta os capítulos em `out/documentario.mp4` |
 
 Cada capítulo é um arquivo de dados em `src/capitulos/capitulo-N.json`: mudar o texto ou a ordem das cenas não exige mexer em código. Cores e fontes do documentário inteiro ficam em `src/estilo.ts`.

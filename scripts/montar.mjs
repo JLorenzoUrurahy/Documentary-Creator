@@ -4,7 +4,7 @@
 // registra o capítulo em src/capitulos/index.ts.
 //
 //   node scripts/montar.mjs <N> <pasta dos blocos> "<título>" "<subtítulo>"
-import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -26,6 +26,8 @@ if (arquivos.length === 0) {
 const cenas = [];
 const fontes = [];
 const conferir = [];
+// Candidatos a corte sugeridos por quem escreveu cada bloco.
+const candidatos = [];
 const urls = new Set();
 for (const nome of arquivos) {
   const bloco = JSON.parse(readFileSync(join(pasta, nome), "utf8"));
@@ -37,6 +39,7 @@ for (const nome of arquivos) {
     }
   }
   conferir.push(...(bloco.conferir ?? []));
+  candidatos.push(...(bloco.cortes ?? []));
 }
 
 const cenaTitulo = {
@@ -59,6 +62,13 @@ writeFileSync(
   join(raiz, "src/capitulos", `capitulo-${numero}.json`),
   JSON.stringify(capitulo, null, 2) + "\n",
 );
+if (candidatos.length > 0) {
+  mkdirSync(join(raiz, "roteiro/cortes"), { recursive: true });
+  writeFileSync(
+    join(raiz, "roteiro/cortes", `capitulo-${numero}.candidatos.json`),
+    JSON.stringify(candidatos, null, 2) + "\n",
+  );
+}
 const arquivoAudio = join(raiz, "src/capitulos", `capitulo-${numero}.audio.json`);
 if (!existsSync(arquivoAudio)) {
   writeFileSync(arquivoAudio, "{}\n");
@@ -86,5 +96,5 @@ if (!indice.includes(`./capitulo-${numero}.json`)) {
   writeFileSync(arquivoIndice, indice);
 }
 console.log(
-  `Capítulo ${numero}: ${arquivos.length} blocos, ${capitulo.cenas.length} cenas, ${fontes.length} fontes, ${conferir.length} pontos a conferir.`,
+  `Capítulo ${numero}: ${arquivos.length} blocos, ${capitulo.cenas.length} cenas, ${fontes.length} fontes, ${conferir.length} pontos a conferir, ${candidatos.length} candidatos a corte.`,
 );
