@@ -1,0 +1,138 @@
+{
+  "capitulo": 1,
+  "canal": "Latitude Zero",
+  "promessa": "De onde veio a luta que virou o jiu-jitsu brasileiro, e como um judoca japonês foi parar em Belém do Pará?",
+  "desfecho": [
+    "c10-brasil"
+  ],
+  "abertura": {
+    "cena": "c01-abertura",
+    "notas": {
+      "promessa": 17,
+      "primeira_frase": 12,
+      "lacuna": 14,
+      "aposta": 7,
+      "honestidade": 10,
+      "ponte": 10
+    },
+    "parecer": "Promete a origem (\"essa história não começa no Brasil\") e entrega o espectador ao Japão do século dezenove: a ponte é o melhor da cena. Ponto mais fraco: a primeira frase é uma constatação geral, sem lugar, data nem pessoa, e não há aposta (ninguém ganha ou perde nada). Como abertura da série, funciona como prefácio, não como gancho. Capítulo já narrado: fica registrada a nota, sem proposta de reescrita.",
+    "nota": 70
+  },
+  "cortes": [
+    {
+      "penalidades": [],
+      "id": "c1-carlos-e-maeda",
+      "titulo": "Carlos Gracie foi mesmo aluno do Conde Koma?",
+      "categoria": "cliffhanger",
+      "de": "c11-belem",
+      "ate": "c11-belem",
+      "termina": "Quem tem razão?",
+      "contexto": "Belém, 1916: o judoca japonês Maeda se instala na cidade",
+      "revela": "A Belém do fim da borracha, o círculo de Maeda, o empresário Gastão Gracie e o filho adolescente, Carlos.",
+      "guarda": "Quem tem razão: a história oficial, que faz de Carlos aluno direto de Maeda, ou os historiadores que discordam.",
+      "resposta_em": "capitulo-2",
+      "cta": "A história oficial e os historiadores discordam. A resposta está no capítulo seguinte, sobre Belém e os Gracie.",
+      "notas": {
+        "curiosidade": 23,
+        "conversao": 13,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 4,
+        "cta": 5
+      },
+      "porque": "Começa com lugar, apresenta os dois sobrenomes que o público conhece e para na pergunta. A resposta fica no capítulo 2, mais longe do que o ideal: por isso a conversão não passa de 13.",
+      "nota": 81,
+      "tempo": {
+        "inicio": 245.67,
+        "fim": 278.74,
+        "duracao": 33.07,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [],
+      "id": "c1-conde-koma",
+      "titulo": "O judoca que saiu do Japão em 1904 e nunca mais voltou",
+      "categoria": "escalada",
+      "de": "c08-viagem",
+      "ate": "c08-viagem",
+      "contexto": "1904: Mitsuyo Maeda, um dos melhores judocas do Japão",
+      "revela": "A partida para os Estados Unidos, os desafios pagos contra boxeadores e lutadores de wrestling em vários países, e o apelido Conde Koma.",
+      "guarda": "O que essas lutas ensinaram a Maeda e onde a viagem dele terminou.",
+      "resposta_em": "c09-licao",
+      "cta": "Essas lutas ensinaram uma coisa a Maeda. E a viagem dele ainda ia terminar em Belém do Pará.",
+      "notas": {
+        "curiosidade": 18,
+        "conversao": 16,
+        "inicio": 12,
+        "surpresa": 7,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 5,
+        "cta": 4
+      },
+      "porque": "Abre com data e nome, tem mapa para mostrar e a frase \"nunca mais voltaria a morar no Japão\" abre a lacuna. Termina num apelido, não numa borda aberta: é o que segura a nota em 80.",
+      "nota": 80,
+      "tempo": {
+        "inicio": 158.6,
+        "fim": 191.18,
+        "duracao": 32.58,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "penalidades": [],
+      "id": "c1-ideia-de-kano",
+      "titulo": "Doze tatames, nove alunos e a ideia que criou o judô",
+      "categoria": "conexao",
+      "de": "c04-kano",
+      "ate": "c05-randori",
+      "comeca": "Em 1882",
+      "contexto": "Tóquio: Jigoro Kano, o homem que criou o judô",
+      "revela": "A escola de doze tatames dentro de um templo e o randori: lutar de verdade todos os dias, sem machucar o parceiro.",
+      "guarda": "Como essa ideia atravessou o oceano e chegou ao Brasil.",
+      "resposta_em": "c08-viagem",
+      "cta": "Essa ideia atravessou o oceano. Quem a levou foi um aluno de Kano chamado Mitsuyo Maeda.",
+      "notas": {
+        "curiosidade": 15,
+        "conversao": 13,
+        "inicio": 12,
+        "surpresa": 7,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 4
+      },
+      "porque": "Boa explicação, com começo datado e uma promessa no fim (\"vai atravessar o oceano\"). Mas fecha em si: quem assiste aprende a ideia e não fica devendo nada ao vídeo.",
+      "nota": 73,
+      "tempo": {
+        "inicio": 62.28,
+        "fim": 109.33,
+        "duracao": 47.06,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "c10-brasil",
+      "motivo": "É o desfecho: a chegada de Maeda a Belém, para ficar."
+    },
+    {
+      "cena": "c06-chao",
+      "motivo": "Bom fato (o judô perde no chão e aprende), mas pergunta e resposta estão na mesma cena e nada fica guardado."
+    },
+    {
+      "cena": "c09-licao",
+      "motivo": "Começa com \"Essas lutas\" e depende inteira da cena anterior; é a resposta que o corte c1-conde-koma guarda."
+    },
+    {
+      "cena": "c03-jujutsu",
+      "motivo": "Contexto histórico sem pessoa nem pergunta: serve ao capítulo, não a um Short."
+    }
+  ]
+}

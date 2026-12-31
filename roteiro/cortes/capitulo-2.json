@@ -1,0 +1,284 @@
+{
+  "capitulo": 2,
+  "canal": "Latitude Zero",
+  "promessa": "Carlos Gracie aprendeu mesmo com o Conde Koma, e como o judô de um japonês virou o jiu-jitsu de uma família brasileira?",
+  "desfecho": [
+    "b10-duas-versoes",
+    "b11-linhagem",
+    "b12-seguro"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 16,
+      "primeira_frase": 19,
+      "lacuna": 15,
+      "aposta": 9,
+      "honestidade": 10,
+      "ponte": 9
+    },
+    "parecer": "Primeira frase exemplar (lugar e data em seis palavras) e uma boa imagem: o prêmio que ninguém leva. Ponto mais fraco: a promessa. A abertura promete a história de Maeda (\"vai ficar na cidade até morrer\") e não cita os Gracie nem a dúvida sobre quem ensinou Carlos, que é a espinha do capítulo e está no título. Capítulo já narrado: fica registrada a nota, sem proposta de reescrita.",
+    "nota": 78
+  },
+  "cortes": [
+    {
+      "penalidades": [],
+      "id": "c2-capoeira-contra-japones",
+      "titulo": "1909: o capoeirista que enfrentou o japonês da Marinha",
+      "categoria": "cliffhanger",
+      "de": "c02c-cyriaco",
+      "ate": "c02c-cyriaco",
+      "termina": "na cabeça do japonês",
+      "contexto": "Rio, 1909: um capoeirista desafia o professor japonês da Marinha",
+      "revela": "Quem era Cyríaco, que a capoeira era crime desde 1890, como a luta saiu e o rabo de arraia que acerta o japonês.",
+      "guarda": "O que aconteceu depois do golpe (há duas versões) e o que a plateia fez com o vencedor.",
+      "resposta_em": "c02c-cyriaco",
+      "cta": "Há duas versões para o que veio depois do golpe. E a plateia saiu dali carregando alguém pelas ruas.",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 17,
+        "inicio": 14,
+        "surpresa": 9,
+        "relevancia": 5,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 5
+      },
+      "porque": "Data, lugar e dois lutadores no primeiro segundo; para no golpe, antes do resultado. É um episódio lateral do capítulo (relevância 5), mas é o trecho que melhor funciona para quem nunca ouviu falar do assunto.",
+      "nota": 85,
+      "tempo": {
+        "inicio": 1089.27,
+        "fim": 1118.7,
+        "duracao": 29.43,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [],
+      "id": "c2-lista-sem-gracie",
+      "titulo": "A lista dos alunos de Maeda, e quem não está nela",
+      "categoria": "evidencia",
+      "de": "a09-graduados",
+      "ate": "a09-graduados",
+      "contexto": "Belém, 1920: Maeda, o Conde Koma, gradua cinco alunos",
+      "revela": "O jornal de 1920 com os cinco brasileiros promovidos por Maeda, nome por nome, e a ausência de qualquer Gracie.",
+      "guarda": "Com quem Carlos Gracie aprendeu, se não está na lista: as versões da família e dos historiadores.",
+      "resposta_em": "b10-duas-versoes",
+      "cta": "Se nenhum Gracie está na lista, com quem Carlos aprendeu? Há duas respostas, e um nome quase esquecido.",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 14,
+        "inicio": 12,
+        "surpresa": 9,
+        "relevancia": 10,
+        "clareza": 7,
+        "visual": 4,
+        "cta": 5
+      },
+      "porque": "É a prova documental da pergunta central, e a última frase (\"nenhum Gracie\") abre em vez de fechar. A resposta está longe, no bloco seguinte, e a lista de nomes pesa na clareza.",
+      "nota": 83,
+      "tempo": {
+        "inicio": 286.37,
+        "fim": 324.52,
+        "duracao": 38.15,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [],
+      "id": "c2-academia-sem-nome",
+      "titulo": "A academia dos Gracie que não se chamava Gracie",
+      "categoria": "revelacao",
+      "de": "c10-academia-1930",
+      "ate": "c10-academia-1930",
+      "contexto": "Rio, 1930: abre a academia que viraria Gracie",
+      "revela": "O anúncio de O Globo: endereço no Flamengo, Donato Pires dos Reis como diretor, Carlos e George Gracie como auxiliares.",
+      "guarda": "Como o diretor saiu e como a academia passou a se chamar Gracie.",
+      "resposta_em": "c11-saida-donato",
+      "cta": "Dois anos depois, os anúncios traziam outro nome. A história do diretor que saiu termina em briga.",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 18,
+        "inicio": 12,
+        "surpresa": 9,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "porque": "Começa com data e jornal, inverte o que o público supõe e termina em \"o nome dela ainda não é Gracie\", com a resposta na cena seguinte. Visual fraco: é um cartão de texto.",
+      "nota": 83,
+      "tempo": {
+        "inicio": 1378.87,
+        "fim": 1414.51,
+        "duracao": 35.64,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [],
+      "id": "c2-helio-menino-fraco",
+      "titulo": "A história famosa do menino fraco que ensinou no lugar do irmão",
+      "categoria": "contradicao",
+      "de": "d04-helio",
+      "ate": "d04-helio",
+      "comeca": "Hélio Gracie nasce em Belém",
+      "contexto": "A história famosa do caçula franzino dos Gracie",
+      "revela": "A versão da família: o menino que desmaiava, proibido de fazer esforço, que aos dezesseis anos dá aula no lugar de Carlos e troca força por alavanca.",
+      "guarda": "O que os historiadores acharam ao conferir essa história.",
+      "resposta_em": "d05-versoes",
+      "cta": "Essa é a versão da família. Os registros que os historiadores acharam contam outra infância.",
+      "notas": {
+        "curiosidade": 18,
+        "conversao": 19,
+        "inicio": 13,
+        "surpresa": 6,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 5
+      },
+      "porque": "O nome mais conhecido do capítulo, uma história com começo, meio e fim, e a contestação logo na cena seguinte. A cena leva a atribuição junto (\"a história que a família conta\", \"diz a história\"); a lacuna depende da linha de contexto e da chamada, por isso curiosidade 18.",
+      "nota": 83,
+      "tempo": {
+        "inicio": 1624.8,
+        "fim": 1659.34,
+        "duracao": 34.54,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "penalidades": [],
+      "id": "c2-omori-empates",
+      "titulo": "Carlos Gracie desafia um faixa preta japonês, e as versões se separam",
+      "categoria": "cliffhanger",
+      "de": "c08-carlos-omori",
+      "ate": "c08-carlos-omori",
+      "termina": "as versões se separam",
+      "contexto": "1929: Carlos Gracie desafia o japonês Geo Omori",
+      "revela": "O desafio recusado, as duas lutas e os dois empates.",
+      "guarda": "As duas versões: lutas de verdade, segundo Carlos, ou outra coisa, segundo Omori.",
+      "resposta_em": "c08-carlos-omori",
+      "cta": "Carlos diz que foram lutas de verdade. Omori conta outra coisa, e envolve o pai de Carlos.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 17,
+        "inicio": 11,
+        "surpresa": 7,
+        "relevancia": 7,
+        "clareza": 7,
+        "visual": 4,
+        "cta": 4
+      },
+      "porque": "Boa borda, mas quem não sabe quem é Omori não sente a aposta, e o corte fica curto. Entra se faltar um quinto corte.",
+      "nota": 78,
+      "tempo": {
+        "inicio": 1306.33,
+        "fim": 1332.43,
+        "duracao": 26.1,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [],
+      "id": "c2-outra-linhagem",
+      "titulo": "O jiu-jitsu brasileiro que não veio dos Gracie",
+      "categoria": "segredo",
+      "de": "d09-franca",
+      "ate": "d09-franca",
+      "comeca": "os Gracie não eram os únicos",
+      "contexto": "A outra linhagem do jiu-jitsu brasileiro",
+      "revela": "Luiz França e os três mestres que a tradição lhe atribui, com a ressalva de que não há provas.",
+      "guarda": "Quem foi o aluno que França formou e onde ele ensinava.",
+      "resposta_em": "d10-fadda",
+      "cta": "O aluno de Luiz França levou o jiu-jitsu para as praças do subúrbio do Rio.",
+      "notas": {
+        "curiosidade": 19,
+        "conversao": 18,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 7,
+        "clareza": 7,
+        "visual": 5,
+        "cta": 4
+      },
+      "porque": "Boa revelação e resposta na cena seguinte, mas são quatro nomes próprios em trinta segundos para quem caiu de paraquedas.",
+      "nota": 79,
+      "tempo": {
+        "inicio": 1809.45,
+        "fim": 1847.52,
+        "duracao": 38.07,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [
+        {
+          "motivo": "Mesma pergunta dos cortes c2-lista-sem-gracie e c1-carlos-e-maeda",
+          "pontos": 10
+        }
+      ],
+      "id": "c2-versao-oficial",
+      "titulo": "A versão oficial: de Maeda para Carlos Gracie, em linha reta",
+      "categoria": "contradicao",
+      "de": "b07-versao-oficial",
+      "ate": "b07-versao-oficial",
+      "comeca": "Por volta de 1917",
+      "contexto": "A versão oficial da origem do jiu-jitsu Gracie",
+      "revela": "A história contada pela família: Carlos vê o Conde Koma no teatro e vira aluno direto dele.",
+      "guarda": "O que três pesquisadores acharam nos jornais antigos.",
+      "resposta_em": "b08-jornais",
+      "cta": "Três pesquisadores foram conferir essa história nos jornais da época. O que acharam não é uma linha reta.",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 19,
+        "inicio": 11,
+        "surpresa": 6,
+        "relevancia": 10,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "porque": "Sozinho passaria de 80, mas é a terceira vez que a mesma pergunta viraria Short. Usar só no lugar do c2-lista-sem-gracie, nunca junto.",
+      "nota": 73,
+      "tempo": {
+        "inicio": 684.49,
+        "fim": 713.14,
+        "duracao": 28.65,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "b10-duas-versoes",
+      "motivo": "É o desfecho: as duas versões lado a lado."
+    },
+    {
+      "cena": "b08-jornais",
+      "motivo": "Entrega metade da resposta central (Carlos fora da lista, o Gracie citado como aluno de Ferro)."
+    },
+    {
+      "cena": "c12-1925-ou-1930",
+      "motivo": "Pergunta e resposta na mesma cena, e repete o assunto do corte c2-academia-sem-nome."
+    },
+    {
+      "cena": "a12-otavio",
+      "motivo": "Fim de vida de Maeda, com o sétimo dan que ele não chegou a saber: forte, mas fechado em si, nada fica guardado."
+    },
+    {
+      "cena": "a06-satake",
+      "motivo": "\"O rastro dele some\" é um mistério que o vídeo também não explica."
+    },
+    {
+      "cena": "a04-pe-de-bola",
+      "motivo": "Capoeira contra jiu-jitsu, como o corte do Cyríaco, e já conta quem venceu."
+    },
+    {
+      "cena": "b05-leconte",
+      "motivo": "O lutador coberto de graxa é ótimo, mas exige explicar Leconte, Gastão e a trupe antes de a história começar."
+    }
+  ]
+}

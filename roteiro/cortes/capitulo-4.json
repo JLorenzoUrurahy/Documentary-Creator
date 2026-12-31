@@ -1,0 +1,246 @@
+{
+  "capitulo": 4,
+  "canal": "Latitude Zero",
+  "promessa": "Kimono ou calção: qual das duas escolas do Rio era a melhor, e como meio século de rixa foi resolvido?",
+  "desfecho": [
+    "c04-tres-a-zero",
+    "c10-troca"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 21,
+      "primeira_frase": 15,
+      "lacuna": 16,
+      "aposta": 10,
+      "honestidade": 10,
+      "ponte": 8
+    },
+    "parecer": "Promessa clara em poucas frases (duas escolas, uma pergunta: qual é a melhor) e boa virada em \"Podiam ser parentes. Viram inimigas\". Ponto mais fraco: a primeira frase. \"Meados do século vinte\" não põe o espectador numa noite nem num lugar, e a abertura não usa nenhum dos momentos fortes do capítulo (a praia do Pepê, o Grajaú na televisão). Capítulo já narrado: fica registrada a nota, sem proposta de reescrita.",
+    "nota": 80
+  },
+  "cortes": [
+    {
+      "penalidades": [],
+      "id": "c4-rickson-na-praia",
+      "titulo": "Rickson Gracie encontra o rival na praia e dá um tapa",
+      "categoria": "cliffhanger",
+      "de": "b10-boqueirao",
+      "ate": "b11-pepe",
+      "comeca": "Em 1988",
+      "termina": "uma câmera ligada",
+      "contexto": "Rio, 1988: a rixa entre jiu-jitsu e luta livre",
+      "revela": "A luta que não saiu contra Marco Ruas, a ida de Rickson e Hélio à casa da luta livre, Hugo Duarte se oferecendo e o tapa na praia do Pepê.",
+      "guarda": "Quem venceu na areia, a acusação de emboscada e a revanche dias depois.",
+      "resposta_em": "b11-pepe",
+      "cta": "Quem venceu na areia? O perdedor falou em emboscada. E a revanche foi dentro da academia do rival.",
+      "notas": {
+        "curiosidade": 24,
+        "conversao": 19,
+        "inicio": 13,
+        "surpresa": 8,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "porque": "Data e nome conhecido no primeiro segundo, a aposta cresce a cada frase e o corte para com a roda formada e a câmera ligada. As duas versões do encontro no Boqueirão vão junto. É o melhor corte dos três capítulos.",
+      "nota": 89,
+      "tempo": {
+        "inicio": 777.11,
+        "fim": 828.41,
+        "duracao": 51.3,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [],
+      "id": "c4-pentagon-luzes",
+      "titulo": "A luta de Renzo Gracie que terminou com as luzes apagadas",
+      "categoria": "virada",
+      "de": "c06-pentagon",
+      "ate": "c06-pentagon",
+      "comeca": "Em 27 de setembro",
+      "termina": "uma arma é disparada",
+      "contexto": "1997: Renzo Gracie e a revanche contra a luta livre",
+      "revela": "Renzo contra Eugênio Tadeu no Tijuca Tênis Clube, a confusão na grade, as luzes apagadas, as cadeiras e o tiro.",
+      "guarda": "Como a luta terminou e o que a prefeitura do Rio fez depois.",
+      "resposta_em": "c07-proibicao",
+      "cta": "A luta não teve vencedor. A resposta da prefeitura do Rio veio em seguida, e pesou por anos.",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 19,
+        "inicio": 13,
+        "surpresa": 9,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "porque": "É a noite depois da qual nada volta ao que era, e o corte mostra a virada sem a consequência, que está na cena seguinte. A atribuição (\"há relatos de\") vai junto.",
+      "nota": 87,
+      "tempo": {
+        "inicio": 1081.93,
+        "fim": 1115.24,
+        "duracao": 33.31,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [],
+      "id": "c4-braco-na-tv",
+      "titulo": "A chave de braço que foi ao ar na televisão em 1959",
+      "categoria": "cliffhanger",
+      "de": "b03-herois-do-ringue",
+      "ate": "b03-herois-do-ringue",
+      "comeca": "Em 1959",
+      "termina": "O adversário não desiste",
+      "contexto": "1959: o vale-tudo chega à televisão do Rio",
+      "revela": "O programa Heróis do Ringue, a origem popular da expressão vale-tudo e a chave de braço de João Alberto Barreto.",
+      "guarda": "O que aconteceu com o braço e com o programa.",
+      "resposta_em": "b03-herois-do-ringue",
+      "cta": "Ele não desistiu, e a chave continuou. O programa saiu do ar pouco depois.",
+      "notas": {
+        "curiosidade": 23,
+        "conversao": 17,
+        "inicio": 13,
+        "surpresa": 9,
+        "relevancia": 7,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "porque": "Para exatamente um passo antes da resposta, e a resposta são as duas frases seguintes da mesma cena. Entende-se sem conhecer nenhum dos nomes.",
+      "nota": 86,
+      "tempo": {
+        "inicio": 510.71,
+        "fim": 536.87,
+        "duracao": 26.16,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [],
+      "id": "c4-copia-barata",
+      "titulo": "O texto de jornal que levou a rixa para o ringue",
+      "categoria": "escalada",
+      "de": "c01-provocacao",
+      "ate": "c01-provocacao",
+      "contexto": "Rio, 1991: jiu-jitsu contra luta livre, a rixa volta",
+      "revela": "A provocação de Wallid Ismail no jornal, a invasão de um campeonato de jiu-jitsu e a proposta de Carlson Gracie: resolver no ringue.",
+      "guarda": "Quem lutou e qual foi o placar.",
+      "resposta_em": "c04-tres-a-zero",
+      "cta": "A briga foi para o ringue, com transmissão da TV Globo. Três lutas decidiram a noite.",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 17,
+        "inicio": 12,
+        "surpresa": 7,
+        "relevancia": 10,
+        "clareza": 6,
+        "visual": 3,
+        "cta": 5
+      },
+      "porque": "É a porta do clímax do capítulo e termina na proposta de luta. Perde em clareza: no meio da cena há uma divergência de ano e de nome do torneio que confunde quem não conhece a história.",
+      "nota": 80,
+      "tempo": {
+        "inicio": 886.07,
+        "fim": 934.49,
+        "duracao": 48.42,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "penalidades": [],
+      "id": "c4-invasao-da-naja",
+      "titulo": "A invasão de academia que juntou dois estilos contra o jiu-jitsu",
+      "categoria": "escalada",
+      "de": "b08-naja",
+      "ate": "b08-naja",
+      "comeca": "No começo dos anos oitenta",
+      "contexto": "Rio, anos 1980: academias invadem academias",
+      "revela": "A invasão da academia Naja, a aliança do boxe tailandês com a luta livre e a noite marcada no Maracanãzinho.",
+      "guarda": "O resultado das duas lutas daquela noite.",
+      "resposta_em": "b09-maracanazinho",
+      "cta": "Naquela noite no Maracanãzinho, um lutador sem kimono mostrou que dava para parar o jiu-jitsu.",
+      "notas": {
+        "curiosidade": 19,
+        "conversao": 19,
+        "inicio": 11,
+        "surpresa": 7,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 4
+      },
+      "porque": "Boa escalada com resposta na cena seguinte, mas termina numa frase de roteiro (\"duas lutas interessam a esta história\"), não num fato.",
+      "nota": 79,
+      "tempo": {
+        "inicio": 704.94,
+        "fim": 737.83,
+        "duracao": 32.89,
+        "estimado": false
+      }
+    },
+    {
+      "penalidades": [],
+      "id": "c4-roupa-muda-a-luta",
+      "titulo": "Mesmos lutadores, roupa diferente, resultado invertido",
+      "categoria": "fato",
+      "de": "a06-yano",
+      "ate": "a06-yano",
+      "comeca": "Em 1937",
+      "contexto": "1937: luta livre contra judô, com e sem kimono",
+      "revela": "Tatu vence Yano sem kimono, perde de kimono e vence de novo dez anos depois.",
+      "guarda": "Qual das duas escolas era melhor, com e sem o pano.",
+      "resposta_em": "a11-pros-contras",
+      "cta": "A roupa muda a luta. Então qual das duas escolas era melhor? A discussão durou meio século.",
+      "notas": {
+        "curiosidade": 14,
+        "conversao": 11,
+        "inicio": 12,
+        "surpresa": 9,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 4
+      },
+      "porque": "É a melhor explicação do capítulo em trinta segundos, e por isso mesmo um corte fraco: fecha em si e ninguém precisa do vídeo depois.",
+      "nota": 71,
+      "tempo": {
+        "inicio": 182.16,
+        "fim": 217.72,
+        "duracao": 35.56,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "c04-tres-a-zero",
+      "motivo": "É o desfecho: o placar do Desafio de 1991."
+    },
+    {
+      "cena": "c03-wallid-tadeu",
+      "motivo": "Conta uma das três lutas da noite do Grajaú: entrega parte do desfecho."
+    },
+    {
+      "cena": "b12-humaita",
+      "motivo": "A revanche no pátio da academia é o que o corte c4-rickson-na-praia guarda."
+    },
+    {
+      "cena": "a07-george",
+      "motivo": "Um Gracie perde para a luta livre, mas a cena termina numa lista de divergências e em \"não encontramos o jornal original\": isolada, a derrota fica mais firme do que a fonte sustenta."
+    },
+    {
+      "cena": "c07c-levantamento",
+      "motivo": "Número forte (as matérias da Folha), mas é evidência fechada em si e começa por \"o tamanho dessa crise\", que depende da cena anterior."
+    },
+    {
+      "cena": "b04-nordeste",
+      "motivo": "Duas lutas de Carlson com resultado e divergência de assaltos na mesma cena: longo e sem nada guardado."
+    }
+  ]
+}

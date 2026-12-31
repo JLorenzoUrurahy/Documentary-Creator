@@ -1,0 +1,182 @@
+{
+  "capitulo": 11,
+  "canal": "Latitude Zero",
+  "promessa": "De 2022 até hoje, quem manda, quem paga e quem vence no jiu-jitsu, e o que sobrou da ideia que começou tudo?",
+  "desfecho": [
+    "c13-fecho"
+  ],
+  "abertura": {
+    "cena": "h01-gancho",
+    "notas": {
+      "promessa": 20,
+      "primeira_frase": 18,
+      "lacuna": 14,
+      "aposta": 9,
+      "honestidade": 10,
+      "ponte": 6
+    },
+    "parecer": "Entra por um fato datado (a aposentadoria de Gordon Ryan aos trinta anos) e cumpre tudo o que anuncia. Ponto mais fraco: a lacuna. Em vez de uma pergunta, lista quatro assuntos, e a aposentadoria, que é o gancho, não vira pergunta. A última frase promete, mas não entrega o espectador à cena seguinte. Capítulo já narrado: reescrever custa narração e render; não reescrever sem pedido.",
+    "nota": 77
+  },
+  "cortes": [
+    {
+      "id": "c11-dez-mil-dolares",
+      "titulo": "Quanto ganha o campeão do maior torneio sem kimono do mundo?",
+      "categoria": "escalada",
+      "de": "b08-dinheiro",
+      "ate": "b09-cji",
+      "comeca": "quanto ganha quem vence",
+      "termina": "na mesma cidade",
+      "contexto": "ADCC: o maior torneio de jiu-jitsu sem kimono",
+      "revela": "O prêmio de dez mil dólares, igual desde 1998 segundo o organizador da época, a falta de cachê, a queixa pública de Craig Jones e o anúncio de um torneio dele no mesmo fim de semana e na mesma cidade.",
+      "guarda": "Quanto o torneio rival ofereceu, quem levou o prêmio e o que o ADCC fez em resposta.",
+      "resposta_em": "b09-cji",
+      "cta": "A proposta dele tinha um milhão de dólares para o campeão. Quem levou? E o que fez o torneio antigo?",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 19,
+        "inicio": 13,
+        "surpresa": 9,
+        "relevancia": 10,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Abre com uma pergunta que qualquer um entende, o que está em jogo cresce a cada frase e o corte para no anúncio, antes da oferta. As duas versões (Jones e Jassim) vão juntas, com atribuição.",
+      "nota": 90,
+      "tempo": {
+        "inicio": 170.06,
+        "fim": 223.07,
+        "duracao": 53.01,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c11-uma-coisa-nao-mudou",
+      "titulo": "Mudou a roupa, a regra e o dinheiro. Uma coisa não mudou",
+      "categoria": "cliffhanger",
+      "de": "c12-o-que-mudou",
+      "ate": "c12-o-que-mudou",
+      "comeca": "Em 1993, Royce vence",
+      "contexto": "A história do jiu-jitsu em quarenta segundos",
+      "revela": "A sequência de 1993 a hoje: Royce no primeiro UFC, a confederação, o Mundial, o ADCC, a mudança da técnica e a luta como profissão.",
+      "guarda": "Qual foi a única coisa que atravessou tudo isso sem mudar.",
+      "resposta_em": "c13-fecho",
+      "cta": "A resposta saiu de Tóquio na bagagem de um lutador. E está em toda aula, até hoje.",
+      "notas": {
+        "curiosidade": 23,
+        "conversao": 19,
+        "inicio": 12,
+        "surpresa": 5,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Para exatamente um passo antes do fecho da série, e a resposta é a cena seguinte. Surpreende pouco (é recapitulação), mas a última frase pede a continuação.",
+      "nota": 85,
+      "tempo": {
+        "inicio": 819.62,
+        "fim": 860.49,
+        "duracao": 40.87,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c11-gordon-pausa",
+      "titulo": "Gordon Ryan: cursos, livro, contrato de sete dígitos e um problema",
+      "categoria": "virada",
+      "de": "b07-gordon-negocio",
+      "ate": "b07-gordon-negocio",
+      "termina": "chega a anunciar uma pausa",
+      "contexto": "Gordon Ryan, o campeão que virou negócio",
+      "revela": "Como ele ganha a vida fora do tatame, o contrato noticiado como de sete dígitos, o problema crônico de estômago que ele relata e a pausa de 2021.",
+      "guarda": "O que ele anunciou em fevereiro de 2026, aos trinta anos.",
+      "resposta_em": "b07-gordon-negocio",
+      "cta": "Em fevereiro de 2026, aos trinta anos, ele fez outro anúncio. Qual?",
+      "notas": {
+        "curiosidade": 19,
+        "conversao": 17,
+        "inicio": 11,
+        "surpresa": 7,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "É o personagem da abertura e o corte para antes do anúncio. Fica a um ponto da seleção: a primeira frase tem \"também\" e a resposta é fácil de adivinhar. É o primeiro a subir se faltar corte.",
+      "nota": 79,
+      "tempo": {
+        "inicio": 129.3,
+        "fim": 162.34,
+        "duracao": 33.04,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c11-doping-quem-testa",
+      "titulo": "Doping no jiu-jitsu: uma federação testa, o maior torneio nunca testou",
+      "categoria": "contradicao",
+      "de": "b12-doping",
+      "ate": "b12-doping",
+      "comeca": "A federação de kimono",
+      "termina": "falam disso abertamente",
+      "contexto": "Doping no jiu-jitsu: quem testa e quem não testa",
+      "revela": "A IBJJF testa desde 2013 e já cassou títulos mundiais em casos oficiais; o ADCC, segundo o organizador da época, nunca tinha testado.",
+      "guarda": "Qual campeão falou disso num vídeo, em 2024, e o que contou.",
+      "resposta_em": "b12-doping",
+      "cta": "Em 2024, um dos campeões falou disso num vídeo. Quem foi, e o que ele contou?",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 18,
+        "inicio": 12,
+        "surpresa": 8,
+        "relevancia": 8,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [
+        {
+          "motivo": "Cita três atletas vivos pelo nome em casos de doping; o capítulo marca a cena como sensível em \"conferir\" (sanções ainda não cruzadas com a agência antidoping)",
+          "pontos": 10
+        }
+      ],
+      "porque": "Sem a ressalva seria selecionado: contradição clara e borda aberta. Num Short, os três nomes circulam sem o resto do capítulo. Só publicar depois de conferir as sanções oficiais.",
+      "nota": 75,
+      "tempo": {
+        "inicio": 465.63,
+        "fim": 499.11,
+        "duracao": 33.48,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "c13-fecho",
+      "motivo": "É o desfecho do capítulo e da ideia que a série carrega desde o primeiro."
+    },
+    {
+      "cena": "b10-fim-de-semana",
+      "motivo": "É a resposta do corte c11-dez-mil-dolares: quem levou o milhão e o cachê que o ADCC passou a pagar."
+    },
+    {
+      "cena": "b13-dois-modelos",
+      "motivo": "Fecha a discussão do dinheiro, com o cancelamento da terceira edição do CJI: nada fica guardado."
+    },
+    {
+      "cena": "b15-musumeci",
+      "motivo": "Bom personagem, mas a cena se resolve sozinha (abre mão do cinturão para lutar MMA) e o trecho anterior a isso não abre pergunta."
+    },
+    {
+      "cena": "c10-mundo",
+      "motivo": "Fato fechado em si (ninguém sabe quantos praticam): rende visualização e não leva ao vídeo."
+    }
+  ]
+}

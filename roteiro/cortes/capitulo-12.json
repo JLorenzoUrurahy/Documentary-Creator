@@ -1,0 +1,252 @@
+{
+  "capitulo": 12,
+  "canal": "Latitude Zero",
+  "promessa": "Como uma luta de um bairro do Rio ganhou o mundo, e de quem ela é hoje?",
+  "desfecho": [
+    "d12-fecho"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 16,
+      "primeira_frase": 9,
+      "lacuna": 11,
+      "aposta": 7,
+      "honestidade": 10,
+      "ponte": 9
+    },
+    "parecer": "É um sumário: cinco assuntos em fila, sem lugar, sem data e sem pergunta única. A primeira frase fala com quem já viu os onze capítulos e não põe ninguém diante de um fato. Ponto mais fraco: a primeira frase. O capítulo tinha entradas fortes (San Diego, 2019, a palavra trocada na fachada; a frase da Meca). É honesta e a ponte para a primeira cena funciona. Capítulo já narrado: reescrever custa narração e render; não reescrever sem pedido.",
+    "nota": 62
+  },
+  "cortes": [
+    {
+      "id": "c12-meca-do-jiu-jitsu",
+      "titulo": "\"A América é hoje a Meca do jiu-jitsu\"",
+      "categoria": "cliffhanger",
+      "de": "c05-meca",
+      "ate": "c05-meca",
+      "comeca": "quem manda no sem kimono",
+      "contexto": "2022: o campeão americano Gordon Ryan faz uma previsão",
+      "revela": "A frase de Gordon Ryan, segundo a imprensa especializada, e a previsão: cada vez menos campeões brasileiros no ADCC e o Brasil para trás no sem kimono em uma a duas décadas.",
+      "guarda": "Se o pódio do ADCC confirmou a previsão nas edições seguintes.",
+      "resposta_em": "c06-podio",
+      "cta": "Desde essa frase, o torneio teve três edições. Na primeira, a previsão parecia certa. Depois, o quadro virou.",
+      "notas": {
+        "curiosidade": 24,
+        "conversao": 20,
+        "inicio": 12,
+        "surpresa": 8,
+        "relevancia": 10,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Abre com pergunta, entrega uma frase forte com atribuição e termina em \"previsão se confere no pódio\", com a conferência na cena seguinte.",
+      "nota": 91,
+      "tempo": {
+        "inicio": 1135.55,
+        "fim": 1166.91,
+        "duracao": 31.36,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c12-jiu-jitsu-americano",
+      "titulo": "A academia que pôs \"americano\" no nome do jiu-jitsu",
+      "categoria": "virada",
+      "de": "c01-fachada",
+      "ate": "c01-fachada",
+      "contexto": "A academia que trocou uma palavra no nome",
+      "revela": "Keenan Cornelius deixa a Atos em 2019, segundo o FloGrappling, e abre em San Diego uma academia de \"jiu-jitsu americano\".",
+      "guarda": "Qual é o argumento dele e o que responderam do outro lado.",
+      "resposta_em": "c03-argumento",
+      "cta": "O argumento dele vem de jornais de 1914. E a resposta mais citada cabe numa frase. Qual?",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 18,
+        "inicio": 14,
+        "surpresa": 8,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Começa com lugar e data, funciona sem ter visto nada e termina em \"começa uma briga que dura até hoje\". O argumento e a resposta ficam no vídeo.",
+      "nota": 88,
+      "tempo": {
+        "inicio": 976.3,
+        "fim": 1011.85,
+        "duracao": 35.55,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c12-kimono-morto",
+      "titulo": "\"O kimono está morto, com certeza\"",
+      "categoria": "contradicao",
+      "de": "c09-morto",
+      "ate": "c09-morto",
+      "comeca": "Em maio de 2021",
+      "contexto": "Kimono ou sem kimono: a briga pelo público",
+      "revela": "A previsão de Gordon Ryan, com o esclarecimento dele, a frase de Craig Jones e a comparação de audiência que ele repete sem mostrar o número.",
+      "guarda": "Quem defende o kimono e o que os números de inscrição mostram.",
+      "resposta_em": "c10-kimono-defesa",
+      "cta": "A defesa mais surpreendente do kimono veio do professor do sem kimono. O que ele disse?",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 18,
+        "inicio": 13,
+        "surpresa": 8,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [
+        {
+          "motivo": "Repete o formato do corte c12-meca-do-jiu-jitsu (Gordon Ryan fazendo uma previsão)",
+          "pontos": 5
+        }
+      ],
+      "porque": "Frase que provoca quem treina de kimono, com as ressalvas dentro do corte (\"teria\", \"o número, ele não mostra\"). A defesa vem na cena seguinte. Publicar longe do corte da Meca.",
+      "nota": 80,
+      "tempo": {
+        "inicio": 1292.68,
+        "fim": 1331.52,
+        "duracao": 38.84,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c12-hotel-de-selva",
+      "titulo": "Num hotel de selva, um campeão de kimono estreia no MMA",
+      "categoria": "consequencia",
+      "de": "d01-jungle-fight",
+      "ate": "d01-jungle-fight",
+      "termina": "o Macaco",
+      "contexto": "2003: nasce um evento de MMA perto de Manaus",
+      "revela": "O primeiro Jungle Fight, num hotel de selva, e a estreia de Ronaldo Jacaré no MMA, nocauteado por Jorge Patino.",
+      "guarda": "O que virou aquele evento e aonde o estreante nocauteado chegou.",
+      "resposta_em": "d02-jungle-numeros",
+      "cta": "O evento do hotel de selva passou da edição cem. E o estreante nocauteado chegou a um cinturão.",
+      "notas": {
+        "curiosidade": 19,
+        "conversao": 15,
+        "inicio": 14,
+        "surpresa": 9,
+        "relevancia": 7,
+        "clareza": 8,
+        "visual": 4,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "O melhor começo do capítulo (data, lugar improvável, nome) e o único corte fora da polêmica do bloco C. A borda é mais fraca: o trecho não faz a pergunta, quem faz é a chamada.",
+      "nota": 80,
+      "tempo": {
+        "inicio": 1455.2,
+        "fim": 1487.06,
+        "duracao": 31.86,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c12-mulheres-adcc",
+      "titulo": "As categorias femininas do ADCC: abre, recua, devolve, tira",
+      "categoria": "evidencia",
+      "de": "b07-adcc-categorias",
+      "ate": "b07-adcc-categorias",
+      "comeca": "O ADCC existe desde 1998",
+      "contexto": "As mulheres no maior torneio sem kimono",
+      "revela": "A conta, edição por edição: entrada em 2005, o recuo de 2009 a 2022, o absoluto que volta em 2024 e some em 2026, e as chaves de oito contra dezesseis.",
+      "guarda": "Quanto ganha a campeã em comparação com o campeão.",
+      "resposta_em": "b09-premio",
+      "cta": "E o prêmio da campeã? Nem as fontes concordam sobre quando ele subiu. Sobre a diferença, concordam.",
+      "notas": {
+        "curiosidade": 17,
+        "conversao": 14,
+        "inicio": 12,
+        "surpresa": 9,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "Números que provam uma desigualdade e fecham bem (\"as deles, dezesseis\"), mas o trecho se resolve em si: a pergunta do prêmio só existe na chamada, e a resposta vem duas cenas depois.",
+      "nota": 78,
+      "tempo": {
+        "inicio": 727.38,
+        "fim": 768.65,
+        "duracao": 41.27,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c12-ainda-e-brasileiro",
+      "titulo": "Isso ainda é jiu-jitsu brasileiro?",
+      "categoria": "pergunta",
+      "de": "b12-de-quem",
+      "ate": "b12-de-quem",
+      "termina": "já existe um jiu-jitsu americano",
+      "contexto": "Quarenta anos de jiu-jitsu feminino, e uma pergunta",
+      "revela": "Das pioneiras do Rio às campeãs da Europa, da Austrália e dos Estados Unidos, e o centro do esporte saindo do lugar.",
+      "guarda": "Quem defende um jiu-jitsu americano e o que os brasileiros respondem.",
+      "resposta_em": "c01-fachada",
+      "cta": "Um americano pôs essa resposta na fachada da própria academia. E a briga dura até hoje.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 18,
+        "inicio": 12,
+        "surpresa": 7,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [
+        {
+          "motivo": "Mesmo assunto do corte c12-jiu-jitsu-americano, que é a cena seguinte",
+          "pontos": 10
+        }
+      ],
+      "porque": "Sozinho passaria de 80. Fica na reserva porque faz a pergunta que o corte da fachada já abre: os dois disputam o mesmo espectador.",
+      "nota": 73,
+      "tempo": {
+        "inicio": 937.47,
+        "fim": 973.1,
+        "duracao": 35.63,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "d12-fecho",
+      "motivo": "É o desfecho do capítulo e da série."
+    },
+    {
+      "cena": "d06-migrantes",
+      "motivo": "A pergunta \"por que trocar?\" não tem resposta: o capítulo diz que as fontes não mostram os contratos. No último capítulo, corte que guarda o que ninguém responde não serve."
+    },
+    {
+      "cena": "c06-podio",
+      "motivo": "É a resposta do corte c12-meca-do-jiu-jitsu e quase a conclusão do capítulo (\"não trocou de dono, ganhou vários\")."
+    },
+    {
+      "cena": "a04-pros-contras",
+      "motivo": "\"Há quem fale em seita\" é opinião de críticos anônimos de fóruns: isolada, fica mais forte do que a fonte sustenta."
+    },
+    {
+      "cena": "c10-kimono-defesa",
+      "motivo": "A surpresa de Danaher é ótima, mas é o que o corte c12-kimono-morto guarda, e a cena fecha em si."
+    },
+    {
+      "cena": "a12-ponte-mulheres",
+      "motivo": "Boa borda (\"quem foram as primeiras?\"), mas depende da lista de fundadores das cenas anteriores e de \"você viu\"."
+    }
+  ]
+}

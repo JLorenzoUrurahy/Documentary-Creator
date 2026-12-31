@@ -53,7 +53,12 @@ import {
   type Trecho,
 } from "./tempo";
 
-export type PropsCapitulo = { capitulo: Capitulo; audio: AudioCapitulo };
+export type PropsCapitulo = {
+  capitulo: Capitulo;
+  audio: AudioCapitulo;
+  // Usado pelos Shorts: sem a legenda e a barra de progresso do vídeo deitado.
+  semLegenda?: boolean;
+};
 
 const desenhar = (cena: Cena, ritmo: Ritmo) => {
   switch (cena.tipo) {
@@ -134,17 +139,32 @@ type CreditoFundo = {
   cor?: boolean;
 };
 const indiceFundos = fundos as Record<string, CreditoFundo>;
-const SEM_FUNDO: Cena["tipo"][] = ["mapa", "titulo", "perfil", "esquema", "tabela", "abertura", "alerta", "radial", "pergunta"];
+const SEM_FUNDO: Cena["tipo"][] = [
+  "mapa",
+  "titulo",
+  "perfil",
+  "esquema",
+  "tabela",
+  "abertura",
+  "alerta",
+  "radial",
+  "pergunta",
+];
 // Cenas de tela cheia: sem o cabeçalho do capítulo.
-const TELA_CHEIA: Cena["tipo"][] = ["titulo", "abertura", "capa", "encerramento"];
+const TELA_CHEIA: Cena["tipo"][] = [
+  "titulo",
+  "abertura",
+  "capa",
+  "encerramento",
+];
 
 // Imagem de uso livre atrás da cena: preto e branco, escurecida, com
 // aproximação lenta. O crédito fica no canto, acima da barra de progresso.
-const FundoDaCena: React.FC<{ cena: Cena; duracao: number; indice: number }> = ({
-  cena,
-  duracao,
-  indice,
-}) => {
+const FundoDaCena: React.FC<{
+  cena: Cena;
+  duracao: number;
+  indice: number;
+}> = ({ cena, duracao, indice }) => {
   const quadro = useCurrentFrame();
   const dados = cena.fundo ? indiceFundos[cena.fundo] : undefined;
   if (!dados || SEM_FUNDO.includes(cena.tipo)) {
@@ -233,7 +253,10 @@ const indiceLogos = logos as Record<
 
 // Logos das organizações citadas na cena, em plaquinhas no canto direito,
 // abaixo do ano. Cada um entra quando o nome é falado.
-const LogosDaCena: React.FC<{ cena: Cena; ritmo: Ritmo }> = ({ cena, ritmo }) => {
+const LogosDaCena: React.FC<{ cena: Cena; ritmo: Ritmo }> = ({
+  cena,
+  ritmo,
+}) => {
   const lista = (cena.logos ?? []).filter((l) => indiceLogos[l.id]);
   if (lista.length === 0) {
     return null;
@@ -253,7 +276,9 @@ const LogosDaCena: React.FC<{ cena: Cena; ritmo: Ritmo }> = ({ cena, ritmo }) =>
         flexDirection: "row",
         // Embaixo, a fileira se apoia na base: um cartaz mais alto cresce para cima.
         alignItems:
-          cena.tipo === "mapa" || cena.tipo === "perfil" ? "flex-end" : "flex-start",
+          cena.tipo === "mapa" || cena.tipo === "perfil"
+            ? "flex-end"
+            : "flex-start",
         gap: 16,
       }}
     >
@@ -290,7 +315,11 @@ const LogosDaCena: React.FC<{ cena: Cena; ritmo: Ritmo }> = ({ cena, ritmo }) =>
           >
             <Img
               src={staticFile(dados.arquivo)}
-              style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }}
+              style={{
+                maxWidth: "100%",
+                maxHeight: "100%",
+                objectFit: "contain",
+              }}
             />
           </div>
         );
@@ -304,7 +333,8 @@ const CenaNaTela: React.FC<{
   audio: AudioCapitulo;
   indice: number;
   temaTatico?: boolean;
-}> = ({ trecho, audio, indice, temaTatico }) => {
+  semLegenda?: boolean;
+}> = ({ trecho, audio, indice, temaTatico, semLegenda }) => {
   const quadro = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { cena, duracao } = trecho;
@@ -400,7 +430,7 @@ const CenaNaTela: React.FC<{
           <Audio src={staticFile(gravado.arquivo)} />
         </Sequence>
       ) : null}
-      {legenda ? (
+      {legenda && !semLegenda ? (
         <div
           style={{
             position: "absolute",
@@ -517,7 +547,11 @@ const Visor: React.FC<{ coordenadas: boolean }> = ({ coordenadas }) => {
   );
 };
 
-export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
+export const CapituloVideo: React.FC<PropsCapitulo> = ({
+  capitulo,
+  audio,
+  semLegenda,
+}) => {
   // Antes de desenhar qualquer coisa: cores e fonte do tema deste vídeo.
   aplicarTema(capitulo.tema);
   // Todo tema de vídeo avulso usa a moldura de visor.
@@ -549,6 +583,7 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
             audio={audio}
             indice={indice}
             temaTatico={tatico}
+            semLegenda={semLegenda}
           />
         </Sequence>
       ))}
@@ -579,16 +614,18 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
       )}
       {tatico ? <Visor coordenadas={!naAbertura} /> : null}
       <Ano trechos={trechos} />
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          top: ALTURA - 6,
-          height: 6,
-          width: (LARGURA * quadro) / Math.max(1, total - 1),
-          backgroundColor: COR.vermelho,
-        }}
-      />
+      {semLegenda ? null : (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            top: ALTURA - 6,
+            height: 6,
+            width: (LARGURA * quadro) / Math.max(1, total - 1),
+            backgroundColor: COR.vermelho,
+          }}
+        />
+      )}
     </AbsoluteFill>
   );
 };
