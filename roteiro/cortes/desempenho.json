@@ -1,6 +1,14 @@
 {
   "como_usar": ".claude/skills/documentary-hook-intelligence/references/aprendizado.md",
   "publicados": [],
-  "correcoes": [],
+  "correcoes": [
+    {
+      "data": "2026-12-31",
+      "capitulo": 202,
+      "corte": "c202-imperios",
+      "o_que": "O dono pediu dois Shorts no episódio; o avaliador tinha escolhido um (c202-cemiterio, 87). O da reserva c202-imperios (74) foi renderizado a pedido.",
+      "interpretacao": "Leitura minha: o dono espera pelo menos dois Shorts por episódio, mesmo com o segundo abaixo de 80."
+    }
+  ],
   "ajustes": []
 }

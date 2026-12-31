@@ -36,7 +36,9 @@ for (const { id, numero, idioma } of achados) {
   const ordem = capitulo.cenas.map((c) => c.id);
   const antigos = new Map((capitulo.cortes ?? []).map((c) => [c.id, c]));
   const semTraducao = [];
-  const cortes = (selecao.cortes ?? []).map((corte) => {
+  // Um corte da reserva com "usar": true também vira Short (pedido do dono).
+  const pedidos = (selecao.reserva ?? []).filter((corte) => corte.usar);
+  const cortes = [...(selecao.cortes ?? []), ...pedidos].map((corte) => {
     const antigo = idioma ? antigos.get(corte.id) : undefined;
     if (idioma && !antigo) semTraducao.push(corte.id);
     return {

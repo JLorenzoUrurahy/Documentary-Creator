@@ -82,7 +82,8 @@
         "fim": 419.61,
         "duracao": 34.21,
         "estimado": false
-      }
+      },
+      "usar": true
     },
     {
       "id": "c202-colapso",
