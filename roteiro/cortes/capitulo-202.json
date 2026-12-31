@@ -1,0 +1,163 @@
+{
+  "capitulo": 202,
+  "canal": "Latitude Zero",
+  "promessa": "Por que o Afeganistão parece tão difícil de controlar, se a montanha sozinha não explica?",
+  "desfecho": [
+    "c10-resposta"
+  ],
+  "abertura": {
+    "cena": "a01-mapa-governo",
+    "notas": {
+      "promessa": 22,
+      "primeira_frase": 9,
+      "lacuna": 13,
+      "aposta": 8,
+      "honestidade": 10,
+      "ponte": 8
+    },
+    "parecer": "A pergunta do vídeo está dita com todas as letras e o capítulo cumpre o que promete. Ponto mais fraco: a primeira frase. Tem 13 palavras, é uma tese abstrata (não põe ninguém num lugar nem diante de um fato) e é a própria conclusão do episódio: c10 termina em \"sustentar um governo é uma tarefa muito diferente de conquistar território\". A resposta chega antes da pergunta, e a lacuna que a cena abre depois já nasce meio fechada. O fato concreto (o colapso de 2021 depois de quase duas décadas de apoio) só vem na segunda frase, sem custo, gente ou número que mostre o que estava em jogo. O melhor da cena é o fim: \"A resposta mais popular está nas montanhas\" arma a refutação que abre a cena depois do título. Abaixo de 80. O texto é do dono do canal e o episódio já está narrado: qualquer mudança (mesmo só inverter a ordem das frases) custa narração e render; não mexer sem pedido dele.",
+    "nota": 70
+  },
+  "cortes": [
+    {
+      "id": "c202-cemiterio",
+      "titulo": "\"Cemitério dos impérios\": a frase que esconde mais do que explica",
+      "categoria": "contradicao",
+      "de": "c09-cemiterio",
+      "ate": "c09-cemiterio",
+      "termina": "pelo relevo. Não estavam.",
+      "contexto": "Afeganistão: a frase que todo mundo repete",
+      "revela": "Que a expressão \"cemitério dos impérios\" faz parecer que tudo o que afegãos e estrangeiros decidiram já estava escrito no relevo, e que não estava.",
+      "guarda": "Se não foi o relevo, o que decidiu: os quatro fatores e a regra que responde a pergunta do título.",
+      "resposta_em": "c10-resposta",
+      "cta": "Se não foi a montanha, o que derrubou em 2021 um governo sustentado por vinte anos? A resposta é uma regra que vale para qualquer país. Está no episódio completo, no Latitude Zero.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 18,
+        "inicio": 14,
+        "surpresa": 7,
+        "relevancia": 10,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "É o único trecho do episódio que começa por algo que o espectador já conhece (a frase famosa), desmente e para em duas palavras, um passo antes da resposta. A resposta é o resto da cena e a cena seguinte. Aparado em \"Não estavam.\" não entrega nenhum dos quatro fatores; a cena inteira entregaria metade do desfecho e não serve.",
+      "nota": 87,
+      "tempo": {
+        "inicio": 960.87,
+        "fim": 978.14,
+        "duracao": 17.27,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c202-imperios",
+      "titulo": "O Afeganistão não era um vazio à espera de um império",
+      "categoria": "escalada",
+      "de": "b03-imperios",
+      "ate": "b03-imperios",
+      "contexto": "Afeganistão, século XIX: dois impérios disputam a região",
+      "revela": "Que as cidades afegãs já estavam em redes de comércio e cultura, e que a rivalidade entre britânicos e russos fez da região peça de uma disputa maior sem que isso virasse instituição aceita pelos afegãos.",
+      "guarda": "O que aconteceu com as duas potências que tentaram depois, em 1979 e em 2001.",
+      "resposta_em": "b04-intervencoes",
+      "cta": "Britânicos e russos disputaram. Depois vieram a União Soviética e os Estados Unidos. O que os dois casos têm em comum, e o que não têm, está no episódio completo, no Latitude Zero.",
+      "notas": {
+        "curiosidade": 15,
+        "conversao": 16,
+        "inicio": 12,
+        "surpresa": 6,
+        "relevancia": 8,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "Boa primeira frase e o melhor visual do episódio (mapa de 1878 e charge de Tenniel no mural), em momento e ângulo diferentes do corte escolhido. Mas termina numa afirmação fechada, não numa borda: a pergunta sobre o que veio depois o espectador precisa fazer sozinho, e quem leva até ela é a chamada.",
+      "nota": 74,
+      "tempo": {
+        "inicio": 385.4,
+        "fim": 419.61,
+        "duracao": 34.21,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c202-colapso",
+      "titulo": "2021: vinte anos de apoio internacional e o governo cai",
+      "categoria": "pergunta",
+      "de": "a01-mapa-governo",
+      "ate": "a01-mapa-governo",
+      "comeca": "Em 2021, a República Islâmica",
+      "contexto": "Afeganistão, 2021: o governo desaba",
+      "revela": "O colapso da República depois de quase duas décadas de apoio internacional, a pergunta que ele deixou e que a resposta mais repetida aponta para as montanhas.",
+      "guarda": "Por que a resposta das montanhas não basta e qual é a que o episódio dá.",
+      "resposta_em": "c10-resposta",
+      "cta": "A resposta mais popular está nas montanhas. Ela não basta, e o motivo aparece quando se separa ocupar, administrar e ser reconhecido. Está no episódio completo, no Latitude Zero.",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 16,
+        "inicio": 12,
+        "surpresa": 4,
+        "relevancia": 10,
+        "clareza": 10,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [
+        {
+          "motivo": "Mesma pergunta e mesma resposta guardada do corte c202-cemiterio (se não é a montanha, o que é)",
+          "pontos": 10
+        }
+      ],
+      "porque": "Aparado para começar em 2021, deixa de fora a primeira frase (que é a tese do episódio) e termina na melhor borda da abertura. Sozinho valeria 80, mas disputa o mesmo espectador do corte do cemitério dos impérios, que tem começo mais forte. Usar no lugar dele, não junto, ou com semanas de distância. Sem o \"Mas\" da cena seguinte, a última frase pode ser lida como a resposta: a chamada precisa dizer que ela não basta.",
+      "nota": 70,
+      "tempo": {
+        "inicio": 5.53,
+        "fim": 25.2,
+        "duracao": 19.67,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "c10-resposta",
+      "motivo": "É o desfecho: responde a pergunta do título. Nunca entra em corte."
+    },
+    {
+      "cena": "a07-nao-e-montanha",
+      "motivo": "Sugestão do bloco A (a06 a a07, contradição). É o segundo trecho mais forte do episódio: \"A questão não é que montanhas tornem um país impossível de governar. Diversas sociedades montanhosas mantêm instituições estáveis\". Inteiro dá 60 s e termina na frase que entrega a resposta (\"O problema aparece quando...\"). Aparado em \"instituições estáveis\" vale 77: começo morno de livro didático (\"Sem litoral, o Afeganistão conecta diferentes espaços\") e resposta na frase seguinte. Com 10 pontos de penalidade por repetir a contradição e a resposta guardada do corte c202-cemiterio, fica em 67. Além disso, \"diversas sociedades montanhosas\" não tem exemplo nem fonte no roteiro (está em conferir)."
+    },
+    {
+      "cena": "c04-sigar",
+      "motivo": "Sugestão do bloco C (evidência). É a evidência mais forte do episódio, os fatores do colapso de 2021 segundo o SIGAR, mas é uma lista fechada que termina em conclusão (\"desloca a discussão... para uma explicação política\"), entrega boa parte do desfecho e começa por uma sigla que quem chega não conhece. Nota 58. Isolada também pesa a ressalva de conferir: a narração não diz de quem era a \"percepção de que os Estados Unidos não deixariam o país\" e dois dos fatores não foram lidos no texto integral do relatório. Não sai como Short antes dessa conferência."
+    },
+    {
+      "cena": "b08-sigar",
+      "motivo": "Sugestão do bloco B (b08 a b09, evidência). As duas cenas somam 65 s e nenhuma termina aberta: b08 fecha na lista de problemas do relatório e b09 fecha na própria lição (\"números de investimento, sozinhos, não medem a capacidade de governar\"). b09 é uma hipótese (\"Imagine uma administração\"), sem lugar, data ou número. Nota 62. A formulação \"avaliação insuficiente dos resultados\" ainda está em conferir."
+    },
+    {
+      "cena": "a09-relevo-nao-e-destino",
+      "motivo": "Sugestão do bloco A (cliffhanger). Termina numa borda de verdade (\"Aqui surge uma diferença entre realizar um projeto e sustentar uma instituição\"), mas começa com \"Mas\", e aparada em \"Estradas, energia\" não cita o Afeganistão nenhuma vez: vira um trecho genérico sobre infraestrutura. A pergunta que fica é conceitual, sem urgência. Nota 57 com a penalidade do conector."
+    },
+    {
+      "cena": "c09-cemiterio",
+      "motivo": "A cena inteira, como sugeriu o bloco C, entrega os quatro fatores da resposta (geografia, história, política regional, legitimidade) e deixa para o vídeo só a frase de fecho. Só serve aparada em \"Não estavam.\", que é o corte c202-cemiterio."
+    },
+    {
+      "cena": "b07-retirada",
+      "motivo": "Começa bem, por data e fato (\"Em 1989, terminou a presença soviética direta no país\"), mas em seguida explica a própria lição e ainda avisa que o paralelo com o século seguinte não é exato. Fechada em si e abstrata. Nota 64."
+    },
+    {
+      "cena": "b04-intervencoes",
+      "motivo": "Começa com \"No século vinte, outras intervenções se somaram a essa história\" (depende da cena anterior) e termina na lição comparativa, que é parte da resposta. É a cena que responde a reserva c202-imperios."
+    },
+    {
+      "cena": "c06-banco-mundial",
+      "motivo": "Evidência sem número: \"crescimento modesto\", \"parcela pequena das perdas\". Nada a mostrar e nada guardado. A edição citada (dezembro de 2024) já foi revista por duas mais novas e a frase da parcela recuperada não foi conferida no texto integral."
+    }
+  ]
+}

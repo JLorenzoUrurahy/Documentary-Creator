@@ -91,7 +91,18 @@
     "fundo": "Hindu Kush satellite image.jpg",
     "selo": "Poder Global"
   },
-  "cortes": [],
+  "cortes": [
+    {
+      "id": "c202-cemiterio",
+      "titulo": "\"Cemitério dos impérios\": a frase que esconde mais do que explica",
+      "cenas": [
+        "c09-cemiterio"
+      ],
+      "contexto": "Afeganistão: a frase que todo mundo repete",
+      "chamada": "Se não foi a montanha, o que derrubou em 2021 um governo sustentado por vinte anos? A resposta é uma regra que vale para qualquer país. Está no episódio completo, no Latitude Zero.",
+      "termina": "pelo relevo. Não estavam."
+    }
+  ],
   "cenas": [
     {
       "id": "a01-mapa-governo",

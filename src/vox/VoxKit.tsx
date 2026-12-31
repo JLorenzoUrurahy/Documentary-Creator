@@ -198,6 +198,8 @@ export type MapData = {
   width: number;
   height: number;
   land: string;
+  // Contorno simplificado para as ondas da costa (traço grosso é caro de desenhar).
+  landCoarse?: string;
   countries: Record<string, string>;
   routes: Record<string, number[][]>;
   points: Record<string, number[]>;
@@ -249,6 +251,7 @@ export const EngravedMap: React.FC<{ data: MapData; cam: Cam; fills?: MapFill[];
             <line x1={0} y1={0} x2={5} y2={0} stroke={VOX.mustardInk} strokeWidth={0.8} opacity={0.45} />
           </pattern>
           <path id="vx-landpath" d={data.land} />
+          <path id="vx-landcoarse" d={data.landCoarse ?? data.land} />
           {fills.map((f) => {
             const b = boxes[f.name];
             if (!b) return null;
@@ -264,8 +267,8 @@ export const EngravedMap: React.FC<{ data: MapData; cam: Cam; fills?: MapFill[];
           <rect x={-6000} y={-6000} width={14000} height={14000} fill="url(#vx-sea)" />
           {[30, 21, 12].map((w) => (
             <g key={w}>
-              <use href="#vx-landpath" fill="none" stroke={VOX.hatch} strokeWidth={w + 1.6} strokeLinejoin="round" opacity={0.75} style={ns} />
-              <use href="#vx-landpath" fill="none" stroke={VOX.base} strokeWidth={w} strokeLinejoin="round" style={ns} />
+              <use href="#vx-landcoarse" fill="none" stroke={VOX.hatch} strokeWidth={w + 1.6} strokeLinejoin="round" opacity={0.75} style={ns} />
+              <use href="#vx-landcoarse" fill="none" stroke={VOX.base} strokeWidth={w} strokeLinejoin="round" style={ns} />
             </g>
           ))}
           <use href="#vx-landpath" fill={VOX.base} />

@@ -17,6 +17,7 @@ import type { GeometryCollection, Topology } from "topojson-specification";
 // Natural Earth (domínio público), via world-atlas.
 import paises50 from "world-atlas/countries-50m.json";
 import terra50 from "world-atlas/land-50m.json";
+import terra110 from "world-atlas/land-110m.json";
 import { ALTURA, LARGURA, MARGEM } from "../../estilo";
 import indiceFundos from "../../fundos.json";
 import { T } from "../../textos";
@@ -82,6 +83,8 @@ const topoPaises = paises50 as unknown as Paises;
 const topoTerra = terra50 as unknown as Topology<{ land: GeometryCollection }>;
 const mundo = feature(topoPaises, topoPaises.objects.countries);
 const terra = feature(topoTerra, topoTerra.objects.land);
+const topoTerraSimples = terra110 as unknown as Topology<{ land: GeometryCollection }>;
+const terraSimples = feature(topoTerraSimples, topoTerraSimples.objects.land);
 const grade = geoGraticule10();
 
 // Com escala 1 o mundo inteiro cabe na largura. Até 1,8 a vista é de mundo ou
@@ -206,6 +209,15 @@ export const Atlas: React.FC<{ cena: CenaAtlas; ritmo: Ritmo }> = ({ cena, ritmo
 
   const { dados, projecao, centros, caminhoGrade } = useMemo(() => {
     const p = projetar(aberta.lon, aberta.lat, aberta.escala);
+    // Só desenha o que a câmera pode ver: o mundo inteiro em traço grosso
+    // deixava o render a menos de um quadro por segundo.
+    const pontas = [cena.vista, destino].map((v) => p([v.lon, v.lat]) ?? [LARGURA / 2, ALTURA / 2]);
+    const xs = pontas.map((xy) => xy[0]);
+    const ys = pontas.map((xy) => xy[1]);
+    p.clipExtent([
+      [Math.min(...xs) - LARGURA / 2 - 120, Math.min(...ys) - ALTURA / 2 - 120],
+      [Math.max(...xs) + LARGURA / 2 + 120, Math.max(...ys) + ALTURA / 2 + 120],
+    ]);
     const caminho = geoPath(p).digits(1);
     const formas: Record<string, string> = {};
     const meio: Record<string, [number, number]> = {};
@@ -223,13 +235,14 @@ export const Atlas: React.FC<{ cena: CenaAtlas; ritmo: Ritmo }> = ({ cena, ritmo
       width: LARGURA,
       height: ALTURA,
       land: caminho(terra) ?? "",
+      landCoarse: caminho(terraSimples) ?? "",
       countries: formas,
       routes: {},
       points: {},
       graticule: { lon: [], lat: [] },
     };
     return { dados: mapa, projecao: p, centros: meio, caminhoGrade: caminho(grade) ?? "" };
-  }, [aberta.lon, aberta.lat, aberta.escala, paises]);
+  }, [aberta.lon, aberta.lat, aberta.escala, paises, cena.vista, destino]);
 
   const avanco = suave(ritmo.quadro, ritmo.duracao * 0.08, ritmo.duracao * 0.85);
   const de = projecao([cena.vista.lon, cena.vista.lat]) ?? [LARGURA / 2, ALTURA / 2];
