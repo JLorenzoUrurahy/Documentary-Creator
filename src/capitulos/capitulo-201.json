@@ -1,0 +1,802 @@
+{
+  "numero": 201,
+  "semNumero": true,
+  "tema": "latitude",
+  "titulo": "A história secreta da CIA",
+  "subtitulo": "O que os próprios arquivos revelaram",
+  "fontes": [
+    {
+      "titulo": "FRUS: NSC 10/2 (Departamento de Estado dos EUA)",
+      "url": "https://history.state.gov/historicaldocuments/frus1945-50Intel/d292"
+    },
+    {
+      "titulo": "CIA: história da agência",
+      "url": "https://www.cia.gov/legacy/cia-history/"
+    },
+    {
+      "titulo": "National Security Archive: CIA confirma papel no golpe do Irã",
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/"
+    },
+    {
+      "titulo": "National Security Archive: CIA e assassinatos, Guatemala 1954",
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB4/index.html"
+    },
+    {
+      "titulo": "National Security Archive: Brasil 1964",
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB118/index.htm"
+    },
+    {
+      "titulo": "National Security Archive: Family Jewels",
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB222/index.htm"
+    },
+    {
+      "titulo": "Senado dos EUA: Comitê Church",
+      "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+      "titulo": "National Security Archive: relatório de assassinatos, 50 anos",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2025-11-20/cia-assassination-plots-church-committee-report-50-years"
+    },
+    {
+      "titulo": "CIA: retirada de 19 relatórios (20/02/2026)",
+      "url": "https://www.cia.gov/stories/story/dcia-retracts-biased-intelligence-products-to-reinforce-cia-analytic-objectivity"
+    },
+    {
+      "titulo": "NBC News: CIA retira e revisa relatórios (2026)",
+      "url": "https://www.nbcnews.com/politics/national-security/cia-reports-bias-review-trump-appointed-board-rcna260037"
+    },
+    {
+      "titulo": "Wikipedia: Golpe no Irã em 1953",
+      "url": "https://en.wikipedia.org/wiki/1953_Iranian_coup_d%27%C3%A9tat"
+    },
+    {
+      "titulo": "Wikipedia: Golpe na Guatemala em 1954",
+      "url": "https://en.wikipedia.org/wiki/1954_Guatemalan_coup_d%27%C3%A9tat"
+    },
+    {
+      "titulo": "Wikipedia: Operação Brother Sam",
+      "url": "https://en.wikipedia.org/wiki/Operation_Brother_Sam"
+    },
+    {
+      "titulo": "Wikipedia: Invasão da Baía dos Porcos",
+      "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+    }
+  ],
+  "conferir": [
+    "Frase da admissão da CIA sobre o Irã (\"sob a sua direção\", \"níveis mais altos do governo\"): conferida pela Wikipedia, não no documento original.",
+    "Citações da NSC 10/2 e de Lyndon Johnson: traduções livres.",
+    "Baía dos Porcos: as fontes variam entre 1.400 e 1.500 homens.",
+    "Pronúncia de nomes estrangeiros: ouvir antes de publicar."
+  ],
+  "cenas": [
+    {
+      "id": "a01-gancho",
+      "tipo": "cartao",
+      "ano": 1975,
+      "rotulo": "Washington, 1975",
+      "titulo": "O relatório que o presidente quis esconder",
+      "itens": [
+        {
+          "texto": "Planos para assassinar líderes estrangeiros",
+          "quando": "planos para assassinar"
+        },
+        {
+          "texto": "Ford pede que o texto fique em segredo",
+          "quando": "Pede que o texto"
+        },
+        {
+          "texto": "O Senado publica mesmo assim",
+          "quando": "é publicado mesmo assim"
+        }
+      ],
+      "fundo": "Washington D C August 1975 - Capitol and National Mall.jpg",
+      "narracao": "Washington, [1975|mil novecentos e setenta e cinco]. O Senado dos Estados Unidos está prestes a publicar um relatório explosivo. Ele trata de planos para assassinar líderes estrangeiros. E o nome que aparece no centro da investigação é o da própria agência de inteligência do país. O presidente Gerald Ford escreve ao Senado. Pede que o texto não venha a público. Diz que a divulgação causaria um dano grave à nação. Semanas depois, o relatório é publicado mesmo assim. O que ele revelava? E como a CIA chegou até ali?"
+    },
+    {
+      "id": "t00-titulo",
+      "tipo": "titulo",
+      "numero": 201,
+      "rotulo": "Latitude Zero · Arquivos Secretos",
+      "titulo": "A história secreta da CIA",
+      "subtitulo": "O que os próprios arquivos revelaram",
+      "duracao": 5
+    },
+    {
+      "id": "a02-pergunta",
+      "tipo": "comparacao",
+      "ano": 1947,
+      "titulo": "Uma agência, duas missões",
+      "esquerda": {
+        "titulo": "Informar",
+        "tom": "neutro",
+        "itens": [
+          {
+            "texto": "Reunir informações",
+            "quando": "reunir informações"
+          },
+          {
+            "texto": "Avisar o presidente",
+            "quando": "avisar o presidente"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "Agir em segredo",
+        "tom": "ruim",
+        "itens": [
+          {
+            "texto": "Financiar grupos armados",
+            "quando": "Financiava grupos armados"
+          },
+          {
+            "texto": "Espalhar propaganda",
+            "quando": "espalhava propaganda"
+          },
+          {
+            "texto": "Ajudar a derrubar governos",
+            "quando": "ajudava a derrubar governos"
+          }
+        ]
+      },
+      "fundo": "Aerial view of CIA headquarters, Langley, Virginia 14760v.jpg",
+      "narracao": "No papel, a missão parecia simples. A CIA nasceu para reunir informações e avisar o presidente antes que o pior acontecesse. Ou seja: ouvir, analisar e informar. Mas, em poucos anos, ela também estava fazendo outra coisa. Financiava grupos armados, espalhava propaganda e ajudava a derrubar governos. Este vídeo conta como uma coisa virou a outra. E conta usando, sempre que possível, documentos que o próprio governo americano guardou por décadas e depois foi abrindo, quase sempre com trechos cobertos de preto."
+    },
+    {
+      "id": "b01-donovan",
+      "tipo": "perfil",
+      "ano": 1942,
+      "nome": "William Donovan",
+      "anos": "1883 – 1959",
+      "papel": "O chefe da OSS",
+      "wiki": "William_J._Donovan",
+      "fatos": [
+        {
+          "texto": "1942: comanda a OSS na Segunda Guerra",
+          "quando": "No comando está"
+        },
+        {
+          "texto": "Primeira agência central de inteligência dos EUA",
+          "quando": "a primeira agência centralizada"
+        },
+        {
+          "texto": "1945: Truman extingue a OSS",
+          "quando": "ele extingue a OSS"
+        }
+      ],
+      "narracao": "A história começa antes da CIA. Em junho de [1942|mil novecentos e quarenta e dois], no meio da Segunda Guerra, o presidente Roosevelt cria o Escritório de Serviços Estratégicos, a [OSS|Ó Ésse Ésse]. No comando está William Donovan, conhecido como Wild Bill. Segundo a própria CIA, foi a primeira agência centralizada de inteligência da história americana. A guerra termina, e o presidente agora é Harry Truman. Em outubro de [1945|mil novecentos e quarenta e cinco], ele extingue a [OSS|Ó Ésse Ésse], junto com vários outros órgãos de guerra. Os Estados Unidos ficam sem um serviço central de espionagem. Mas não por muito tempo."
+    },
+    {
+      "id": "b02-lei",
+      "tipo": "linha",
+      "ano": 1947,
+      "titulo": "Do improviso à agência",
+      "eventos": [
+        {
+          "ano": "1945",
+          "texto": "A OSS é extinta",
+          "quando": "O vazio dura"
+        },
+        {
+          "ano": "1946",
+          "texto": "Grupo central provisório",
+          "quando": "um grupo central"
+        },
+        {
+          "ano": "Jul. 1947",
+          "texto": "Lei de Segurança Nacional",
+          "quando": "o presidente assina"
+        },
+        {
+          "ano": "Set. 1947",
+          "texto": "A CIA começa a existir",
+          "quando": "a CIA começa"
+        }
+      ],
+      "fundo": "Photograph of President Truman standing at his desk in the Oval Office, with members of his Cabinet standing nearby... - NARA - 199517.jpg",
+      "narracao": "O vazio dura poucos meses. Em janeiro de [1946|mil novecentos e quarenta e seis], Truman cria um grupo central de inteligência, pequeno e provisório. A disputa com a União Soviética esquenta, e o provisório vira permanente. Em julho de [1947|mil novecentos e quarenta e sete], o presidente assina a Lei de Segurança Nacional. Em setembro do mesmo ano, a CIA começa a existir oficialmente. Nascia uma agência civil e independente. E a mesma lei criou o Conselho de Segurança Nacional, o grupo que reúne o presidente e seus principais ministros. É desse conselho que vai sair a ordem que muda tudo."
+    },
+    {
+      "id": "b03-nsc",
+      "tipo": "lista",
+      "ano": 1948,
+      "rotulo": "Diretriz NSC 10/2",
+      "titulo": "O que passou a ser permitido",
+      "marca": "barra",
+      "itens": [
+        {
+          "texto": "Propaganda",
+          "quando": "Propaganda"
+        },
+        {
+          "texto": "Guerra econômica",
+          "quando": "Guerra econômica"
+        },
+        {
+          "texto": "Sabotagem e demolição",
+          "quando": "Sabotagem e demolição"
+        },
+        {
+          "texto": "Apoio a resistências e guerrilhas",
+          "quando": "Apoio a movimentos"
+        }
+      ],
+      "fundo": "Photograph of President Truman at work at his desk in the Oval Office, dictating to his secretary, Rose Conway. - NARA - 199480.jpg",
+      "narracao": "Junho de [1948|mil novecentos e quarenta e oito]. O Conselho de Segurança Nacional aprova uma diretriz secreta, conhecida pela sigla [NSC|Ene Ésse Cê] [10/2|número dez barra dois]. O documento autoriza operações clandestinas contra países e grupos hostis. E a lista é longa. Propaganda. Guerra econômica. Sabotagem e demolição. Apoio a movimentos de resistência e a guerrilhas. O texto deixa a guerra aberta de fora. Mas, na prática, abre uma porta enorme entre a diplomacia e o campo de batalha. E traz uma condição, que vai marcar as décadas seguintes."
+    },
+    {
+      "id": "b04-negar",
+      "tipo": "citacao",
+      "ano": 1948,
+      "texto": "Se descobertas, o governo dos Estados Unidos pode negar de forma plausível qualquer responsabilidade por elas.",
+      "autor": "Diretriz NSC 10/2, 18 de junho de 1948 (tradução livre)",
+      "narracao": "A condição é esta: se uma operação fosse descoberta, o governo americano deveria poder negar, de forma plausível, qualquer responsabilidade por ela. É a origem de uma ideia que ficou famosa: a negação plausível. Pense no que isso significa. A operação precisa funcionar. Mas também precisa ser montada para que ninguém consiga provar quem mandou. O segredo deixa de ser só uma proteção para os agentes. Passa a proteger também quem dá a ordem. E a primeira grande vitória desse método vem cinco anos depois, no Oriente Médio."
+    },
+    {
+      "id": "c01-ira",
+      "tipo": "mapa",
+      "ano": 1953,
+      "titulo": "O petróleo do Irã",
+      "vista": {
+        "lon": 20,
+        "lat": 35,
+        "escala": 2.2
+      },
+      "ate": {
+        "lon": 50,
+        "lat": 33,
+        "escala": 4.6
+      },
+      "lugares": [
+        {
+          "nome": "Teerã",
+          "coord": [
+            51.4,
+            35.7
+          ],
+          "quando": "O primeiro-ministro",
+          "destaque": true
+        },
+        {
+          "nome": "Abadã: refinaria",
+          "coord": [
+            48.3,
+            30.3
+          ],
+          "quando": "o petróleo do Irã"
+        },
+        {
+          "nome": "União Soviética",
+          "coord": [
+            48,
+            46
+          ],
+          "quando": "influência soviética"
+        }
+      ],
+      "narracao": "Irã, [1951|mil novecentos e cinquenta e um]. O primeiro-ministro é Mohammad Mossadegh. Ele chega ao poder com uma bandeira popular: o petróleo do Irã deve ser dos iranianos. O Parlamento aprova a nacionalização. Quem perde é a companhia anglo-iraniana, controlada pelos britânicos. Londres reage com pressão econômica e procura ajuda em Washington. No clima da Guerra Fria, o argumento que convence os americanos é outro: o medo de que o país caia na influência soviética. Os serviços secretos dos dois países começam a planejar a queda de Mossadegh."
+    },
+    {
+      "id": "c02-mossadegh",
+      "tipo": "perfil",
+      "ano": 1953,
+      "nome": "Mohammad Mossadegh",
+      "anos": "1882 – 1967",
+      "papel": "O premiê que enfrentou Londres",
+      "wiki": "Mohammad_Mosaddegh",
+      "fatos": [
+        {
+          "texto": "Codinome da operação: TPAJAX",
+          "quando": "o codinome TPAJAX"
+        },
+        {
+          "texto": "A primeira tentativa fracassa",
+          "quando": "a primeira tentativa"
+        },
+        {
+          "texto": "19 de agosto: tanques em Teerã",
+          "quando": "com tanques"
+        },
+        {
+          "texto": "Julgado por um tribunal militar",
+          "quando": "levado a julgamento"
+        },
+        {
+          "texto": "O xá governa até 1979",
+          "quando": "governa até"
+        }
+      ],
+      "narracao": "A operação recebe o codinome [TPAJAX|Tê Pê Êidjax]. Em agosto de [1953|mil novecentos e cinquenta e três], a primeira tentativa fracassa, e o xá, o monarca do Irã, foge do país. Parecia o fim do plano. Mas, no dia dezenove, multidões, policiais e militares favoráveis ao xá tomam as ruas de Teerã, com tanques. Mossadegh é derrubado e, depois, levado a julgamento por um tribunal militar. O xá volta e governa até a revolução de [1979|mil novecentos e setenta e nove]. Quanto pesou a mão estrangeira e quanto pesaram as forças internas é algo que historiadores ainda discutem."
+    },
+    {
+      "id": "c03-admissao",
+      "tipo": "cartao",
+      "ano": 2013,
+      "rotulo": "Sessenta anos depois",
+      "titulo": "A CIA admite",
+      "destaque": "2013",
+      "itens": [
+        {
+          "texto": "Uma história interna conta o caso",
+          "quando": "Uma história interna"
+        },
+        {
+          "texto": "Primeira versão liberada: trechos cobertos",
+          "quando": "cobertas de preto"
+        },
+        {
+          "texto": "Golpe \"sob direção da CIA\"",
+          "quando": "sob a sua direção"
+        },
+        {
+          "texto": "Aprovado no topo do governo",
+          "quando": "níveis mais altos"
+        }
+      ],
+      "fundo": "Mohammad Mosaddegh in court martial by Ebrahim Golestan (3).jpg",
+      "narracao": "Durante décadas, a versão oficial ficou incompleta. Uma história interna da CIA, escrita nos anos setenta, contava o caso. Quando ela foi liberada pela primeira vez, as referências à operação saíram cobertas de preto. Só em agosto de [2013|dois mil e treze], sessenta anos depois do golpe, um grupo de pesquisa da Universidade George Washington publicou uma versão mais completa. Nela, a agência reconhece que o golpe foi executado sob a sua direção, como um ato de política externa, aprovado nos níveis mais altos do governo. Era a primeira admissão formal da própria CIA."
+    },
+    {
+      "id": "d01-guatemala",
+      "tipo": "mapa",
+      "ano": 1954,
+      "titulo": "Perto de casa",
+      "vista": {
+        "lon": -85,
+        "lat": 28,
+        "escala": 2.6
+      },
+      "ate": {
+        "lon": -89,
+        "lat": 16,
+        "escala": 7
+      },
+      "lugares": [
+        {
+          "nome": "Washington",
+          "coord": [
+            -77,
+            38.9
+          ],
+          "quando": "bem mais perto"
+        },
+        {
+          "nome": "Cidade da Guatemala",
+          "coord": [
+            -90.5,
+            14.6
+          ],
+          "quando": "Na Guatemala",
+          "destaque": true
+        }
+      ],
+      "rotas": [
+        {
+          "pontos": [
+            [
+              -77,
+              38.9
+            ],
+            [
+              -90.5,
+              14.6
+            ]
+          ],
+          "quando": "autoriza uma operação",
+          "ate": "setecentos mil dólares"
+        }
+      ],
+      "narracao": "O sucesso no Irã vira modelo. O próximo alvo fica bem mais perto de casa. Na Guatemala, o presidente eleito Jacobo Árbenz faz, em [1952|mil novecentos e cinquenta e dois], uma reforma agrária. Ela atinge terras sem uso de grandes proprietários. O maior deles é uma empresa americana de bananas: a [United Fruit|Iunáited Frut]. A companhia faz campanha em Washington contra Árbenz. E o governo americano, preocupado com a presença de comunistas perto do presidente, autoriza uma operação da CIA. O orçamento: dois milhões e setecentos mil dólares."
+    },
+    {
+      "id": "d02-arbenz",
+      "tipo": "perfil",
+      "ano": 1954,
+      "nome": "Jacobo Árbenz",
+      "anos": "1913 – 1971",
+      "papel": "O presidente que renunciou",
+      "wiki": "Jacobo_Árbenz",
+      "fatos": [
+        {
+          "texto": "480 homens treinados pela CIA",
+          "quando": "A CIA arma"
+        },
+        {
+          "texto": "Uma rádio clandestina espalha o medo",
+          "quando": "uma rádio clandestina"
+        },
+        {
+          "texto": "Junho de 1954: renúncia",
+          "quando": "Árbenz renuncia"
+        },
+        {
+          "texto": "Listas de alvos, com nomes apagados",
+          "quando": "preparou listas"
+        }
+      ],
+      "narracao": "O plano aposta mais no medo do que na força. A CIA arma e treina cerca de quatrocentos e oitenta homens, comandados por Carlos Castillo Armas. É pouco para vencer um exército. Por isso, uma rádio clandestina espalha a ideia de que uma grande invasão está a caminho. Em junho de [1954|mil novecentos e cinquenta e quatro], a pressão funciona. Árbenz renuncia. Documentos abertos depois mostram que a agência também preparou listas de pessoas a eliminar. A história interna da CIA afirma que esse plano não foi executado. Mas os nomes foram apagados, o que impede uma verificação independente."
+    },
+    {
+      "id": "d03-custo",
+      "tipo": "comparacao",
+      "ano": 1954,
+      "titulo": "Vitória para quem?",
+      "esquerda": {
+        "titulo": "Visto de Washington",
+        "tom": "bom",
+        "itens": [
+          {
+            "texto": "Um governo incômodo a menos",
+            "quando": "Um governo incômodo"
+          },
+          {
+            "texto": "Sem tropas americanas em combate",
+            "quando": "sem tropas americanas"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "Visto da Guatemala",
+        "tom": "ruim",
+        "itens": [
+          {
+            "texto": "Centenas de presos e mortos",
+            "quando": "centenas de pessoas"
+          },
+          {
+            "texto": "Guerra civil de 1960 a 1996",
+            "quando": "uma guerra civil"
+          },
+          {
+            "texto": "Democracia interrompida",
+            "quando": "uma experiência democrática"
+          }
+        ]
+      },
+      "narracao": "Para Washington, parecia uma vitória barata. Um governo incômodo havia caído, sem tropas americanas em combate. Mas a conta chegou para os guatemaltecos. Com Castillo Armas no poder, centenas de pessoas foram presas e mortas. Em [1960|mil novecentos e sessenta], começou uma guerra civil que só terminou em [1996|mil novecentos e noventa e seis]. Seria simplista dizer que uma única operação explica trinta e seis anos de guerra. Mas ela interrompeu uma experiência democrática. E, dentro da CIA, deixou uma lição perigosa: a de que derrubar governos era fácil."
+    },
+    {
+      "id": "e01-cuba",
+      "tipo": "mapa",
+      "ano": 1961,
+      "titulo": "Baía dos Porcos",
+      "vista": {
+        "lon": -83,
+        "lat": 20,
+        "escala": 4
+      },
+      "ate": {
+        "lon": -81,
+        "lat": 22.5,
+        "escala": 9
+      },
+      "lugares": [
+        {
+          "nome": "Havana",
+          "coord": [
+            -82.4,
+            23.1
+          ],
+          "quando": "testada em Cuba"
+        },
+        {
+          "nome": "Baía dos Porcos",
+          "coord": [
+            -81.2,
+            22.1
+          ],
+          "quando": "Baía dos Porcos",
+          "destaque": true
+        }
+      ],
+      "rotas": [
+        {
+          "pontos": [
+            [
+              -83.4,
+              14
+            ],
+            [
+              -81.2,
+              22.1
+            ]
+          ],
+          "quando": "desembarcam na Baía",
+          "ate": "iniciar um levante"
+        }
+      ],
+      "narracao": "A lição errada é testada em Cuba. Em abril de [1961|mil novecentos e sessenta e um], cerca de mil e quatrocentos exilados cubanos, treinados pela CIA, desembarcam na Baía dos Porcos. A ideia era iniciar um levante contra Fidel Castro. O levante não vem. Em cerca de dois dias, as forças de Castro derrotam a brigada. Mais de mil homens são capturados. Desta vez, não havia como negar nada. O mundo inteiro sabia quem estava por trás. A negação plausível tinha falhado diante das câmeras."
+    },
+    {
+      "id": "f01-brasil",
+      "tipo": "citacao",
+      "ano": 1964,
+      "texto": "Acho que devemos tomar todas as medidas que pudermos, estar preparados para fazer tudo o que for preciso.",
+      "autor": "Lyndon Johnson, 31 de março de 1964 (gravação; tradução livre)",
+      "fundo": "Lyndon B. Johnson on telephone January 10, 1964 - LBJ Museum W375-14.jpg",
+      "narracao": "E o Brasil? Em março de [1964|mil novecentos e sessenta e quatro], o embaixador americano no Rio, Lincoln Gordon, manda telegramas urgentes a Washington. Ele teme que o presidente João Goulart leve o país para a esquerda e defende apoio aos militares que conspiram contra ele. Pede armas, entregues de forma clandestina, e combustível. No dia trinta e um, numa conversa gravada, o presidente Lyndon Johnson resume a disposição do governo. É hora, diz ele, de tomar todas as medidas possíveis e estar preparado para fazer tudo o que for preciso."
+    },
+    {
+      "id": "f02-separar",
+      "tipo": "comparacao",
+      "ano": 1964,
+      "titulo": "Brasil, 1964: quem fez o quê",
+      "esquerda": {
+        "titulo": "Forças Armadas dos EUA",
+        "tom": "neutro",
+        "itens": [
+          {
+            "texto": "Operação Brother Sam",
+            "quando": "chamada Brother Sam"
+          },
+          {
+            "texto": "Porta-aviões, escolta e petroleiros",
+            "quando": "um porta-aviões"
+          },
+          {
+            "texto": "Não chegou a ser usada",
+            "quando": "não chegou a ser"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "CIA",
+        "tom": "neutro",
+        "itens": [
+          {
+            "texto": "Medidas encobertas confirmadas",
+            "quando": "medidas encobertas"
+          },
+          {
+            "texto": "Apoio a manifestações de rua",
+            "quando": "apoio a manifestações"
+          },
+          {
+            "texto": "Parte dos arquivos segue fechada",
+            "quando": "parte dos arquivos"
+          }
+        ]
+      },
+      "narracao": "Aqui é preciso separar duas coisas que costumam ser misturadas. A primeira é militar. A operação chamada [Brother Sam|Bróder Sém] reuniu um porta-aviões, navios de escolta e petroleiros para apoiar os golpistas, se fosse necessário. Era da Marinha e da Força Aérea, não da CIA. E não chegou a ser usada: Goulart caiu antes. A segunda é a ação secreta. Os telegramas de Gordon confirmam medidas encobertas da CIA, como o apoio a manifestações de rua contra o governo. O tamanho exato dessa atuação ainda é incerto, porque parte dos arquivos continua fechada."
+    },
+    {
+      "id": "g01-joias",
+      "tipo": "cartao",
+      "ano": 1973,
+      "rotulo": "O dossiê interno",
+      "titulo": "As Joias da Família",
+      "destaque": "700 páginas",
+      "itens": [
+        {
+          "texto": "Vigilância de jornalistas",
+          "quando": "a vigilância de jornalistas"
+        },
+        {
+          "texto": "Cartas de cidadãos abertas",
+          "quando": "a abertura de cartas"
+        },
+        {
+          "texto": "Planos contra Castro e Lumumba",
+          "quando": "planos contra líderes"
+        },
+        {
+          "texto": "Aberto ao público em 2007",
+          "quando": "O público só leria"
+        }
+      ],
+      "fundo": "1973 U.S. Intelligence Board usib800.jpg",
+      "narracao": "Em maio de [1973|mil novecentos e setenta e três], em meio ao escândalo [Watergate|Uóterguêit], o diretor da CIA, James [Schlesinger|Chlésinguer], dá uma ordem incomum. Todos os funcionários graduados devem relatar atividades, atuais ou passadas, que pudessem ter ultrapassado os limites da lei. O resultado é um dossiê de cerca de setecentas páginas. Internamente, ganha um apelido irônico: as Joias da Família. Lá estão a vigilância de jornalistas, a abertura de cartas de cidadãos e planos contra líderes estrangeiros, como Fidel Castro e Patrice Lumumba. O público só leria esse material em [2007|dois mil e sete]."
+    },
+    {
+      "id": "g02-colby",
+      "tipo": "perfil",
+      "ano": 1974,
+      "nome": "William Colby",
+      "anos": "1920 – 1996",
+      "papel": "O diretor que abriu o cofre",
+      "wiki": "William_Colby",
+      "fatos": [
+        {
+          "texto": "22 de dezembro de 1974: a reportagem",
+          "quando": "publica, na primeira página"
+        },
+        {
+          "texto": "Espionagem dentro dos EUA",
+          "quando": "espionagem dentro"
+        },
+        {
+          "texto": "Entrega informações ao Congresso",
+          "quando": "entregar informações"
+        }
+      ],
+      "narracao": "O segredo vaza antes. Em vinte e dois de dezembro de [1974|mil novecentos e setenta e quatro], o repórter [Seymour Hersh|Símor Rârch] publica, na primeira página do [New York Times|Niú Iórk Táims], que a CIA havia conduzido uma grande operação de espionagem dentro dos Estados Unidos, contra opositores da guerra e outros dissidentes. Isso era explosivo: a agência não deveria atuar como polícia dentro do próprio país. O diretor agora é William Colby. Ele opta por entregar informações ao Congresso, e muitos colegas nunca o perdoam. Em Washington, a pergunta muda. Já não é se houve abuso. É até onde ele foi."
+    },
+    {
+      "id": "h01-church",
+      "tipo": "perfil",
+      "ano": 1975,
+      "nome": "Frank Church",
+      "anos": "1924 – 1984",
+      "papel": "O senador que investigou a CIA",
+      "wiki": "Frank_Church",
+      "fatos": [
+        {
+          "texto": "Aprovada por 82 votos a 4",
+          "quando": "por oitenta e dois"
+        },
+        {
+          "texto": "126 reuniões",
+          "quando": "cento e vinte e seis"
+        },
+        {
+          "texto": "Cerca de 800 testemunhas",
+          "quando": "cerca de oitocentas"
+        },
+        {
+          "texto": "110 mil documentos",
+          "quando": "cento e dez mil"
+        }
+      ],
+      "narracao": "Em janeiro de [1975|mil novecentos e setenta e cinco], o Senado cria uma comissão especial, por oitenta e dois votos a quatro. O presidente dela é o senador Frank [Church|Tchârtch], e é pelo nome dele que ela fica conhecida. O trabalho é gigantesco: cento e vinte e seis reuniões, cerca de oitocentas testemunhas e cento e dez mil documentos. E o alvo não é só a CIA. A comissão investiga também o [FBI|Éfe Bê Í] e a [NSA|Ene Ésse Á]. É a primeira vez que o Congresso olha tão fundo dentro do mundo secreto americano."
+    },
+    {
+      "id": "h02-alvos",
+      "tipo": "tabela",
+      "ano": 1975,
+      "titulo": "Os cinco casos do relatório",
+      "colunas": [
+        "Nome",
+        "País"
+      ],
+      "linhas": [
+        {
+          "celulas": [
+            "Fidel Castro",
+            "Cuba"
+          ],
+          "quando": "Fidel Castro"
+        },
+        {
+          "celulas": [
+            "Patrice Lumumba",
+            "Congo"
+          ],
+          "quando": "Patrice Lumumba"
+        },
+        {
+          "celulas": [
+            "Rafael Trujillo",
+            "República Dominicana"
+          ],
+          "quando": "Rafael Trujillo"
+        },
+        {
+          "celulas": [
+            "Ngo Dinh Diem",
+            "Vietnã do Sul"
+          ],
+          "quando": "Ngo Dinh Diem"
+        },
+        {
+          "celulas": [
+            "René Schneider",
+            "Chile"
+          ],
+          "quando": "René Schneider"
+        }
+      ],
+      "narracao": "Voltamos ao relatório do começo. Ele examina cinco casos. Fidel Castro, em Cuba. Patrice Lumumba, no Congo. Rafael [Trujillo|Trurrílho], na República Dominicana. [Ngo Dinh Diem|Nô Din Zi-êm], no Vietnã do Sul. E o general René [Schneider|Chináider], no Chile. O envolvimento americano varia muito de um caso para outro. Em alguns, houve plano direto. Em outros, contato com grupos locais que agiram por conta própria. A conclusão da comissão é dura: há provas de que os Estados Unidos estiveram implicados em vários planos de assassinato. E essa prática deveria ser rejeitada."
+    },
+    {
+      "id": "h03-freio",
+      "tipo": "linha",
+      "ano": 1976,
+      "titulo": "1976: os freios",
+      "eventos": [
+        {
+          "ano": "Fevereiro",
+          "texto": "Ford proíbe assassinatos políticos",
+          "quando": "o presidente Ford assina"
+        },
+        {
+          "ano": "Abril",
+          "texto": "Relatório final, 96 recomendações",
+          "quando": "a comissão entrega"
+        },
+        {
+          "ano": "1976",
+          "texto": "Comitê permanente de fiscalização",
+          "quando": "um comitê permanente"
+        }
+      ],
+      "fundo": "President Gerald R. Ford Working at his Desk in the Oval Office - NARA - 12082712.jpg",
+      "narracao": "As consequências vêm rápido. Em fevereiro de [1976|mil novecentos e setenta e seis], o presidente Ford assina uma ordem que proíbe funcionários do governo de participar de assassinatos políticos. Em abril, a comissão entrega o relatório final, com noventa e seis recomendações. E o Senado cria um comitê permanente para fiscalizar os serviços de inteligência. A regra do jogo muda. A CIA ainda pode agir em segredo. Mas agora existe alguém, fora da agência, com poder para perguntar o que está sendo feito. Se essa fiscalização funciona sempre, é outra discussão, e ela continua até hoje."
+    },
+    {
+      "id": "i01-hoje",
+      "tipo": "cartao",
+      "ano": 2026,
+      "rotulo": "A CIA hoje",
+      "titulo": "A mesma pergunta",
+      "itens": [
+        {
+          "texto": "19 relatórios retirados ou revisados",
+          "quando": "dezenove relatórios"
+        },
+        {
+          "texto": "A direção alega falta de independência",
+          "quando": "alegando falhas técnicas"
+        },
+        {
+          "texto": "Críticos veem politização na decisão",
+          "quando": "Críticos no Congresso"
+        },
+        {
+          "texto": "Estrelas sem nome na parede",
+          "quando": "uma parede de mármore"
+        }
+      ],
+      "fundo": "CIA Memorial Wall 2023.jpg",
+      "narracao": "Cinquenta anos depois, a disputa sobre a CIA mudou de forma, mas não acabou. Em fevereiro de [2026|dois mil e vinte e seis], o diretor John [Ratcliffe|Rétclif] mandou retirar ou revisar dezenove relatórios da agência, alegando falhas técnicas e falta de independência política. Críticos no Congresso dizem o contrário: que politizada é a própria decisão. Repare que a pergunta é antiga. Quem garante que a inteligência serve ao país, e não a quem está no poder? Na sede da agência, uma parede de mármore homenageia seus mortos com estrelas. Em vários casos, o nome continua em segredo."
+    },
+    {
+      "id": "i02-resposta",
+      "tipo": "quadros",
+      "ano": 2026,
+      "titulo": "O que os arquivos mostram",
+      "quadros": [
+        {
+          "titulo": "Ordem vaga",
+          "texto": "Quase tudo, se pudesse ser negado",
+          "quando": "Primeiro, uma ordem"
+        },
+        {
+          "titulo": "Vitórias rápidas",
+          "texto": "O custo só apareceu depois",
+          "quando": "Segundo, vitórias rápidas"
+        },
+        {
+          "titulo": "Sem fiscalização",
+          "texto": "Décadas sem ninguém perguntar",
+          "tom": "ruim",
+          "quando": "Terceiro, décadas"
+        }
+      ],
+      "fundo": "Aerial view of CIA headquarters, Langley, Virginia 14271v.jpg",
+      "narracao": "Então, como uma agência criada para informar passou a derrubar governos? Os arquivos sugerem três respostas. Primeiro, uma ordem vaga, que permitia quase tudo, desde que pudesse ser negado. Segundo, vitórias rápidas, que esconderam o custo de longo prazo. Terceiro, décadas sem fiscalização de verdade. A CIA não agiu sozinha, como um poder à parte. Nos casos do Irã e da Guatemala, a autorização veio de cima, da própria Casa Branca. Talvez essa seja a parte mais incômoda da história: o segredo protegia, antes de tudo, quem mandava."
+    },
+    {
+      "id": "i03-proximo",
+      "tipo": "cartao",
+      "ano": 2026,
+      "rotulo": "No próximo documentário",
+      "titulo": "Como os drones transformaram as guerras",
+      "itens": [
+        {
+          "texto": "Voa por horas e enxerga no escuro",
+          "quando": "voa por horas"
+        },
+        {
+          "texto": "Ataca sem piloto a bordo",
+          "quando": "sem um piloto"
+        },
+        {
+          "texto": "Versões baratas mudam batalhas",
+          "quando": "versões baratas"
+        }
+      ],
+      "fundo": "MQ-1 Predator unmanned aircraft.jpg",
+      "narracao": "E os métodos também mudaram. O agente disfarçado e a rádio clandestina ganharam a companhia de uma máquina que voa por horas, enxerga no escuro e pode atacar sem um piloto a bordo. Primeiro, ela foi usada para observar. Depois, para matar à distância. Hoje, versões baratas dela mudam batalhas inteiras. No próximo documentário, vamos contar como os drones transformaram as guerras modernas, e por que ninguém mais consegue lutar sem olhar para cima."
+    },
+    {
+      "id": "z99-final",
+      "tipo": "encerramento",
+      "titulo": "Documentários sobre o mundo real",
+      "frase": "O mundo é muito mais complexo do que as manchetes mostram.",
+      "palavra": "Latitude Zero",
+      "quandoPalavra": "Latitude Zero",
+      "marca": "@LatitudeZero",
+      "sobra": 3,
+      "narracao": "O mundo é muito mais complexo do que as manchetes mostram. Siga o canal Latitude Zero para mais documentários sobre o mundo real."
+    }
+  ]
+}

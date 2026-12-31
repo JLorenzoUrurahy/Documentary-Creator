@@ -73,6 +73,22 @@ const TEMAS: Record<string, typeof PADRAO> = {
     titulo: "Space Grotesk",
     escala: 0.8,
   },
+  // Canal Latitude Zero: quase preto, branco e vermelho.
+  latitude: {
+    cor: {
+      ...PADRAO.cor,
+      fundo: "#0e1116",
+      painel: "#171b22",
+      borda: "#2a303a",
+      texto: "#f2f2f0",
+      vermelho: "#d0343c",
+      dourado: "#d0343c",
+      alerta: "#d0343c",
+      fundoRgb: "14,17,22",
+    },
+    titulo: "Oswald",
+    escala: 1,
+  },
   // Grafite/azul-marinho com ciano; âmbar só em alerta.
   revisao: {
     cor: {
