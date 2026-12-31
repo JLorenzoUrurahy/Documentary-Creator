@@ -1,0 +1,242 @@
+{
+  "capitulo": 9,
+  "canal": "Latitude Zero",
+  "promessa": "O que aconteceu com a técnica do jiu-jitsu em quarenta anos: de onde veio cada posição nova, que problema ela resolveu e que preço cobrou?",
+  "desfecho": [
+    "d11-resumo"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 22,
+      "primeira_frase": 17,
+      "lacuna": 18,
+      "aposta": 8,
+      "honestidade": 10,
+      "ponte": 8
+    },
+    "parecer": "A melhor abertura das três: uma imagem concreta (o faixa-preta de 1980 que não entende a luta de hoje) e a pergunta dita com todas as letras. O capítulo responde exatamente isso. Ponto mais fraco: a aposta. Mostra o estranhamento, mas não diz o que se ganhou ou se perdeu com a mudança, que é o fio do capítulo (\"cobrou um preço\"). Capítulo já narrado: não reescrever sem pedido.",
+    "nota": 83
+  },
+  "cortes": [
+    {
+      "id": "c9-toquinho-na-final",
+      "titulo": "Três finalizações seguidas pelo calcanhar. Na final, André Galvão",
+      "categoria": "cliffhanger",
+      "de": "c13-toquinho",
+      "ate": "c13-toquinho",
+      "comeca": "Rousimar Palhares, o Toquinho",
+      "contexto": "Chave de calcanhar: um dos nomes mais temidos",
+      "revela": "Quem é Toquinho, as quatro vitórias no UFC com o golpe, a dispensa de 2013 e os três adversários finalizados pelo calcanhar no ADCC de 2011.",
+      "guarda": "Se a chave de calcanhar funcionou contra André Galvão na final.",
+      "resposta_em": "c14-final-nottingham",
+      "cta": "Na final, Toquinho foi na perna de novo. Galvão contou depois o que fez quando sentiu a chave.",
+      "notas": {
+        "curiosidade": 23,
+        "conversao": 19,
+        "inicio": 12,
+        "surpresa": 8,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Para um passo antes da final, com a aposta inteira na tela, e a resposta é a cena seguinte. A dispensa do UFC vai com a atribuição (\"a organização diz que\"). O \"comeca\" tira o \"E no Brasil?\" e abre com nome próprio.",
+      "nota": 86,
+      "tempo": {
+        "inicio": 1024.14,
+        "fim": 1062.44,
+        "duracao": 38.3,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c9-metade-do-corpo",
+      "titulo": "A pergunta que fez John Danaher olhar para as pernas",
+      "categoria": "pergunta",
+      "de": "c05-lister-visita",
+      "ate": "c06-pergunta",
+      "termina": "cinquenta por cento do corpo humano",
+      "contexto": "Nova York, anos 2000: a academia de Renzo Gracie",
+      "revela": "A visita de Dean Lister, o instrutor que não treinava chave de perna e a pergunta: por que ignorar cinquenta por cento do corpo humano?",
+      "guarda": "O que Danaher respondeu e o que ele construiu a partir dessa pergunta.",
+      "resposta_em": "c06-pergunta",
+      "cta": "Danaher diz que naquele dia não aprendeu uma técnica. O que ele aprendeu virou um sistema.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 18,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 10,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "A frase de Lister é a virada do bloco das chaves de perna e termina o corte como pergunta aberta. A atribuição vai junto (\"pelo relato dos dois\", \"os dois contam\"). A ressalva das datas fica na parte guardada, e o corte não afirma data além de \"começo dos anos dois mil\".",
+      "nota": 84,
+      "tempo": {
+        "inicio": 1104.3,
+        "fim": 1148.37,
+        "duracao": 44.07,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c9-joelho-machucado",
+      "titulo": "A posição que nasceu de um joelho machucado",
+      "categoria": "consequencia",
+      "de": "a04-gordo",
+      "ate": "a04-gordo",
+      "termina": "descobre como atacar",
+      "contexto": "1989: um faixa-roxa da Gracie Barra machuca o joelho",
+      "revela": "Gordo lesiona o joelho, não consegue fechar a guarda e fica treinando da meia guarda, até então a última parada antes de perder a posição.",
+      "guarda": "O que ele mudou na posição e o preço que ela cobra.",
+      "resposta_em": "a05-meia-guarda",
+      "cta": "A posição era a última parada antes de perder. O que Gordo mudou nela, e o preço, vem em seguida.",
+      "notas": {
+        "curiosidade": 19,
+        "conversao": 18,
+        "inicio": 13,
+        "surpresa": 8,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "A melhor primeira frase do capítulo para um Short (\"O primeiro salto vem de um joelho machucado\"), um ato com resultado improvável, e o corte para antes de dizer o que mudou. Resposta na cena seguinte.",
+      "nota": 82,
+      "tempo": {
+        "inicio": 96.5,
+        "fim": 127.55,
+        "duracao": 31.05,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c9-recordista-precisa-bater",
+      "titulo": "O recordista de finalizações do UFC ganhou o cinturão por nocaute",
+      "categoria": "contradicao",
+      "de": "d06-charles-oliveira",
+      "ate": "d06-charles-oliveira",
+      "contexto": "Charles Oliveira, o Do Bronx: jiu-jitsu no UFC",
+      "revela": "Dezessete finalizações, a marca de Royce Gracie superada, e o cinturão de 2021 vencido por nocaute técnico.",
+      "guarda": "O que do jiu-jitsu de competição não passa para a jaula.",
+      "resposta_em": "d07-o-que-nao-passa",
+      "cta": "Então o que da competição não passa para a jaula? Começa pelo que depende de pano.",
+      "notas": {
+        "curiosidade": 15,
+        "conversao": 15,
+        "inicio": 13,
+        "surpresa": 8,
+        "relevancia": 6,
+        "clareza": 10,
+        "visual": 4,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "Nome conhecido e virada boa, mas o trecho se resolve sozinho: a última frase é a moral pronta. Rende visualização e pouca vontade de ver o resto.",
+      "nota": 75,
+      "tempo": {
+        "inicio": 1548.2,
+        "fim": 1581.85,
+        "duracao": 33.65,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c9-meio-a-meio",
+      "titulo": "A guarda em que tudo o que um faz, o outro também faz",
+      "categoria": "misterio",
+      "de": "b01-meio-a-meio",
+      "ate": "b01-meio-a-meio",
+      "contexto": "Jiu-jitsu, fim dos anos 2000: a guarda 50/50",
+      "revela": "A posição espelhada, a equipe Atos que fez dela uma arma e a troca de dois pontos que virou um nó.",
+      "guarda": "O que um campeão disse sobre vencer assim e o que a federação fez.",
+      "resposta_em": "b04-preco-5050",
+      "cta": "Um campeão disse que preferia perder a ganhar com ela. A federação demorou a responder.",
+      "notas": {
+        "curiosidade": 17,
+        "conversao": 14,
+        "inicio": 13,
+        "surpresa": 7,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 4,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "Começa bem (\"Imagine dois lutadores sentados de frente\") e é fácil de mostrar, mas a aposta é de regulamento e a resposta está três cenas adiante.",
+      "nota": 75,
+      "tempo": {
+        "inicio": 414.87,
+        "fim": 446.24,
+        "duracao": 31.37,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c9-berimbolo-trapaca",
+      "titulo": "Kron Gracie: o berimbolo é um jeito de trapacear",
+      "categoria": "contradicao",
+      "de": "b11-moderno-raiz",
+      "ate": "b11-moderno-raiz",
+      "termina": "soco no rosto",
+      "contexto": "Berimbolo, 50/50, guarda de lapela: o jiu-jitsu moderno",
+      "revela": "O apelido \"jiu-jitsu moderno\", o \"raiz\" do outro lado, e a frase de Kron Gracie à revista Tatame.",
+      "guarda": "A resposta de Robert Drysdale e o que ele escreveu anos depois.",
+      "resposta_em": "b11-moderno-raiz",
+      "cta": "A resposta veio de Robert Drysdale, em 2017. Em 2023, no livro, ele escreveu outra coisa.",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 17,
+        "inicio": 11,
+        "surpresa": 7,
+        "relevancia": 9,
+        "clareza": 7,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [
+        {
+          "motivo": "Isolado, mostra só um lado de uma discussão que a cena apresenta com resposta",
+          "pontos": 5
+        }
+      ],
+      "porque": "A polêmica mais viva do capítulo, com a fonte dita. Mas recortado mostra só um lado de uma discussão que a cena equilibra, e tem 19 segundos. Só publicar se o texto da tela deixar claro que é a opinião de Kron.",
+      "nota": 74,
+      "tempo": {
+        "inicio": 786.77,
+        "fim": 806.11,
+        "duracao": 19.34,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "d11-resumo",
+      "motivo": "É o desfecho: o caminho inteiro em uma cena."
+    },
+    {
+      "cena": "c14-final-nottingham",
+      "motivo": "Melhor luta do bloco, mas é a resposta que o corte c9-toquinho-na-final guarda."
+    },
+    {
+      "cena": "b06-quem-inventou",
+      "motivo": "Autoria disputada do berimbolo: 48 segundos de versões. Qualquer recorte menor dá a um dos lados uma certeza que a cena não dá."
+    },
+    {
+      "cena": "a09-inversoes",
+      "motivo": "Roleta de cabeça para baixo é ótima imagem, mas a cena conta a luta e o resultado: fechada em si."
+    },
+    {
+      "cena": "c02-regra-kimono",
+      "motivo": "Explica bem por que a chave de calcanhar é proibida, mas seria o terceiro corte sobre chave de perna e é explicação, não história."
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "capitulo": 6,
+  "canal": "Latitude Zero",
+  "promessa": "O que aconteceu com o mais leve dos oito, que entrou de kimono na jaula do primeiro UFC, e o que o jiu-jitsu ganhou e perdeu quando o mundo aprendeu a enfrentá-lo?",
+  "desfecho": [
+    "b05-gordeau",
+    "d12-balanco"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 19,
+      "primeira_frase": 18,
+      "lacuna": 18,
+      "aposta": 10,
+      "honestidade": 10,
+      "ponte": 8
+    },
+    "parecer": "Entra pelo clímax (Denver, a jaula, oito estilos) e fecha numa imagem que é a própria pergunta: o mais leve, de kimono. Não conta o resultado. Ponto mais fraco: a aposta. A abertura não diz o que os Gracie arriscavam ali (os quinze anos de Rorion só aparecem em a13). A ponte para o começo da história fica na cena seguinte ao título, não na abertura. Capítulo já narrado: não reescrever sem pedido.",
+    "nota": 83
+  },
+  "cortes": [
+    {
+      "id": "c6-royce-nao-bate",
+      "titulo": "O campeão do UFC volta ao kimono e é estrangulado",
+      "categoria": "cliffhanger",
+      "de": "d07-wallid-royce",
+      "ate": "d07-wallid-royce",
+      "comeca": "Rio, dezessete de dezembro de 1998",
+      "termina": "um estrangulamento feito com a gola do kimono",
+      "contexto": "Rio, 1998: o campeão do UFC volta ao kimono",
+      "revela": "As regras pedidas por Royce (sem pontos, sem tempo, só finalização, segundo as fontes), o adversário Wallid Ismail e o estrangulamento encaixado em menos de cinco minutos.",
+      "guarda": "Se Royce bateu e como a luta acabou.",
+      "resposta_em": "d07-wallid-royce",
+      "cta": "Royce não bateu. O que veio depois, dentro do próprio jiu-jitsu, está no documentário.",
+      "notas": {
+        "curiosidade": 23,
+        "conversao": 19,
+        "inicio": 13,
+        "surpresa": 9,
+        "relevancia": 8,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Lugar e data na primeira palavra, a aposta dita pelo próprio lutador (só vale finalização) e a parada um passo antes da resposta, que são as três frases seguintes da cena. É o corte mais forte do capítulo.",
+      "nota": 89,
+      "tempo": {
+        "inicio": 1772.17,
+        "fim": 1803.47,
+        "duracao": 31.3,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c6-irmao-magro",
+      "titulo": "Por que os Gracie mandaram o irmão magro para o primeiro UFC",
+      "categoria": "contradicao",
+      "de": "a12-royce-rickson",
+      "ate": "a12-royce-rickson",
+      "contexto": "1993: qual Gracie vai lutar no primeiro UFC?",
+      "revela": "O organizador esperava Rickson; Rorion escolhe Royce, de uns oitenta quilos, e os dois dão razões diferentes para a escolha.",
+      "guarda": "O que o \"garoto das aulas de sábado\" fez dentro da jaula.",
+      "resposta_em": "b05-gordeau",
+      "cta": "O garoto das aulas de sábado era o mais leve dos oito. O que ele fez na jaula está no documentário.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 17,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 10,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Contraria a expectativa (o mais temido ficou de fora), leva as atribuições junto (\"os relatos falam\", \"a explicação dele\", \"Royce dá outra razão\") e termina numa frase que pede a resposta. Está na espinha do capítulo.",
+      "nota": 85,
+      "tempo": {
+        "inicio": 412.6,
+        "fim": 451.82,
+        "duracao": 39.22,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c6-tokyo-dome",
+      "titulo": "O astro da luta livre japonesa contra Rickson Gracie",
+      "categoria": "escalada",
+      "de": "c05-takada",
+      "ate": "c06-pride-1",
+      "comeca": "No Japão, a luta livre de espetáculo",
+      "termina": "quase não tinha experiência em luta real",
+      "contexto": "Japão: o astro da luta livre contra Rickson Gracie",
+      "revela": "Quem era Takada, o colega que foi desafiar Rickson em Los Angeles e saiu machucado, e o evento criado para a luta: 47 mil pessoas no Tokyo Dome.",
+      "guarda": "Como a luta terminou e o que o evento virou.",
+      "resposta_em": "c06-pride-1",
+      "cta": "A luta durou menos de cinco minutos e criou um dos maiores eventos de luta do mundo. O documentário mostra como.",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 18,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "A aposta cresce a cada frase (a honra do grupo, o estádio, o herói sem experiência real) e o corte para antes do primeiro golpe. Usa duas cenas: é o mais longo da seleção.",
+      "nota": 84,
+      "tempo": {
+        "inicio": 1101.83,
+        "fim": 1151.21,
+        "duracao": 49.38,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c6-caca-aos-gracie",
+      "titulo": "O japonês que não tinha medo do chão",
+      "categoria": "virada",
+      "de": "d08-sakuraba",
+      "ate": "d08-sakuraba",
+      "contexto": "1999: um japonês enfrenta os Gracie no Pride",
+      "revela": "Sakuraba contra Royler, treze quilos mais leve: os chutes nas pernas, a kimura, o juiz que interrompe e o protesto da família.",
+      "guarda": "A revanche exigida pela família, com regras próprias, e como ela acabou.",
+      "resposta_em": "d09-noventa-minutos",
+      "cta": "A família exigiu revanche, com regras próprias. Durou noventa minutos. Como acabou, o documentário mostra.",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 19,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 9,
+        "clareza": 7,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Entrega uma luta inteira e guarda a maior: a resposta é a cena seguinte. Perde em clareza por citar \"a chave que você conhece do Maracanã\", referência a outro capítulo.",
+      "nota": 83,
+      "tempo": {
+        "inicio": 1810.03,
+        "fim": 1850.41,
+        "duracao": 40.38,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c6-quatrocentas-lutas",
+      "titulo": "As 400 lutas de Rickson Gracie, segundo o próprio pai",
+      "categoria": "evidencia",
+      "de": "c08-quatrocentas",
+      "ate": "c08-quatrocentas",
+      "termina": "ele mesmo teria mais de um milhão",
+      "contexto": "Rickson Gracie: mais de 400 lutas, nenhuma derrota?",
+      "revela": "O número que Rickson dizia somar, o registro oficial de onze lutas e a contestação de Hélio.",
+      "guarda": "A derrota que está registrada, contra quem foi e o que Rickson diz dela.",
+      "resposta_em": "c08-quatrocentas",
+      "cta": "Há uma derrota registrada no nome de Rickson. Contra quem, e o que ele diz dela, o documentário conta.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 14,
+        "inicio": 14,
+        "surpresa": 9,
+        "relevancia": 5,
+        "clareza": 10,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Melhor primeira frase do capítulo e nenhuma dependência de contexto. A conversão é a mais fraca dos cinco: o que fica guardado é uma frase, e o assunto é lateral ao capítulo.",
+      "nota": 82,
+      "tempo": {
+        "inicio": 1208.67,
+        "fim": 1238.02,
+        "duracao": 29.35,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c6-mudar-ou-desaparecer",
+      "titulo": "O senador que chamou o UFC de briga de galo humana",
+      "categoria": "escalada",
+      "de": "b12-mccain",
+      "ate": "b12-mccain",
+      "contexto": "1996: um senador quer proibir o UFC",
+      "revela": "A carta de McCain aos cinquenta governadores, os estados com leis contra o vale-tudo e a saída da grade do cabo.",
+      "guarda": "O que o UFC fez para sobreviver.",
+      "resposta_em": "d11-regras-novas",
+      "cta": "Mudar ou desaparecer. A escolha do UFC criou um esporte com outro nome. Está no documentário.",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 13,
+        "inicio": 12,
+        "surpresa": 7,
+        "relevancia": 7,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "Termina na melhor borda do bloco (\"mudar ou desaparecer\"), mas a resposta está no fim do capítulo, longe, e começa com \"O sucesso trouxe inimigos\", que pede o que veio antes.",
+      "nota": 75,
+      "tempo": {
+        "inicio": 884.87,
+        "fim": 922.14,
+        "duracao": 37.27,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c6-vespera",
+      "titulo": "Quinze anos de garagem apostados numa noite",
+      "categoria": "escalada",
+      "de": "a13-vespera",
+      "ate": "a13-vespera",
+      "contexto": "Denver, 1993: a véspera do primeiro UFC",
+      "revela": "O octógono montado, o prêmio, os oito lutadores e o que Rorion Gracie apostava naquela noite.",
+      "guarda": "O que aconteceu quando a porta da jaula fechou.",
+      "resposta_em": "b03-jimmerson",
+      "cta": "Quinze anos apostados numa noite só. O que aconteceu quando a porta fechou está no documentário.",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 18,
+        "inicio": 13,
+        "surpresa": 6,
+        "relevancia": 10,
+        "clareza": 8,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [
+        {
+          "motivo": "Repete o momento do corte c6-irmao-magro (a véspera do primeiro UFC)",
+          "pontos": 12
+        }
+      ],
+      "porque": "Sozinho passaria de 80. É a cena vizinha do corte escolhido e disputa o mesmo espectador. Troque um pelo outro, não publique os dois.",
+      "nota": 74,
+      "tempo": {
+        "inicio": 452.2,
+        "fim": 487.01,
+        "duracao": 34.81,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c6-noventa-minutos",
+      "titulo": "Royce Gracie e a luta de noventa minutos",
+      "categoria": "cliffhanger",
+      "de": "d09-noventa-minutos",
+      "ate": "d09-noventa-minutos",
+      "termina": "Royce tem as pernas muito castigadas",
+      "contexto": "Tóquio, 2000: Royce Gracie contra o japonês Sakuraba",
+      "revela": "As regras exigidas pelos Gracie, os noventa minutos e os chutes nas pernas round após round.",
+      "guarda": "Quem encerrou a luta e como.",
+      "resposta_em": "d09-noventa-minutos",
+      "cta": "Noventa minutos de luta. Quem decidiu o fim não foi o árbitro nem o adversário.",
+      "notas": {
+        "curiosidade": 23,
+        "conversao": 19,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [
+        {
+          "motivo": "Repete o assunto do corte c6-caca-aos-gracie (Sakuraba contra os Gracie) e é a resposta que ele guarda",
+          "pontos": 12
+        }
+      ],
+      "porque": "É a continuação direta do corte escolhido. Publicar os dois entrega em Shorts o arco inteiro. Serve de substituto, não de complemento.",
+      "nota": 74,
+      "tempo": {
+        "inicio": 1850.83,
+        "fim": 1878.59,
+        "duracao": 27.76,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c6-quinze-minutos-por-baixo",
+      "titulo": "Royce Gracie, quinze minutos embaixo de um wrestler",
+      "categoria": "cliffhanger",
+      "de": "b09-severn",
+      "ate": "b09-severn",
+      "termina": "é a guarda",
+      "contexto": "UFC 4, 1994: Royce Gracie contra 30 quilos a mais",
+      "revela": "A final contra Dan Severn: a diferença de peso e os quase quinze minutos apanhando por baixo.",
+      "guarda": "Como a luta terminou e por que muita gente não viu o fim.",
+      "resposta_em": "b09-severn",
+      "cta": "Quase quinze minutos por baixo. O fim dessa luta, muita gente não viu nem na época: cortaram o sinal.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 18,
+        "inicio": 13,
+        "surpresa": 7,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 4
+      },
+      "penalidades": [
+        {
+          "motivo": "Repete o desenho do corte c6-royce-nao-bate (luta de Royce parada antes do fim)",
+          "pontos": 10
+        }
+      ],
+      "porque": "Bom corte, com começo forte, mas é o terceiro \"Royce em apuros\" do capítulo e fica curto. Fica de substituto.",
+      "nota": 72,
+      "tempo": {
+        "inicio": 777.63,
+        "fim": 799.87,
+        "duracao": 22.24,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "b05-gordeau",
+      "motivo": "É o desfecho da abertura: a final do primeiro UFC."
+    },
+    {
+      "cena": "d12-balanco",
+      "motivo": "É o desfecho do capítulo: o que o jiu-jitsu ganhou e perdeu."
+    },
+    {
+      "cena": "a07-marca",
+      "motivo": "A briga pela marca explica por que o mundo diz \"jiu-jitsu brasileiro\": ótimo trecho, mau corte. Começa com \"No mesmo ano\" e se resolve inteira na própria cena."
+    },
+    {
+      "cena": "b04-shamrock",
+      "motivo": "O adversário que avisa ao árbitro que tinha batido é o melhor detalhe do torneio, mas a cena começa com \"Na semifinal\" e entrega o resultado: não guarda nada."
+    },
+    {
+      "cena": "c13-racha",
+      "motivo": "O contrato dos vinte por cento só se sustenta com as duas versões (c13 e c13b), que somam quase um minuto e meio. Uma cena só vira acusação de um lado contra pessoas reais."
+    },
+    {
+      "cena": "d10-quatro-gracie",
+      "motivo": "Conta o placar final de Sakuraba contra a família: é o que o corte c6-caca-aos-gracie deixa para o vídeo."
+    },
+    {
+      "cena": "d10b-ryan",
+      "motivo": "Morte de pessoa real numa cela, contada em resumo e fechada em si. Não é material de isca."
+    }
+  ]
+}

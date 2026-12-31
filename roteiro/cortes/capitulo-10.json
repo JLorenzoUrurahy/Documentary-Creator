@@ -1,0 +1,179 @@
+{
+  "capitulo": 10,
+  "canal": "Latitude Zero",
+  "promessa": "Como lutar jiu-jitsu deixou de ser vitrine para dar aula e virou profissão, e o que isso custou a quem luta?",
+  "desfecho": [
+    "a13-balanco"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 17,
+      "primeira_frase": 19,
+      "lacuna": 18,
+      "aposta": 13,
+      "honestidade": 8,
+      "ponte": 7
+    },
+    "parecer": "Cena forte: lugar, data, um milhão de dólares e uma escolha obrigatória. Ponto mais fraco: a honestidade. A pergunta que a abertura deixa no ar (quem escolheu qual lado) não é respondida neste capítulo, que para em 2021 e passa o assunto ao seguinte; o que o capítulo cumpre é \"como se chegou a isso\", e essa frase só aparece na cena a02, depois do título. Por isso a ponte também perde pontos. Fica no limite (8). Capítulo já narrado: não reescrever sem pedido.",
+    "nota": 82
+  },
+  "cortes": [
+    {
+      "id": "c10-revanche-roger-buchecha",
+      "titulo": "Roger Gracie x Buchecha: cinco anos de espera pela revanche",
+      "categoria": "cliffhanger",
+      "de": "c03-duelo",
+      "ate": "c03-duelo",
+      "comeca": "Em outubro de 2012, na Califórnia",
+      "termina": "campeão mundial absoluto",
+      "contexto": "Roger Gracie, 10 títulos mundiais, contra Buchecha, 13",
+      "revela": "O empate de 2012 em vinte minutos sem pontos, os quase cinco anos de espera e a revanche no Rio, com Roger aos 35 e Buchecha campeão absoluto.",
+      "guarda": "Como terminou a revanche e o que Roger anunciou em seguida.",
+      "resposta_em": "c03-duelo",
+      "cta": "A revanche teve vencedor, aos seis minutos e cinquenta e dois segundos. E um anúncio logo depois.",
+      "notas": {
+        "curiosidade": 23,
+        "conversao": 18,
+        "inicio": 12,
+        "surpresa": 7,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Os dois maiores nomes do kimono no capítulo, um empate pendurado e a idade contra o título: a aposta cabe em 27 segundos e o corte para uma frase antes do fim. O \"comeca\" tira \"Faltava o encontro entre os dois\".",
+      "nota": 84,
+      "tempo": {
+        "inicio": 735.65,
+        "fim": 762.96,
+        "duracao": 27.31,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c10-royler-bravo-onze-anos",
+      "titulo": "Onze anos depois, Royler Gracie e Eddie Bravo se reencontram",
+      "categoria": "cliffhanger",
+      "de": "a07-royler-bravo",
+      "ate": "a07-royler-bravo",
+      "termina": "Bravo, quarenta e três",
+      "contexto": "Metamoris, 2014: vinte minutos, só vale finalizar",
+      "revela": "A finalização de 2003, o reencontro onze anos depois, sem kimono, e a idade dos dois: 48 e 43.",
+      "guarda": "O resultado oficial e quem passou a luta atacando.",
+      "resposta_em": "a07-royler-bravo",
+      "cta": "O resultado oficial diz uma coisa. Os relatos da época contam quem passou a luta atacando.",
+      "notas": {
+        "curiosidade": 23,
+        "conversao": 17,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 7,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Recapitula a história em duas frases e para nas idades, antes do resultado. Perde um pouco na conversão porque a resposta é um empate; o que segura quem clicar é a parte dos relatos.",
+      "nota": 82,
+      "tempo": {
+        "inicio": 219.57,
+        "fim": 243.04,
+        "duracao": 23.47,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c10-dois-torneios-las-vegas",
+      "titulo": "Dois torneios, a mesma cidade, o mesmo fim de semana",
+      "categoria": "escalada",
+      "de": "a01-gancho",
+      "ate": "a01-gancho",
+      "contexto": "Las Vegas, 2024: o jiu-jitsu sem kimono se divide",
+      "revela": "Dois torneios sem kimono no mesmo fim de semana: o mais tradicional do mundo e um novo, que promete um milhão de dólares.",
+      "guarda": "Como se chegou a isso e que lado cada lutador escolheu.",
+      "resposta_em": "capitulo-11",
+      "cta": "Como o jiu-jitsu chegou a esse fim de semana leva quinze anos. Quem escolheu cada lado está no último capítulo.",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 12,
+        "inicio": 14,
+        "surpresa": 8,
+        "relevancia": 7,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "É o gancho mais pronto do capítulo, mas a resposta está no capítulo 11 (conferido: cena b10-fim-de-semana), não neste. Vale promover a corte se o Short apontar para o documentário inteiro e não para o capítulo 10.",
+      "nota": 79,
+      "tempo": {
+        "inicio": 0,
+        "fim": 23.11,
+        "duracao": 23.11,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c10-metamoris-quem-ganhou",
+      "titulo": "Vinte minutos, nenhum ponto, e a pergunta: quem ganhou?",
+      "categoria": "pergunta",
+      "de": "a06-metamoris-1",
+      "ate": "a06-metamoris-1",
+      "contexto": "Metamoris, 2012: seis lutas, só vale finalizar",
+      "revela": "A primeira noite do Metamoris: três finalizações, três empates, Ryron comemorando um empate e Roger x Buchecha sem vencedor.",
+      "guarda": "Quem resolveu o problema do empate, e a revanche entre Roger e Buchecha.",
+      "resposta_em": "a09-ebi",
+      "cta": "Alguém resolveu o problema do empate, com uma prorrogação inventada por ele. E sempre há um vencedor.",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 16,
+        "inicio": 10,
+        "surpresa": 7,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [
+        {
+          "motivo": "Mesmo assunto do corte c10-revanche-roger-buchecha (o empate de 2012)",
+          "pontos": 10
+        }
+      ],
+      "porque": "Termina numa pergunta de verdade e sozinho passaria de 80. Fica na reserva porque entrega o empate de 2012 entre Roger e Buchecha, que o corte da revanche usa como ponto de partida: os dois disputam o mesmo espectador.",
+      "nota": 71,
+      "tempo": {
+        "inicio": 178.77,
+        "fim": 219.15,
+        "duracao": 40.38,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "a13-balanco",
+      "motivo": "É o desfecho: o que mudou na vida do atleta, lado bom e lado ruim."
+    },
+    {
+      "cena": "c04-leandro-lo",
+      "motivo": "Morte recente e processo ainda com recurso pendente. Recortar para gancho tira o estado do julgamento, que a cena faz questão de dar; não é assunto para Short."
+    },
+    {
+      "cena": "a08-queda",
+      "motivo": "Cobrança de dívida contra pessoa real: só se sustenta com todas as atribuições da cena, e fecha em si (\"o evento acabou, o formato ficou\")."
+    },
+    {
+      "cena": "b04-racha",
+      "motivo": "O racha da equipe de Danaher interessa, mas a própria cena diz que os motivos \"cada lado conta do seu jeito\": é mistério que o vídeo não explica."
+    },
+    {
+      "cena": "a02-antes",
+      "motivo": "\"De que vivia um campeão mundial?\" é boa pergunta, mas o trecho responde na frase seguinte."
+    }
+  ]
+}

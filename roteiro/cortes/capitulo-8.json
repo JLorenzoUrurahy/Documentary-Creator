@@ -1,0 +1,209 @@
+{
+  "capitulo": 8,
+  "canal": "Latitude Zero",
+  "promessa": "Como o torneio sem kimono de um xeque de Abu Dhabi virou a régua do jiu-jitsu, e o que o encontro com o wrestling mudou na luta?",
+  "desfecho": [
+    "b12-licao",
+    "c09-wrestling"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 16,
+      "primeira_frase": 18,
+      "lacuna": 15,
+      "aposta": 6,
+      "honestidade": 10,
+      "ponte": 9
+    },
+    "parecer": "Entra em cena com lugar e data, e a última frase (o xeque que aprendeu jiu-jitsu na Califórnia) entrega bem o espectador à cena seguinte. Ponto mais fraco: a aposta. Não diz o que o jiu-jitsu tinha a perder ao lutar sem kimono contra o wrestling, e não faz pergunta nenhuma: a promessa fica só sugerida. Capítulo já narrado: reescrever custa narração e render, só com pedido.",
+    "nota": 74
+  },
+  "cortes": [
+    {
+      "id": "c8-substituto-ultima-hora",
+      "titulo": "O substituto de última hora que venceu Renzo Gracie por 9 a 0",
+      "categoria": "cliffhanger",
+      "de": "b08-sedes",
+      "ate": "b09-marcelo",
+      "comeca": "Em 2003, o torneio deixa de ser anual",
+      "termina": "mata-leão em segundos",
+      "contexto": "ADCC 2003: o torneio sem kimono chega ao Brasil",
+      "revela": "O torneio sai de Abu Dhabi, promete três desconhecidos, e o primeiro deles, Marcelo Garcia, entra no lugar de um desistente, vence Renzo por nove a zero e pega as costas de Shaolin.",
+      "guarda": "Como terminou a final de Marcelo e quem eram os dois americanos desconhecidos.",
+      "resposta_em": "b09-marcelo",
+      "cta": "Faltava a final. E faltavam os dois americanos: um deles finalizou o tricampeão do torneio.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 18,
+        "inicio": 12,
+        "surpresa": 9,
+        "relevancia": 9,
+        "clareza": 7,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Abre com data e lugar, planta três nomes e entrega só o primeiro, parando antes da final. A resposta vem na frase seguinte e nas duas cenas seguintes. Tem jargão (guarda X, arm drag), mas a narração explica na hora.",
+      "nota": 84,
+      "tempo": {
+        "inicio": 720.4,
+        "fim": 771.02,
+        "duracao": 50.62,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c8-aluno-chamado-ben",
+      "titulo": "O aluno que se apresentava como Ben era filho de um presidente",
+      "categoria": "segredo",
+      "de": "a04-monteiro",
+      "ate": "a04-monteiro",
+      "termina": "oito meses de segredo",
+      "contexto": "Califórnia, anos 90: um aluno novo chega à academia",
+      "revela": "O professor brasileiro em San Diego, o aluno que treinava como qualquer um e o almoço em que ele revela ser filho do presidente dos Emirados.",
+      "guarda": "O convite que o aluno fez ao professor e o que nasceu dele.",
+      "resposta_em": "a05-clube",
+      "cta": "O aluno tinha um convite para o professor. Dele nasceu o torneio que virou a régua do jiu-jitsu sem kimono.",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 18,
+        "inicio": 10,
+        "surpresa": 9,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "É a origem do capítulo inteiro contada como história de gente, com a atribuição junto (\"a Gracie Barra conta\", \"um dos relatos\"). Para em \"oito meses de segredo\", uma frase antes do convite.",
+      "nota": 82,
+      "tempo": {
+        "inicio": 101.23,
+        "fim": 131.21,
+        "duracao": 29.98,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c8-wrestler-sem-faixa",
+      "titulo": "Ele nunca vestiu uma faixa de jiu-jitsu e ganhou tudo no ADCC",
+      "categoria": "contradicao",
+      "de": "b04-kerr",
+      "ate": "b04-kerr",
+      "termina": "veio de outra luta",
+      "contexto": "Abu Dhabi, 1999: o torneio sem kimono do xeque",
+      "revela": "Mark Kerr, campeão universitário de wrestling, vence o peso duas vezes e o absoluto fazendo o caminho que o jiu-jitsu ensina.",
+      "guarda": "Quem deu a resposta do jiu-jitsu brasileiro, e como.",
+      "resposta_em": "b06-arona",
+      "cta": "A resposta brasileira veio de um faixa-marrom que venceu dois americanos de wrestling.",
+      "notas": {
+        "curiosidade": 18,
+        "conversao": 16,
+        "inicio": 12,
+        "surpresa": 8,
+        "relevancia": 10,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "É a espinha do capítulo em 30 segundos: o homem de outra luta que vence no terreno do jiu-jitsu. Fecha mais do que os outros dois (conta o título), por isso é o mais fraco dos escolhidos; o que puxa é a resposta brasileira, duas cenas adiante.",
+      "nota": 80,
+      "tempo": {
+        "inicio": 565.77,
+        "fim": 596.65,
+        "duracao": 30.88,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c8-faixa-marrom-royler",
+      "titulo": "O faixa-marrom americano que fez Royler Gracie bater",
+      "categoria": "virada",
+      "de": "b10-bravo",
+      "ate": "b10-bravo",
+      "termina": "quem está por cima",
+      "contexto": "ADCC 2003, São Paulo: quartas de final",
+      "revela": "Eddie Bravo, faixa-marrom, finaliza o tricampeão Royler Gracie num triângulo, saindo da guarda de borracha.",
+      "guarda": "O que aconteceu na luta seguinte e o que Bravo abriu ao voltar para casa.",
+      "resposta_em": "b10-bravo",
+      "cta": "Bravo perdeu a luta seguinte. O que ele abriu em Los Angeles ao voltar para casa vem logo depois.",
+      "notas": {
+        "curiosidade": 17,
+        "conversao": 15,
+        "inicio": 12,
+        "surpresa": 9,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "Grande surpresa, mas o corte entrega o resultado e sobra pouco: a derrota seguinte e a escola. Não dá para parar antes da finalização sem ficar com dez segundos. Bom par para o corte do capítulo 10 (a revanche, onze anos depois), se a série de Shorts quiser ligar os dois.",
+      "nota": 76,
+      "tempo": {
+        "inicio": 779.83,
+        "fim": 806.08,
+        "duracao": 26.25,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c8-ponto-negativo",
+      "titulo": "No ADCC, sentar na guarda custa um ponto",
+      "categoria": "fato",
+      "de": "a08-ponto-negativo",
+      "ate": "a08-ponto-negativo",
+      "termina": "fique em pé e ataque",
+      "contexto": "ADCC: o regulamento escrito por um xeque",
+      "revela": "Puxar para a guarda, normal no kimono, dá ponto negativo no ADCC, e ficar parado também é punido.",
+      "guarda": "Quem perdeu uma final por causa dessa regra.",
+      "resposta_em": "b05-2000",
+      "cta": "Essa regra custou caro: em 2000, um finalista perdeu depois de puxar para a guarda.",
+      "notas": {
+        "curiosidade": 16,
+        "conversao": 13,
+        "inicio": 11,
+        "surpresa": 7,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Fato claro e ligado à espinha, mas explicativo e fechado em si. Interessa mais a quem já treina. A resposta está oito cenas adiante.",
+      "nota": 72,
+      "tempo": {
+        "inicio": 263.83,
+        "fim": 284.18,
+        "duracao": 20.35,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "b12-licao",
+      "motivo": "É desfecho: resume a lição das cinco primeiras edições."
+    },
+    {
+      "cena": "c09-wrestling",
+      "motivo": "É desfecho: responde o que o wrestling mudou no jiu-jitsu."
+    },
+    {
+      "cena": "c03-jacare-marcelo",
+      "motivo": "Marcelo, 77 quilos, contra um ex-campeão do UFC mais de quarenta quilos mais pesado é forte, mas é o mesmo personagem do corte escolhido, o trecho que para antes do resultado tem uns 15 segundos e a cena conta o fim logo em seguida."
+    },
+    {
+      "cena": "c02-roger",
+      "motivo": "Oito lutas, oito finalizações: ótimo fato, fechado em si. Não guarda nada."
+    },
+    {
+      "cena": "a12-convite",
+      "motivo": "Termina numa boa borda (\"quem será o primeiro campeão\"), mas depende inteira de \"esse regulamento\", explicado nas cinco cenas anteriores."
+    }
+  ]
+}

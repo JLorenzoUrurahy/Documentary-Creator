@@ -1,0 +1,241 @@
+{
+  "capitulo": 5,
+  "canal": "Latitude Zero",
+  "promessa": "Quem respondeu pela família depois do nocaute de Hélio Gracie, e como a geração de Carlson e Rolls tirou o jiu-jitsu de dentro de uma família só?",
+  "desfecho": [
+    "a04-vitoria-1956",
+    "c13-fecho"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 15,
+      "primeira_frase": 18,
+      "lacuna": 15,
+      "aposta": 13,
+      "honestidade": 8,
+      "ponte": 9
+    },
+    "parecer": "Entra em cena pelo nocaute de 1955 e deixa a aposta clara (a família perdeu diante de todo mundo). Ponto mais fraco: a promessa. Não há pergunta dita, e o que a abertura promete (a resposta do sobrinho) se resolve em quatro cenas; os outros 20 minutos (academia aberta, federação, faixas, Rolls) não são anunciados. Capítulo já narrado: reescrever custaria narração e render, então fica registrado e não se mexe sem pedido.",
+    "nota": 78
+  },
+  "cortes": [
+    {
+      "id": "c5-balde-de-agua",
+      "titulo": "Rickson, 20 anos, diz ao pai que não aguenta mais",
+      "categoria": "cliffhanger",
+      "de": "c10-zulu",
+      "ate": "c10-zulu",
+      "termina": "despeja um balde de água gelada na cabeça dele",
+      "contexto": "Brasília, 1980: Rickson Gracie estreia no vale-tudo",
+      "revela": "O adversário que anunciava mais de cem vitórias, os mais de vinte quilos de diferença, o pedido de Rickson para parar e o balde de água de Rolls.",
+      "guarda": "Se Rickson voltou para a luta e como ela terminou.",
+      "resposta_em": "c10-zulu",
+      "cta": "Rickson voltou para a luta. Como terminou a mais dura da vida dele, o documentário mostra.",
+      "notas": {
+        "curiosidade": 23,
+        "conversao": 18,
+        "inicio": 14,
+        "surpresa": 8,
+        "relevancia": 6,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Começa com lugar e data, a aposta cabe em meio minuto e o corte para na frase anterior ao resultado. É o melhor ponto de corte do capítulo, embora seja lateral à espinha dele (por isso a relevância baixa).",
+      "nota": 87,
+      "tempo": {
+        "inicio": 1674.23,
+        "fim": 1708.9,
+        "duracao": 34.67,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c5-faixa-azul",
+      "titulo": "A faixa de professor dos Gracie era azul, não preta",
+      "categoria": "fato",
+      "de": "b01-faixa-azul",
+      "ate": "b01-faixa-azul",
+      "contexto": "Na academia Gracie, professor não usava faixa preta",
+      "revela": "Antes de 1967 havia três faixas na academia Gracie (branca, azul-clara e azul-escura), sem federação, exame ou campeonato oficial. A atribuição a Royce Gracie e Francisco Mansur vai junto.",
+      "guarda": "Quem trocou as cores, de onde veio a ideia e quando a preta virou a faixa de professor.",
+      "resposta_em": "b05-cores",
+      "cta": "Quem trocou o azul pelo preto, e de onde veio a ideia das cores, o documentário conta.",
+      "notas": {
+        "curiosidade": 19,
+        "conversao": 15,
+        "inicio": 13,
+        "surpresa": 10,
+        "relevancia": 8,
+        "clareza": 10,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "É o fato do capítulo que mais contraria o que o praticante acha que sabe, funciona sem nenhum contexto e termina em borda aberta (\"quem era bom mesmo, o desafio decidia\"). A resposta está quatro cenas adiante, não na seguinte.",
+      "nota": 83,
+      "tempo": {
+        "inicio": 564.27,
+        "fim": 602.24,
+        "duracao": 37.97,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c5-revanche-da-familia",
+      "titulo": "Carlson Gracie enfrenta o homem que nocauteou Hélio",
+      "categoria": "escalada",
+      "de": "a03-primeira-luta",
+      "ate": "a03-primeira-luta",
+      "contexto": "1955: o sobrinho de Hélio Gracie enfrenta quem o nocauteou",
+      "revela": "A polícia tinha proibido o vale-tudo (segundo o Sherdog), a luta é de kimono, o ginásio lota (segundo Carlson) e o resultado é empate.",
+      "guarda": "O que aconteceu quando os dois se enfrentaram de novo, em vale-tudo.",
+      "resposta_em": "a04-vitoria-1956",
+      "cta": "No ano seguinte, os dois voltam ao Maracanãzinho, agora com socos. Essa luta dura trinta e nove minutos.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 19,
+        "inicio": 10,
+        "surpresa": 7,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Última frase pede a continuação (\"A resposta da família ainda não veio\") e a resposta é a cena seguinte. O começo (\"A primeira luta é em...\") depende da linha de contexto, daí a nota de início.",
+      "nota": 81,
+      "tempo": {
+        "inicio": 65,
+        "fim": 98.83,
+        "duracao": 33.83,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c5-carateca",
+      "titulo": "Um professor de caratê desafia a academia dos Gracie",
+      "categoria": "cliffhanger",
+      "de": "c07-carateca",
+      "ate": "c07-carateca",
+      "termina": "contra o próprio mestre",
+      "contexto": "Rio, anos 70: um professor de caratê desafia os Gracie",
+      "revela": "O desafio depois de uma demonstração na TV Tupi (segundo a Wikipédia) e Rolls escalado para a luta principal.",
+      "guarda": "Como a luta terminou.",
+      "resposta_em": "c07-carateca",
+      "cta": "Rolls quase não fez vale-tudo. Como ele resolveu essa luta está no documentário.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 17,
+        "inicio": 11,
+        "surpresa": 7,
+        "relevancia": 6,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Boa borda, mas o desfecho é previsível e é o mesmo desenho do corte do Rei Zulu (luta parada antes do fim, mesmo bloco). Entra se faltar um.",
+      "nota": 79,
+      "tempo": {
+        "inicio": 1561.2,
+        "fim": 1585.88,
+        "duracao": 24.68,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c5-carlson-sai",
+      "titulo": "Por que Carlson Gracie saiu da academia do tio",
+      "categoria": "virada",
+      "de": "a07-rompimento",
+      "ate": "a07-rompimento",
+      "comeca": "em 1964, Carlson deixa a Academia Gracie",
+      "contexto": "1964: Carlson Gracie rompe com o tio Hélio",
+      "revela": "A saída, os motivos prováveis segundo Drysdale e o relato de Pinduka sobre a desconfiança de Hélio.",
+      "guarda": "O que Carlson fez de diferente na academia nova.",
+      "resposta_em": "a09-modelo",
+      "cta": "O que Carlson fez na academia nova mudou quem podia treinar jiu-jitsu. Está no documentário.",
+      "notas": {
+        "curiosidade": 18,
+        "conversao": 14,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 10,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "É a virada da espinha do capítulo, mas o trecho explica mais do que pergunta, e a resposta vem duas cenas depois. O começo no meio da frase funciona no áudio; confira a legenda.",
+      "nota": 76,
+      "tempo": {
+        "inicio": 223.32,
+        "fim": 257.14,
+        "duracao": 33.82,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c5-rolls-asa-delta",
+      "titulo": "Rolls Gracie, 31 anos, e o voo de 6 de junho de 1982",
+      "categoria": "virada",
+      "de": "c11-morte",
+      "ate": "c11-morte",
+      "contexto": "1982: Rolls Gracie prepara a academia própria",
+      "revela": "O plano de mudança, o voo de asa-delta em Visconde de Mauá e a morte de Rolls.",
+      "guarda": "O que os alunos fizeram depois e o que nasceu dali.",
+      "resposta_em": "c12-depois",
+      "cta": "Os alunos ficaram perdidos. Do que eles fizeram depois saíram duas das maiores equipes do mundo.",
+      "notas": {
+        "curiosidade": 15,
+        "conversao": 15,
+        "inicio": 13,
+        "surpresa": 7,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "Daria nota maior parando em \"decola num dia de pouco vento\", mas isso faria da morte de uma pessoa real uma isca. Com a cena inteira, o corte é honesto e guarda menos.",
+      "nota": 74,
+      "tempo": {
+        "inicio": 1712.93,
+        "fim": 1748.67,
+        "duracao": 35.74,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "a04-vitoria-1956",
+      "motivo": "É o desfecho da promessa da abertura (a resposta de Carlson)."
+    },
+    {
+      "cena": "a01-gancho",
+      "motivo": "Daria um ótimo começo de Short, mas tem 22 segundos, é a abertura do vídeo e conta o mesmo arco do corte c5-revanche-da-familia."
+    },
+    {
+      "cena": "a05-quantas-lutas",
+      "motivo": "Entrega o que o corte c5-revanche-da-familia guarda (\"Carlson nunca perdeu\")."
+    },
+    {
+      "cena": "a10b-confere",
+      "motivo": "O treino com luvas e tapas é o detalhe mais curioso do bloco, mas a cena começa com \"Esse jogo\" e se fecha sozinha: não sobra pergunta para o vídeo."
+    },
+    {
+      "cena": "b09-regra-de-1975",
+      "motivo": "É a virada técnica do capítulo, mas é explicação de regulamento, depende da cena anterior (\"o mesmo Robert Drysdale\") e não guarda nada."
+    },
+    {
+      "cena": "c04-anderson",
+      "motivo": "A origem do nome \"chave americana\" só se sustenta com as três ressalvas da cena. Recortada, vira afirmação que o documentário não fez."
+    }
+  ]
+}

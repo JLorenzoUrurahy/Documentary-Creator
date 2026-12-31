@@ -1,0 +1,244 @@
+{
+  "capitulo": 7,
+  "canal": "Latitude Zero",
+  "promessa": "Como o jiu-jitsu de kimono virou um esporte com regra, calendário e campeão mundial, e quem manda nele?",
+  "desfecho": [
+    "c02-empresa",
+    "c08-balanco"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 17,
+      "primeira_frase": 16,
+      "lacuna": 12,
+      "aposta": 8,
+      "honestidade": 10,
+      "ponte": 8
+    },
+    "parecer": "Tem lugar, data e um bom contraste (o mundo olha para a jaula, aqui nasce outra coisa). Ponto mais fraco: a lacuna, e com ela a aposta. A abertura afirma em vez de perguntar, e \"mais de uma década de trabalho\" promete um processo, não um conflito, quando o capítulo tem conflito de sobra (Hélio tirado da presidência, um campeonato parado no tatame, a briga entre confederações, o Mundial que sai do Brasil). Nada disso aparece. Abaixo de 80: uma reescrita ajudaria, mas o capítulo já está narrado e isso custa narração e render. Fica registrado; não mexer sem pedido.",
+    "nota": 71
+  },
+  "cortes": [
+    {
+      "id": "c7-jacare-nao-bate",
+      "titulo": "Final do Mundial de 2004: Jacaré não bate",
+      "categoria": "cliffhanger",
+      "de": "b07-final-2004",
+      "ate": "b07-final-2004",
+      "termina": "Jacaré não bate, ou seja, não desiste",
+      "contexto": "Mundial de 2004: Jacaré contra Roger Gracie na final",
+      "revela": "A final do absoluto: Jacaré abre quatro a zero (segundo a Graciemag) e Roger encaixa a chave de braço.",
+      "guarda": "O que aconteceu com o braço e quem saiu campeão.",
+      "resposta_em": "b07-final-2004",
+      "cta": "Jacaré não bateu. O que aconteceu com o cotovelo, e quem saiu campeão, está no documentário.",
+      "notas": {
+        "curiosidade": 24,
+        "conversao": 19,
+        "inicio": 12,
+        "surpresa": 7,
+        "relevancia": 7,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Para na frase anterior à resposta, e a resposta é o resto da mesma cena. É o único momento de luta do capítulo que rende corte, e o mais conhecido de quem treina.",
+      "nota": 86,
+      "tempo": {
+        "inicio": 1103.5,
+        "fim": 1128.15,
+        "duracao": 24.65,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c7-tatame-parado",
+      "titulo": "O dia em que Carlson Gracie parou um campeonato",
+      "categoria": "fato",
+      "de": "a06c-tatame-parado",
+      "ate": "a06c-tatame-parado",
+      "comeca": "Daniel Simões vence Rey Diogo",
+      "termina": "refazê-la na segunda-feira, na academia dele",
+      "contexto": "Rio, 1993: Carlson Gracie não aceita o resultado",
+      "revela": "Os alunos sentados no tatame, o campeonato parado, os dois irmãos quase brigando diante do público e a saída: refazer a luta na segunda-feira. Tudo com a atribuição a Carlinhos e a confirmação de Pederneiras.",
+      "guarda": "Quem venceu a luta refeita e o que essa cena fez nascer.",
+      "resposta_em": "a06c-tatame-parado",
+      "cta": "A luta foi refeita na segunda-feira. E quem assistiu àquilo decidiu criar uma confederação. Está no documentário.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 17,
+        "inicio": 11,
+        "surpresa": 9,
+        "relevancia": 9,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "É a cena que mostra, sem explicar, por que o esporte precisava de dono. Leva as duas fontes junto. Começa com dois nomes desconhecidos, e por isso depende da linha de contexto.",
+      "nota": 83,
+      "tempo": {
+        "inicio": 450.58,
+        "fim": 481.27,
+        "duracao": 30.69,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c7-mundial-sai-do-rio",
+      "titulo": "2007: o Mundial de jiu-jitsu deixa o Rio e não volta",
+      "categoria": "virada",
+      "de": "c03-long-beach",
+      "ate": "c03-long-beach",
+      "contexto": "O Mundial de jiu-jitsu brasileiro não acontece no Brasil",
+      "revela": "Onze edições no Tijuca Tênis Clube, a mudança para Long Beach em 2007 e o fato de o torneio nunca ter voltado.",
+      "guarda": "Por que o Mundial saiu do Rio e quem pagou a conta.",
+      "resposta_em": "c04-preco",
+      "cta": "Por que o Mundial saiu do Brasil? Há duas versões, e quem pagou a conta foram os brasileiros.",
+      "notas": {
+        "curiosidade": 18,
+        "conversao": 16,
+        "inicio": 12,
+        "surpresa": 8,
+        "relevancia": 9,
+        "clareza": 10,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Funciona sem contexto nenhum e deixa uma pergunta óbvia, respondida na cena seguinte. A nota fica só um pouco acima do corte porque a resposta do vídeo são duas versões, sem explicação oficial: quem clicar recebe o que há, não uma revelação.",
+      "nota": 82,
+      "tempo": {
+        "inicio": 1437.07,
+        "fim": 1469.42,
+        "duracao": 32.35,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c7-bj-penn",
+      "titulo": "O havaiano que virou faixa preta em três anos",
+      "categoria": "fato",
+      "de": "b05-bj-penn",
+      "ate": "b05-bj-penn",
+      "termina": "em cerca de três anos",
+      "contexto": "Mundial de 2000: um havaiano chega ao Rio",
+      "revela": "BJ Penn, 21 anos, começou aos 17 e recebeu a faixa preta em cerca de três anos.",
+      "guarda": "O que ele fez no Mundial semanas depois.",
+      "resposta_em": "b05-bj-penn",
+      "cta": "Faixa preta em três anos, e semanas depois ele sobe no tatame do Mundial. O resultado está no documentário.",
+      "notas": {
+        "curiosidade": 18,
+        "conversao": 16,
+        "inicio": 13,
+        "surpresa": 7,
+        "relevancia": 6,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "Bom começo e boa borda, mas fica curto e a própria cena já anuncia \"o Mundial leva um susto\": metade da resposta vai junto.",
+      "nota": 77,
+      "tempo": {
+        "inicio": 1015.27,
+        "fim": 1031.91,
+        "duracao": 16.64,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c7-racha-alliance",
+      "titulo": "Três lutadores vão atrás do prêmio em dinheiro e a equipe racha",
+      "categoria": "consequencia",
+      "de": "b09-racha",
+      "ate": "b09-racha",
+      "comeca": "Em 2002, surge uma confederação rival",
+      "contexto": "2002: lutadores da Alliance querem prêmio em dinheiro",
+      "revela": "O torneio rival que pagava, a suspensão de três meses (segundo um histórico da equipe) e a saída do grupo.",
+      "guarda": "O que os que saíram fizeram no Mundial, quatro anos depois.",
+      "resposta_em": "b10-titulo-equipes",
+      "cta": "Quatro anos depois, quem saiu da Alliance volta ao Mundial com outra bandeira. O resultado está no documentário.",
+      "notas": {
+        "curiosidade": 17,
+        "conversao": 15,
+        "inicio": 12,
+        "surpresa": 7,
+        "relevancia": 9,
+        "clareza": 7,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Conta o ato e boa parte do resultado no mesmo trecho, e tem nomes demais para quem não acompanha o esporte. O que salva é a chamada.",
+      "nota": 75,
+      "tempo": {
+        "inicio": 1198.04,
+        "fim": 1238.97,
+        "duracao": 40.93,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c7-helio-fora-da-presidencia",
+      "titulo": "A reunião que tirou Hélio Gracie da presidência",
+      "categoria": "segredo",
+      "de": "a02b-robson",
+      "ate": "a02b-robson",
+      "comeca": "Quem presidia era Hélio Gracie",
+      "contexto": "Hélio Gracie presidia a federação de jiu-jitsu do Rio",
+      "revela": "O relato de Carlinhos a Drysdale: Hélio interferia nas lutas, os donos de academia se juntam e elegem Robson. Vai até o aviso de que Carlinhos não estava lá.",
+      "guarda": "O que aconteceu entre o novo presidente e o irmão mais novo, anos depois.",
+      "resposta_em": "a08b-frankenstein",
+      "cta": "O novo presidente também acabaria brigando com um irmão. Essa briga tem um nome: Frankenstein.",
+      "notas": {
+        "curiosidade": 16,
+        "conversao": 13,
+        "inicio": 12,
+        "surpresa": 9,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "O fato mais surpreendente do capítulo, mas é relato de uma pessoa só, que não estava presente e não sabe o ano. Só pode sair com a cena até a última frase, e assim ele se resolve sozinho.",
+      "nota": 73,
+      "tempo": {
+        "inicio": 72.23,
+        "fim": 109,
+        "duracao": 36.77,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "c02-empresa",
+      "motivo": "É o desfecho: responde quem manda no esporte."
+    },
+    {
+      "cena": "c11-olimpiada",
+      "motivo": "\"Por que o jiu-jitsu não é olímpico\" dá visualização, mas a cena responde a própria pergunta. O que sobraria guardar (quem é a empresa dona do Mundial) vem antes no vídeo."
+    },
+    {
+      "cena": "c05b-por-dentro",
+      "motivo": "\"Derrubar Carlinhos\" e as dívidas de Luisinho são acusações de um lado contra pessoa real. Só se sustentam com as duas versões e as ressalvas da cena."
+    },
+    {
+      "cena": "a08b-frankenstein",
+      "motivo": "Tem as melhores frases do capítulo (governador e presidente, Frankenstein), mas começa com \"E a federação do Rio?\", depende de três cenas anteriores e é versão única."
+    },
+    {
+      "cena": "a08c-disciplina",
+      "motivo": "A multa de duzentos quilos de alimentos é ótima curiosidade e nada mais: fecha em si e não puxa para a pergunta do capítulo."
+    },
+    {
+      "cena": "b12-quem-manda",
+      "motivo": "Faz as duas perguntas do capítulo, mas é um resumo dos dez anos e começa com \"Dez anos depois daquele fevereiro\": quem cai de paraquedas não tem o que segurar."
+    }
+  ]
+}
