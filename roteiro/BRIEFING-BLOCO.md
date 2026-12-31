@@ -24,6 +24,16 @@ Você vai pesquisar e escrever UM BLOCO de um capítulo de documentário narrado
 - Um espaço só entre palavras; sem quebra de linha dentro da narração.
 - Anos sempre assim: `[1951|mil novecentos e cinquenta e um]`. Palavras estrangeiras difíceis de ler: `[mostrado|como se fala]`, por exemplo `[Kimura|Quimúra]`. Siglas faladas letra por letra: `[UFC|U F C]`.
 
+## Ganchos e pontos de corte
+
+O capítulo vai render Shorts, e os melhores cortes nascem na escrita. Leia `.claude/skills/documentary-hook-intelligence/SKILL.md` (Modo 1) e `references/exemplos.md`. Em resumo:
+
+- O pedido traz a promessa do capítulo (a pergunta que ele responde). Seu bloco trabalha para ela.
+- Abra uma pergunta e responda algumas cenas depois, não na frase seguinte. Feche dentro do bloco todo laço que abrir, a não ser que o pedido diga para deixá-lo ao bloco seguinte.
+- Uma ou duas cenas do bloco têm de funcionar sozinhas: começam com lugar, data ou nome próprio (não com "ele", "isso", "depois da luta") e terminam numa borda aberta, com a resposta na cena seguinte.
+- Pergunta forte e resposta ficam em cenas separadas. Se dividem a mesma cena, não há onde cortar.
+- A história vem primeiro. Não invente suspense que os fatos não têm, não tire a ressalva de uma fonte para a frase ficar mais forte e não mude a ordem dos acontecimentos.
+
 ## Cenas
 
 - Tipos: `mapa`, `cartao`, `comparacao`, `perfil`, `linha`, `linhagem`, `citacao`. NÃO use `titulo`. Nunca mais de duas cenas seguidas do mesmo tipo.
@@ -42,7 +52,9 @@ Você vai pesquisar e escrever UM BLOCO de um capítulo de documentário narrado
 Escreva o arquivo pedido com exatamente este formato:
 
 ```json
-{ "cenas": [ ... ], "fontes": [ { "titulo": "...", "url": "..." } ], "conferir": [ "..." ] }
+{ "cenas": [ ... ], "fontes": [ { "titulo": "...", "url": "..." } ], "conferir": [ "..." ], "cortes": [ { "de": "b04-...", "ate": "b04-...", "categoria": "cliffhanger", "guarda": "o que fica sem resposta", "resposta_em": "b05-..." } ] }
 ```
+
+`cortes` traz um ou dois candidatos do seu bloco, com a categoria (lista em `references/categorias.md`). São sugestões: a escolha final é feita depois, com o capítulo inteiro.
 
 Valide com `node scripts/validar.mjs <seu arquivo>` e corrija todos os erros. Não edite nenhum arquivo do repositório. Na resposta final, diga só: número de cenas, total de palavras e os 3 pontos mais incertos.

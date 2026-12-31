@@ -4,6 +4,8 @@
 //   node scripts/narrar.mjs 1            narra o capítulo 1
 //   node scripts/narrar.mjs 1 --custo    só mostra quantos caracteres vai gastar
 //   node scripts/narrar.mjs 1 --refazer  ignora o que já foi gravado
+//   node scripts/narrar.mjs 201-en       versão em inglês do episódio 201
+//                                        (voz de "idiomas.en" em narracao.config.json)
 //
 // Precisa da variável ELEVENLABS_API_KEY. A voz fica em narracao.config.json.
 // Cenas cujo texto não mudou não são gravadas (nem cobradas) de novo.
@@ -16,12 +18,19 @@ import { fileURLToPath } from "node:url";
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const numero = process.argv[2];
 const opcoes = new Set(process.argv.slice(3));
-if (!/^\d+$/.test(numero ?? "")) {
+if (!/^\d+(-[a-z]{2})?$/.test(numero ?? "")) {
   console.error("Uso: node scripts/narrar.mjs <número do capítulo> [--custo] [--refazer]");
   process.exit(1);
 }
 
-const config = JSON.parse(readFileSync(join(raiz, "narracao.config.json"), "utf8"));
+const base = JSON.parse(readFileSync(join(raiz, "narracao.config.json"), "utf8"));
+// Versão em outro idioma: a voz (e o que mais vier) de "idiomas.<idioma>".
+const idioma = numero.split("-")[1];
+const config = { ...base, ...(idioma ? base.idiomas?.[idioma] : {}) };
+if (idioma && !base.idiomas?.[idioma]) {
+  console.error(`Falta "idiomas.${idioma}" em narracao.config.json.`);
+  process.exit(1);
+}
 const arquivoCapitulo = join(raiz, "src/capitulos", `capitulo-${numero}.json`);
 const arquivoAudio = join(raiz, "src/capitulos", `capitulo-${numero}.audio.json`);
 const capitulo = JSON.parse(readFileSync(arquivoCapitulo, "utf8"));

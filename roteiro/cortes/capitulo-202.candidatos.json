@@ -1,0 +1,37 @@
+[
+  {
+    "de": "a06-hindu-kush",
+    "ate": "a07-nao-e-montanha",
+    "categoria": "contradicao",
+    "guarda": "se a montanha não torna o país ingovernável, o que exatamente falhou na política, nos recursos e na confiança",
+    "resposta_em": "c10-resposta"
+  },
+  {
+    "de": "a09-relevo-nao-e-destino",
+    "ate": "a09-relevo-nao-e-destino",
+    "categoria": "cliffhanger",
+    "guarda": "qual é a diferença entre realizar um projeto e sustentar uma instituição",
+    "resposta_em": "a10-projeto-instituicao"
+  },
+  {
+    "de": "b08-sigar",
+    "ate": "b09-dependencia",
+    "categoria": "evidencia",
+    "guarda": "se o volume de investimento não mede a capacidade de governar, o que mede, e o que aconteceu quando as condições mudaram",
+    "resposta_em": "b11-longo-prazo"
+  },
+  {
+    "de": "c04-sigar",
+    "ate": "c04-sigar",
+    "categoria": "evidencia",
+    "guarda": "se a queda de 2021 foi política e não só militar, o que isso responde sobre controlar o Afeganistão",
+    "resposta_em": "c10-resposta"
+  },
+  {
+    "de": "c09-cemiterio",
+    "ate": "c09-cemiterio",
+    "categoria": "contradicao",
+    "guarda": "se o relevo não decidiu tudo, qual é a resposta à pergunta do título",
+    "resposta_em": "c10-resposta"
+  }
+]

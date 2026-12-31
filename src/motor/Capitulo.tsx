@@ -17,7 +17,9 @@ import {
   FONTE_TITULO,
   LARGURA,
   MARGEM,
+  VISOR,
 } from "../estilo";
+import { aplicarIdioma, T } from "../textos";
 import type { AudioCapitulo, Capitulo, Cena } from "../tipos";
 import fundos from "../fundos.json";
 import logos from "../logos.json";
@@ -34,6 +36,7 @@ import {
 import { Mapa } from "./cenas/Mapa";
 import { Cidade } from "./cenas/Cidade";
 import { Esquema, Etapas, Quadros, Tabela } from "./cenas/tecnicas";
+import { Atlas, Dossie, Mural, Numero } from "./cenas/latitude";
 import {
   Abertura,
   Alerta,
@@ -53,7 +56,13 @@ import {
   type Trecho,
 } from "./tempo";
 
-export type PropsCapitulo = { capitulo: Capitulo; audio: AudioCapitulo };
+export type PropsCapitulo = {
+  capitulo: Capitulo;
+  audio: AudioCapitulo;
+  // Narrações do mesmo episódio em outros idiomas (ver segundosDaCena).
+  // Sem a legenda queimada: para publicar com várias faixas de áudio e SRT.
+  semLegenda?: boolean;
+};
 
 const desenhar = (cena: Cena, ritmo: Ritmo) => {
   switch (cena.tipo) {
@@ -97,6 +106,14 @@ const desenhar = (cena: Cena, ritmo: Ritmo) => {
       return <Pergunta cena={cena} ritmo={ritmo} />;
     case "encerramento":
       return <Encerramento cena={cena} ritmo={ritmo} />;
+    case "atlas":
+      return <Atlas cena={cena} ritmo={ritmo} />;
+    case "mural":
+      return <Mural cena={cena} ritmo={ritmo} />;
+    case "dossie":
+      return <Dossie cena={cena} ritmo={ritmo} />;
+    case "numero":
+      return <Numero cena={cena} ritmo={ritmo} />;
   }
 };
 
@@ -134,7 +151,9 @@ type CreditoFundo = {
   cor?: boolean;
 };
 const indiceFundos = fundos as Record<string, CreditoFundo>;
-const SEM_FUNDO: Cena["tipo"][] = ["mapa", "titulo", "perfil", "esquema", "tabela", "abertura", "alerta", "radial", "pergunta"];
+const SEM_FUNDO: Cena["tipo"][] = ["mapa", "titulo", "perfil", "esquema", "tabela", "abertura", "alerta", "radial", "pergunta", "atlas", "mural", "dossie", "numero"];
+// Cenas de papel claro: o cabeçalho e o ano trocam para tinta escura.
+const PAPEL: Cena["tipo"][] = ["atlas", "mural", "numero"];
 // Cenas de tela cheia: sem o cabeçalho do capítulo.
 const TELA_CHEIA: Cena["tipo"][] = ["titulo", "abertura", "capa", "encerramento"];
 
@@ -218,8 +237,8 @@ const FundoDaCena: React.FC<{ cena: Cena; duracao: number; indice: number }> = (
         }}
       >
         {dados.credito
-          ? `Imagem: ${dados.credito}`
-          : `Imagem: ${dados.autor} · ${dados.licenca} · Wikimedia Commons`}
+          ? `${T.imagem}: ${dados.credito}`
+          : `${T.imagem}: ${dados.autor} · ${dados.licenca} · ${T.commons}`}
       </div>
     </AbsoluteFill>
   );
@@ -299,12 +318,15 @@ const LogosDaCena: React.FC<{ cena: Cena; ritmo: Ritmo }> = ({ cena, ritmo }) =>
   );
 };
 
-const CenaNaTela: React.FC<{
+export const CenaNaTela: React.FC<{
   trecho: Trecho;
   audio: AudioCapitulo;
   indice: number;
   temaTatico?: boolean;
-}> = ({ trecho, audio, indice, temaTatico }) => {
+  semLegenda?: boolean;
+  // Som curto de passagem no começo da cena (tema do canal).
+  passagem?: boolean;
+}> = ({ trecho, audio, indice, temaTatico, semLegenda, passagem }) => {
   const quadro = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { cena, duracao } = trecho;
@@ -397,10 +419,11 @@ const CenaNaTela: React.FC<{
       ) : null}
       {gravado ? (
         <Sequence from={Math.round((cena.espera ?? 0) * fps)} layout="none">
-          <Audio src={staticFile(gravado.arquivo)} />
+          <Audio src={staticFile(gravado.arquivo)} playbackRate={gravado.ritmo ?? 1} />
         </Sequence>
       ) : null}
-      {legenda ? (
+      {passagem ? <Audio src={staticFile("vox/sfx/whoosh.wav")} volume={0.16} /> : null}
+      {legenda && !semLegenda ? (
         <div
           style={{
             position: "absolute",
@@ -433,7 +456,7 @@ const CenaNaTela: React.FC<{
 };
 
 // Ano no canto: corre do ano da cena anterior até o da cena atual.
-const Ano: React.FC<{ trechos: Trecho[] }> = ({ trechos }) => {
+const Ano: React.FC<{ trechos: Trecho[]; desce?: boolean }> = ({ trechos, desce }) => {
   const quadro = useCurrentFrame();
   const indice = trechos.findIndex(
     (t) => quadro >= t.inicio && quadro < t.inicio + t.duracao,
@@ -461,13 +484,14 @@ const Ano: React.FC<{ trechos: Trecho[] }> = ({ trechos }) => {
       style={{
         position: "absolute",
         right: MARGEM,
-        top: 44,
+        // Com a marca do visor no canto, o ano fica logo abaixo dela.
+        top: desce ? 92 : 44,
         fontFamily: FONTE_TITULO,
         fontWeight: 700,
         fontSize: 76,
-        color: COR.dourado,
+        color: PAPEL.includes(atual.cena.tipo) ? COR.vermelho : COR.dourado,
         fontVariantNumeric: "tabular-nums",
-        textShadow: `0 0 20px ${COR.fundo}`,
+        textShadow: PAPEL.includes(atual.cena.tipo) ? "none" : `0 0 20px ${COR.fundo}`,
       }}
     >
       {texto}
@@ -476,7 +500,7 @@ const Ano: React.FC<{ trechos: Trecho[] }> = ({ trechos }) => {
 };
 
 // Moldura de visor do tema "tatico": cantos em L e coordenadas no alto.
-const Visor: React.FC<{ coordenadas: boolean }> = ({ coordenadas }) => {
+const Visor: React.FC<{ coordenadas: boolean; papel?: boolean }> = ({ coordenadas, papel }) => {
   const c = 34;
   const t = 46;
   const canto = (x: number, y: number, sx: number, sy: number) => (
@@ -507,19 +531,25 @@ const Visor: React.FC<{ coordenadas: boolean }> = ({ coordenadas }) => {
             fontWeight: 500,
             fontSize: 22,
             letterSpacing: 3,
-            color: COR.suave,
+            color: papel ? "#3A3F48" : COR.suave,
           }}
         >
-          LAT 22.9 S / LON 43.2 W
+          {VISOR}
         </div>
       ) : null}
     </AbsoluteFill>
   );
 };
 
-export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
+export const CapituloVideo: React.FC<PropsCapitulo> = ({
+  capitulo,
+  audio,
+  semLegenda,
+}) => {
   // Antes de desenhar qualquer coisa: cores e fonte do tema deste vídeo.
   aplicarTema(capitulo.tema);
+  aplicarIdioma(capitulo.idioma);
+  const canal = capitulo.tema === "latitude";
   // Todo tema de vídeo avulso usa a moldura de visor.
   const tatico = Boolean(capitulo.tema);
   const quadro = useCurrentFrame();
@@ -528,6 +558,10 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
     () => montarLinhaDoTempo(capitulo, audio, fps),
     [capitulo, audio, fps],
   );
+  const cenaAtual =
+    trechos.find((t) => quadro >= t.inicio && quadro < t.inicio + t.duracao) ??
+    trechos[trechos.length - 1];
+  const emPapel = PAPEL.includes(cenaAtual.cena.tipo);
   const naAbertura = trechos.some(
     (t) =>
       TELA_CHEIA.includes(t.cena.tipo) &&
@@ -549,6 +583,8 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
             audio={audio}
             indice={indice}
             temaTatico={tatico}
+            semLegenda={semLegenda}
+            passagem={canal && indice > 0 && trecho.cena.tipo !== "encerramento"}
           />
         </Sequence>
       ))}
@@ -563,7 +599,7 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
             fontSize: tatico ? 22 : 28,
             letterSpacing: tatico ? 3 : 6,
             textTransform: "uppercase",
-            color: COR.suave,
+            color: emPapel ? "#3A3F47" : COR.suave,
           }}
         >
           {capitulo.semNumero ? null : (
@@ -577,8 +613,8 @@ export const CapituloVideo: React.FC<PropsCapitulo> = ({ capitulo, audio }) => {
           {capitulo.titulo}
         </div>
       )}
-      {tatico ? <Visor coordenadas={!naAbertura} /> : null}
-      <Ano trechos={trechos} />
+      {tatico ? <Visor coordenadas={!naAbertura} papel={emPapel} /> : null}
+      <Ano trechos={trechos} desce={tatico} />
       <div
         style={{
           position: "absolute",

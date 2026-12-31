@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const numero = process.argv[2];
 const refazer = process.argv.includes("--refazer");
-if (!/^\d+$/.test(numero ?? "")) {
+if (!/^\d+(-[a-z]{2})?$/.test(numero ?? "")) {
   console.error("Uso: node scripts/fotos.mjs <número do capítulo> [--refazer]");
   process.exit(1);
 }

@@ -1,0 +1,348 @@
+{
+  "numero": 201,
+  "semNumero": true,
+  "tema": "latitude",
+  "idioma": "en",
+  "catalogo": "01.02",
+  "pilar": "Global Power",
+  "titulo": "Why Greenland Matters So Much",
+  "subtitulo": "Channel pilot",
+  "fontes": [
+    {
+      "titulo": "FRUS 1947, vol. III, doc. 414 (Departamento de Estado dos EUA)",
+      "url": "https://history.state.gov/historicaldocuments/frus1947v03/d414"
+    },
+    {
+      "titulo": "Deseret News / AP, 2 mai. 1991: Records show U.S. bid to buy Greenland",
+      "url": "https://www.deseret.com/1991/5/2/18918559/records-show-u-s-bid-to-buy-greenland/"
+    },
+    {
+      "titulo": "National Geographic: a história das tentativas dos EUA de comprar a Groenlândia",
+      "url": "https://www.nationalgeographic.com/history/article/greenland-us-purchase-history-wwii"
+    },
+    {
+      "titulo": "Council on Foreign Relations: Greenland's independence and U.S. interests (Lei de Autogoverno de 2009)",
+      "url": "https://www.cfr.org/article/greenlands-independence-what-would-mean-us-interests"
+    },
+    {
+      "titulo": "Statistics Greenland: população em 1º de janeiro de 2026",
+      "url": "https://stat.gl/publ/en/BE/202601/contents/Population estimates.htm"
+    },
+    {
+      "titulo": "Conselho Nórdico: Facts about Greenland",
+      "url": "https://www.norden.org/en/information/facts-about-Greenland"
+    },
+    {
+      "titulo": "U.S. Space Force, 6 abr. 2023: Thule Air Base gets new name",
+      "url": "https://www.spaceforce.mil/News/Article/3355840"
+    },
+    {
+      "titulo": "Lex.dk (enciclopédia dinamarquesa): Pituffik Space Base",
+      "url": "https://lex.dk/Pituffik_Space_Base"
+    },
+    {
+      "titulo": "NPR, 6 abr. 2021: A row over rare earth deposits could bring down Greenland's government",
+      "url": "https://www.npr.org/2021/04/06/984768012/a-row-over-rare-earth-deposits-could-bring-down-greenlands-government"
+    }
+  ],
+  "conferir": [
+    "Parcela sob gelo: o Conselho Nórdico diz quase 80%; o Statistics Greenland, cerca de 81%. A narração diz cerca de quatro quintos.",
+    "População: 56.740 em 1º de janeiro de 2026 (Statistics Greenland); atualizar se sair número novo.",
+    "A oferta de 1946: a maioria das fontes atribui a Byrnes (telegrama no FRUS); o History.com cita William Trimble. Não há resposta formal da Dinamarca nos arquivos: o roteiro diz só que o negócio nunca saiu.",
+    "Thule: a Wikipedia dá obras de 1951 a 1953; a enciclopédia dinamarquesa diz que a base ficou pronta em 1952. O roteiro cita só o acordo de 1951.",
+    "2025 e depois: em janeiro de 2026 a Chatham House já discutia um acordo-quadro de Washington sobre a Groenlândia, que não pesquisei. Atualizar a última cena da linha do tempo antes de publicar."
+  ],
+  "youtube": {
+    "titulos": [
+      "Why Greenland Matters So Much",
+      "Why the US Has Wanted Greenland Since 1946",
+      "Greenland: The Almost Empty Island Everyone Wants"
+    ],
+    "descricao": "In 1946, the United States offered 100 million dollars in gold for Greenland. Almost eighty years later, the island is still at the center of the contest for the Arctic. In this Latitude Zero pilot: the size of the island, its place on the map, Pituffik Space Base, rare earths and the timeline of American interest.",
+    "tags": [
+      "Greenland",
+      "geopolitics",
+      "Arctic",
+      "Pituffik",
+      "Thule",
+      "rare earths",
+      "Denmark",
+      "United States",
+      "documentary",
+      "Latitude Zero"
+    ]
+  },
+  "miniatura": {
+    "texto": "Why everyone wants Greenland",
+    "destaque": "Greenland",
+    "fundo": "Nuuk city below Sermitsiaq.JPG",
+    "selo": "Pilot"
+  },
+  "cortes": [
+    {
+      "id": "c201-ouro",
+      "titulo": "The US offered $100 million in gold for Greenland",
+      "cenas": [
+        "p01"
+      ],
+      "contexto": "1946: a secret US proposal to Denmark",
+      "chamada": "Why pay a hundred million in gold for an island covered in ice? There are three reasons, and the first is on the map. The full episode is on Latitude Zero."
+    }
+  ],
+  "cenas": [
+    {
+      "id": "p01",
+      "tipo": "dossie",
+      "ano": 1946,
+      "narracao": "December 1946. In New York, the American Secretary of State makes the Danish foreign minister an offer that would stay secret for decades: one hundred million dollars in gold for Greenland. The deal never happened. But the question remained: why is this island worth so much?",
+      "cabecalho": "Department of State",
+      "assunto": "Subject: Greenland",
+      "carimbo": "Secret",
+      "quandoCarimbo": "secret for decades",
+      "origem": "FRUS 1947, vol. III",
+      "linhas": [
+        {
+          "texto": "NEW YORK, DECEMBER 14, 1946",
+          "quando": "In New York"
+        },
+        {
+          "texto": "FROM: SECRETARY BYRNES",
+          "quando": "the American Secretary of State"
+        },
+        {
+          "texto": "TO: MINISTER RASMUSSEN, DENMARK",
+          "quando": "the Danish foreign minister"
+        },
+        {
+          "texto": "PROPOSAL: PURCHASE OF GREENLAND",
+          "quando": "an offer"
+        },
+        {
+          "texto": "PRICE: US$ 100,000,000 IN GOLD",
+          "quando": "one hundred million dollars in gold"
+        },
+        {
+          "texto": "STATUS: NO AGREEMENT",
+          "quando": "The deal never happened"
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "tipo": "titulo",
+      "numero": 201,
+      "rotulo": "Global Power",
+      "titulo": "Why Greenland Matters So Much",
+      "subtitulo": "Channel pilot",
+      "duracao": 5
+    },
+    {
+      "id": "p03",
+      "tipo": "numero",
+      "marco": "The world's largest island",
+      "narracao": "Greenland is the largest island in the world: more than two million square kilometers, about four fifths of it under ice. And almost nobody lives there: close to fifty-seven thousand people, in a self-governing territory that belongs to the Kingdom of Denmark.",
+      "rotulo": "square kilometers",
+      "valor": "2,166,086",
+      "quandoValor": "more than two million",
+      "legenda": "The world's largest island",
+      "fonte": "Statistics Greenland; Nordic Council",
+      "itens": [
+        {
+          "texto": "about 80% under ice",
+          "quando": "about four fifths"
+        },
+        {
+          "texto": "56,740 inhabitants (2026)",
+          "quando": "close to fifty-seven thousand people"
+        },
+        {
+          "texto": "self-governing territory of Denmark",
+          "quando": "in a self-governing territory"
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "tipo": "atlas",
+      "marco": "The map from above",
+      "narracao": "Now look at the map. Greenland sits on the shortest path between North America and Russia. And together with Iceland and the United Kingdom, it forms the passage that Russia's Northern Fleet must cross to reach the Atlantic.",
+      "titulo": "The North Atlantic passage",
+      "vista": {
+        "lon": -22,
+        "lat": 67,
+        "escala": 2.2
+      },
+      "ate": {
+        "lon": -16,
+        "lat": 64,
+        "escala": 2.7
+      },
+      "paises": [
+        {
+          "nome": "Greenland",
+          "rotulo": "Greenland",
+          "quando": "Greenland sits"
+        },
+        {
+          "nome": "Iceland",
+          "rotulo": "Iceland",
+          "quando": "together with Iceland"
+        },
+        {
+          "nome": "United Kingdom",
+          "rotulo": "United Kingdom",
+          "quando": "the United Kingdom"
+        }
+      ],
+      "mares": [
+        {
+          "nome": "Atlantic Ocean",
+          "coord": [
+            -36,
+            50
+          ]
+        }
+      ],
+      "lugares": [
+        {
+          "nome": "Murmansk",
+          "coord": [
+            33.08,
+            68.97
+          ],
+          "quando": "Russia's Northern Fleet",
+          "destaque": true
+        }
+      ],
+      "rotas": [
+        {
+          "pontos": [
+            [
+              33.1,
+              69.2
+            ],
+            [
+              20,
+              73
+            ],
+            [
+              2,
+              70
+            ],
+            [
+              -9,
+              65.5
+            ],
+            [
+              -16,
+              60
+            ],
+            [
+              -27,
+              52
+            ]
+          ],
+          "quando": "it forms the passage",
+          "ate": "reach the Atlantic",
+          "navio": true
+        }
+      ]
+    },
+    {
+      "id": "p05",
+      "tipo": "mural",
+      "ano": 1951,
+      "marco": "The base at the top of the world",
+      "narracao": "That is why the United States has been there since the Cold War. A defense agreement in 1951 opened the way for Thule Air Base, in the island's northwest. Today it is called Pituffik, belongs to the Space Force, and watches for missiles and satellites.",
+      "titulo": "The base at the top of the world",
+      "data": {
+        "pequeno": "defense agreement",
+        "grande": "1951",
+        "quando": "A defense agreement"
+      },
+      "pecas": [
+        {
+          "foto": "Thule Air Base aerial view.jpg",
+          "legenda": "Thule",
+          "quando": "Thule Air Base"
+        },
+        {
+          "nota": "Since April 6, 2023: Pituffik Space Base",
+          "quando": "Today it is called Pituffik"
+        },
+        {
+          "foto": "Amalgam Dart 21-02 210323-F-ID757-1001.jpg",
+          "legenda": "Thule runway, 2021",
+          "quando": "watches for missiles"
+        }
+      ]
+    },
+    {
+      "id": "p06",
+      "tipo": "cartao",
+      "ano": 2026,
+      "marco": "Under the ice",
+      "fundo": "Narsaq vue aérienne.jpg",
+      "narracao": "There is a second reason, under the ground. In the south of the island lie some of the largest undeveloped rare earth deposits in the world: the minerals behind magnets, electric motors and weapons. And as Arctic ice retreats, new shipping routes pass right alongside.",
+      "rotulo": "Resources",
+      "titulo": "What lies under the ice",
+      "itens": [
+        {
+          "texto": "Rare earths: Kvanefjeld and Tanbreez, in the south",
+          "quando": "rare earth deposits"
+        },
+        {
+          "texto": "Uses: magnets, electric motors, weapons",
+          "quando": "the minerals behind magnets"
+        },
+        {
+          "texto": "New Arctic shipping routes",
+          "quando": "new shipping routes"
+        }
+      ]
+    },
+    {
+      "id": "p07",
+      "tipo": "linha",
+      "marco": "Eighty years of interest",
+      "narracao": "American interest never went away. In 1946, the offer in gold. In 1951, the defense agreement. In 2009, Greenland won self-government and the right to decide its own independence. And in 2019, and again in 2025, Washington went back to talking about taking the island.",
+      "titulo": "Eighty years of interest",
+      "eventos": [
+        {
+          "ano": "1946",
+          "texto": "Offer of US$ 100 million in gold",
+          "quando": "the offer in gold"
+        },
+        {
+          "ano": "1951",
+          "texto": "Defense agreement with Denmark",
+          "quando": "the defense agreement"
+        },
+        {
+          "ano": "2009",
+          "texto": "Self-government and the right to independence",
+          "quando": "won self-government"
+        },
+        {
+          "ano": "2019",
+          "texto": "Washington talks about buying the island",
+          "quando": "And in 2019"
+        },
+        {
+          "ano": "2025",
+          "texto": "The subject returns",
+          "quando": "again in 2025"
+        }
+      ]
+    },
+    {
+      "id": "p08",
+      "tipo": "encerramento",
+      "narracao": "Position, minerals and routes: that is what makes an almost empty island one of the most contested places on the planet. And the final word belongs to the people who live there. In the next episode: the global race for the Arctic.",
+      "titulo": "Position · Minerals · Routes",
+      "frase": "Next episode: the global race for the Arctic",
+      "palavra": "LATITUDE ZERO",
+      "quandoPalavra": "In the next episode"
+    }
+  ]
+}

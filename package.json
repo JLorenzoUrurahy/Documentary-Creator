@@ -9,8 +9,15 @@
   },
   "private": true,
   "dependencies": {
+    "@fontsource/abril-fatface": "^6.0.0",
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/archivo-black": "^6.0.0",
+    "@fontsource/bodoni-moda": "^6.0.0",
+    "@fontsource/courier-prime": "^6.0.0",
     "@fontsource/inter": "^5.3.0",
+    "@fontsource/libre-caslon-text": "^6.0.0",
     "@fontsource/oswald": "^5.3.0",
+    "@fontsource/permanent-marker": "^6.0.0",
     "@fontsource/space-grotesk": "^5.3.1",
     "@react-three/fiber": "^9.8.2",
     "@remotion/cli": "4.0.543",
@@ -44,9 +51,16 @@
     "lint": "eslint src && tsc",
     "narrar": "node scripts/narrar.mjs",
     "roteiro": "node scripts/roteiro.mjs",
+    "cortes": "node scripts/cortes.mjs",
+    "creditos": "node scripts/creditos.mjs",
     "juntar": "bash scripts/juntar.sh",
     "fotos": "node scripts/fotos.mjs",
-    "fundos": "node scripts/fundos.mjs"
+    "fundos": "node scripts/fundos.mjs",
+    "registrar": "node scripts/registrar.mjs",
+    "catalogo": "node scripts/catalogo.mjs",
+    "dublagem": "node scripts/dublagem.mjs",
+    "youtube": "node scripts/youtube.mjs",
+    "legenda": "node scripts/legenda.mjs"
   },
   "allowScripts": {
     "esbuild": false

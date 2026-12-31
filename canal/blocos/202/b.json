@@ -1,0 +1,565 @@
+{
+  "cenas": [
+    {
+      "id": "b01-sem-litoral",
+      "tipo": "atlas",
+      "marco": "Uma fronteira que não isola",
+      "narracao": "A ausência de litoral também merece atenção. Um produto que chega de outro continente precisa atravessar outras jurisdições para alcançar um mercado afegão por terra. Isso significa que relações com países vizinhos não são apenas temas de diplomacia. Elas fazem parte das condições materiais sob as quais vivem empresas, agricultores e consumidores. Dependência, nesse contexto, não quer dizer que o país seja incapaz de escolher seu futuro. Quer dizer que certas escolhas têm consequências que ultrapassam a fronteira. Uma disputa comercial, uma restrição financeira ou uma mudança na política de trânsito pode afetar os preços e os mercados do outro lado.",
+      "titulo": "Um país sem saída para o mar",
+      "vista": {
+        "lon": 64,
+        "lat": 28,
+        "escala": 3.6
+      },
+      "ate": {
+        "lon": 66,
+        "lat": 29.5,
+        "escala": 4.6
+      },
+      "paises": [
+        {
+          "nome": "Afghanistan",
+          "rotulo": "Afeganistão",
+          "quando": "A ausência de litoral",
+          "em": [
+            64.6,
+            32.0
+          ]
+        },
+        {
+          "nome": "Pakistan",
+          "rotulo": "Paquistão",
+          "quando": "atravessar outras jurisdições",
+          "em": [
+            68.5,
+            27.5
+          ]
+        },
+        {
+          "nome": "Iran",
+          "rotulo": "Irã",
+          "quando": "com países vizinhos",
+          "em": [
+            53.5,
+            32
+          ]
+        },
+        {
+          "nome": "Turkmenistan",
+          "rotulo": "Turcomenistão",
+          "quando": "temas de diplomacia",
+          "em": [
+            58.5,
+            38.6
+          ]
+        },
+        {
+          "nome": "Uzbekistan",
+          "rotulo": "Uzbequistão",
+          "quando": "condições materiais",
+          "em": [
+            64,
+            45
+          ]
+        },
+        {
+          "nome": "Tajikistan",
+          "rotulo": "Tajiquistão",
+          "quando": "ultrapassam a fronteira",
+          "em": [
+            77,
+            39.8
+          ]
+        },
+        {
+          "nome": "China",
+          "rotulo": "China",
+          "quando": "política de trânsito"
+        }
+      ],
+      "mares": [
+        {
+          "nome": "Mar Arábico",
+          "coord": [
+            63,
+            20.5
+          ]
+        }
+      ],
+      "lugares": [
+        {
+          "nome": "Cabul",
+          "coord": [
+            69.17,
+            34.53
+          ],
+          "quando": "um mercado afegão",
+          "destaque": true
+        }
+      ],
+      "rotas": [
+        {
+          "pontos": [
+            [
+              58,
+              15
+            ],
+            [
+              62,
+              20
+            ],
+            [
+              66.6,
+              24.6
+            ]
+          ],
+          "quando": "chega de outro continente",
+          "ate": "precisa atravessar",
+          "navio": true
+        },
+        {
+          "pontos": [
+            [
+              66.9,
+              24.9
+            ],
+            [
+              68.4,
+              27.7
+            ],
+            [
+              71.5,
+              30.2
+            ],
+            [
+              71.6,
+              34.0
+            ],
+            [
+              69.17,
+              34.53
+            ]
+          ],
+          "quando": "atravessar outras jurisdições",
+          "ate": "por terra",
+          "cheia": true
+        }
+      ],
+      "marca": {
+        "texto": "SEM MAR",
+        "coord": [
+          65.5,
+          35.3
+        ],
+        "quando": "também merece atenção"
+      }
+    },
+    {
+      "id": "b02-interdependencia",
+      "tipo": "comparacao",
+      "narracao": "O mesmo vale para os vizinhos. A estabilidade econômica afegã e a circulação de pessoas e mercadorias também interessam a governos e comunidades de países próximos. A relação é de interdependência, ainda que os países tenham graus muito diferentes de poder e recursos. Vista assim, a posição afegã não é simplesmente uma desvantagem. Ela criou possibilidades históricas de interação. O problema aparece quando conexões econômicas e diplomáticas se tornam subordinadas a disputas políticas mais amplas, sem instituições capazes de preservar as necessidades da sociedade no meio dessas mudanças.",
+      "titulo": "Interdependência",
+      "fundo": "Inside the Afghan customs and border patrol station at Torkham.jpg",
+      "rodape": "Ao fundo: alfândega de Torkham, fronteira com o Paquistão, 2013",
+      "rodapeQuando": "comunidades de países próximos",
+      "esquerda": {
+        "titulo": "A posição como ponte",
+        "tom": "bom",
+        "itens": [
+          {
+            "texto": "estabilidade afegã interessa aos vizinhos",
+            "quando": "estabilidade econômica afegã"
+          },
+          {
+            "texto": "circulação de pessoas e mercadorias",
+            "quando": "pessoas e mercadorias"
+          },
+          {
+            "texto": "poder e recursos em graus diferentes",
+            "quando": "de interdependência"
+          },
+          {
+            "texto": "possibilidades históricas de interação",
+            "quando": "possibilidades históricas"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "Quando vira problema",
+        "tom": "ruim",
+        "itens": [
+          {
+            "texto": "conexões subordinadas a disputas maiores",
+            "quando": "se tornam subordinadas"
+          },
+          {
+            "texto": "sem instituições que protejam a sociedade",
+            "quando": "sem instituições capazes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03-imperios",
+      "tipo": "mural",
+      "marco": "A história das fronteiras",
+      "narracao": "O território afegão não nasceu como um vazio à espera de uma potência estrangeira. Durante séculos, suas cidades participaram de redes comerciais e culturais importantes. Ao longo da formação do Estado moderno, alianças locais, disputas regionais e pressões externas influenciaram o equilíbrio de poder. No século dezenove, a rivalidade entre os impérios Britânico e Russo ajudou a transformar a região em peça de uma disputa maior. Disputar influência, entretanto, não equivalia a conseguir construir instituições aceitas pelos afegãos.",
+      "titulo": "Fronteiras são construções políticas",
+      "data": {
+        "pequeno": "século",
+        "grande": "XIX",
+        "quando": "No século dezenove"
+      },
+      "pecas": [
+        {
+          "nota": "Cidades em redes comerciais e culturais",
+          "quando": "redes comerciais"
+        },
+        {
+          "nota": "Alianças, disputas e pressões externas",
+          "quando": "alianças locais"
+        },
+        {
+          "foto": "Afghanistan - a map LOC 2004629229.jpg",
+          "legenda": "Mapa de 1878",
+          "quando": "impérios Britânico e Russo"
+        },
+        {
+          "foto": "Great Game cartoon from 1878.jpg",
+          "legenda": "Charge de Tenniel, 1878",
+          "quando": "uma disputa maior"
+        },
+        {
+          "nota": "Influência não é instituição aceita",
+          "quando": "não equivalia"
+        }
+      ]
+    },
+    {
+      "id": "b04-intervencoes",
+      "tipo": "linha",
+      "narracao": "No século vinte, outras intervenções se somaram a essa história. A União Soviética entrou no Afeganistão em [1979|mil novecentos e setenta e nove] e retirou suas forças em [1989|mil novecentos e oitenta e nove]. Mais tarde, os Estados Unidos e aliados intervieram após os atentados de [2001|dois mil e um]. Os objetivos e contextos foram distintos. A lição comparativa não é que todos os episódios sejam idênticos, mas que o poder externo encontra limites quando não consegue estabelecer um arranjo político sustentável.",
+      "titulo": "Intervenções externas",
+      "eventos": [
+        {
+          "ano": "1979",
+          "texto": "União Soviética entra no Afeganistão",
+          "quando": "A União Soviética entrou"
+        },
+        {
+          "ano": "1989",
+          "texto": "Retirada das forças soviéticas",
+          "quando": "retirou suas forças"
+        },
+        {
+          "ano": "2001",
+          "texto": "Estados Unidos e aliados intervêm",
+          "quando": "os Estados Unidos e aliados"
+        }
+      ],
+      "rodape": "Contextos distintos, o mesmo limite: falta de arranjo político sustentável",
+      "rodapeQuando": "o poder externo"
+    },
+    {
+      "id": "b05-moscou",
+      "tipo": "mural",
+      "ano": 1979,
+      "marco": "A experiência soviética",
+      "narracao": "No contexto da Guerra Fria, uma nova disputa transformou a posição do país. Em [1979|mil novecentos e setenta e nove], a União Soviética interveio no Afeganistão em meio a uma crise política e à intensificação dos conflitos internos. Moscou pretendia preservar um governo aliado em sua fronteira meridional. Segundo a historiografia diplomática americana, o episódio se tornou um ponto de ruptura nas relações entre as superpotências.",
+      "titulo": "A intervenção soviética",
+      "data": {
+        "pequeno": "URSS",
+        "grande": "1979",
+        "quando": "Em 1979"
+      },
+      "pecas": [
+        {
+          "foto": "RIAN archive 21225 On watch.jpg",
+          "legenda": "Soldado soviético no Afeganistão",
+          "quando": "a União Soviética interveio"
+        },
+        {
+          "foto": "Day after Saur revolution in Kabul (773).jpg",
+          "legenda": "Cabul, abril de 1978",
+          "quando": "uma crise política"
+        },
+        {
+          "nota": "Moscou: preservar um governo aliado na fronteira sul",
+          "quando": "Moscou pretendia preservar"
+        },
+        {
+          "nota": "Ponto de ruptura entre as superpotências",
+          "quando": "ponto de ruptura"
+        }
+      ]
+    },
+    {
+      "id": "b06-camadas",
+      "tipo": "comparacao",
+      "narracao": "A intervenção prolongou e internacionalizou um conflito cuja origem não podia ser reduzida às intenções soviéticas. Havia projetos políticos rivais dentro do próprio Afeganistão. Outros governos apoiaram adversários de Moscou. Dessa maneira, a competição externa se ligou a disputas internas, tornando ainda mais difícil imaginar uma saída que não dependesse das decisões das grandes potências.",
+      "titulo": "Um conflito, duas camadas",
+      "fundo": "Reagan sitting with people from the Afghanistan-Pakistan region in February 1983.jpg",
+      "rodape": "Ao fundo: Reagan recebe delegação afegã na Casa Branca, fevereiro de 1983",
+      "rodapeQuando": "Outros governos apoiaram",
+      "esquerda": {
+        "titulo": "Dentro do país",
+        "tom": "neutro",
+        "itens": [
+          {
+            "texto": "origem além das intenções soviéticas",
+            "quando": "intenções soviéticas"
+          },
+          {
+            "texto": "projetos políticos rivais",
+            "quando": "projetos políticos rivais"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "Fora do país",
+        "tom": "neutro",
+        "itens": [
+          {
+            "texto": "outros governos apoiam adversários de Moscou",
+            "quando": "adversários de Moscou"
+          },
+          {
+            "texto": "competição externa ligada às disputas internas",
+            "quando": "a competição externa"
+          },
+          {
+            "texto": "saída nas mãos das grandes potências",
+            "quando": "das grandes potências"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b07-retirada",
+      "tipo": "cartao",
+      "ano": 1989,
+      "narracao": "Em [1989|mil novecentos e oitenta e nove], terminou a presença soviética direta no país. As tensões políticas afegãs, entretanto, não desapareceram com ela. Essa distinção ajuda a compreender os acontecimentos posteriores. A retirada de uma potência é uma transformação em uma dimensão específica do conflito; não equivale automaticamente ao surgimento de instituições compartilhadas e de uma autoridade reconhecida pela sociedade. É um erro tratar essa experiência como uma repetição exata da que surgiria no século seguinte. Eram governos, circunstâncias internacionais e projetos distintos. O paralelo está na dificuldade de transformar apoio externo em sustentabilidade política.",
+      "rotulo": "Retirada soviética",
+      "titulo": "Sair não é construir",
+      "destaque": "1989",
+      "fundo": "RIAN archive 644463 First stage in the Soviet troop withdrawal from Afghanistan.jpg",
+      "itens": [
+        {
+          "texto": "fim da presença soviética direta",
+          "quando": "presença soviética direta"
+        },
+        {
+          "texto": "as tensões políticas afegãs continuam",
+          "quando": "não desapareceram"
+        },
+        {
+          "texto": "retirada não cria instituições compartilhadas",
+          "quando": "instituições compartilhadas"
+        },
+        {
+          "texto": "não é repetição do século seguinte",
+          "quando": "uma repetição exata"
+        },
+        {
+          "texto": "paralelo: apoio externo sem sustentabilidade política",
+          "quando": "O paralelo está"
+        }
+      ]
+    },
+    {
+      "id": "b08-sigar",
+      "tipo": "dossie",
+      "marco": "O custo de criar um Estado",
+      "narracao": "O apoio internacional posterior a [2001|dois mil e um] buscou estabelecer instituições representativas, forças de segurança e serviços públicos. Houve avanços reais em diferentes áreas. Mas a capacidade de entregar projetos e a capacidade de criar um Estado duradouro não são a mesma coisa. O órgão americano encarregado de fiscalizar a reconstrução, conhecido como [SIGAR|Sígar], avaliou que os esforços não conseguiram cumprir plenamente seus objetivos de governança. O relatório aponta problemas de corrupção, legitimidade e avaliação insuficiente dos resultados.",
+      "cabecalho": "SIGAR",
+      "assunto": "Assunto: reconstrução do Afeganistão",
+      "carimbo": "Relatório",
+      "quandoCarimbo": "O relatório aponta",
+      "origem": "SIGAR, Why the Afghan Government Collapsed, nov. 2022",
+      "linhas": [
+        {
+          "texto": "APOIO INTERNACIONAL A PARTIR DE 2001",
+          "quando": "posterior a 2001"
+        },
+        {
+          "texto": "METAS: INSTITUIÇÕES, SEGURANÇA, SERVIÇOS PÚBLICOS",
+          "quando": "instituições representativas"
+        },
+        {
+          "texto": "AVANÇOS REAIS EM DIFERENTES ÁREAS",
+          "quando": "Houve avanços reais"
+        },
+        {
+          "texto": "ÓRGÃO: FISCALIZAÇÃO DA RECONSTRUÇÃO (EUA)",
+          "quando": "fiscalizar a reconstrução"
+        },
+        {
+          "texto": "GOVERNANÇA: OBJETIVOS NÃO CUMPRIDOS PLENAMENTE",
+          "quando": "objetivos de governança"
+        },
+        {
+          "texto": "PROBLEMA: CORRUPÇÃO",
+          "quando": "problemas de corrupção"
+        },
+        {
+          "texto": "PROBLEMA: LEGITIMIDADE",
+          "quando": "legitimidade e avaliação"
+        },
+        {
+          "texto": "PROBLEMA: AVALIAÇÃO INSUFICIENTE DOS RESULTADOS",
+          "quando": "insuficiente dos resultados"
+        }
+      ]
+    },
+    {
+      "id": "b09-dependencia",
+      "tipo": "etapas",
+      "narracao": "Imagine uma administração que dispõe de equipamentos e financiamento, mas depende de estruturas externas para sustentar funções essenciais. Enquanto o financiamento permanece, várias atividades podem continuar. Quando as condições mudam, torna-se visível quais capacidades estavam incorporadas às instituições e quais ainda eram dependentes. Essa distinção ajuda a explicar por que números de investimento, sozinhos, não medem a capacidade de governar.",
+      "rotulo": "Imagine",
+      "titulo": "O teste da dependência",
+      "ultimaVermelha": true,
+      "etapas": [
+        {
+          "nome": "Recursos",
+          "texto": "equipamentos e financiamento",
+          "quando": "equipamentos e financiamento"
+        },
+        {
+          "nome": "Dependência",
+          "texto": "funções essenciais sustentadas de fora",
+          "quando": "estruturas externas"
+        },
+        {
+          "nome": "Continuidade",
+          "texto": "com financiamento, as atividades seguem",
+          "quando": "o financiamento permanece"
+        },
+        {
+          "nome": "Mudança",
+          "texto": "aparece o que era próprio e o que era dependente",
+          "quando": "as condições mudam"
+        },
+        {
+          "nome": "Medida",
+          "texto": "investimento não mede capacidade de governar",
+          "quando": "números de investimento"
+        }
+      ]
+    },
+    {
+      "id": "b10-custos",
+      "tipo": "tabela",
+      "marco": "A sustentação cotidiana das instituições",
+      "narracao": "Uma instituição tem um custo inicial e um custo de continuidade. No começo, é necessário organizar instalações, equipamentos e pessoal. No futuro, salários precisam ser pagos, serviços de comunicação têm de funcionar e sistemas administrativos precisam ser atualizados. Se o dinheiro que mantém essa estrutura vem principalmente do exterior, nasce uma vulnerabilidade que os indicadores de curto prazo nem sempre revelam. O governo afegão construído ao longo de duas décadas depois de [2001|dois mil e um] enfrentou precisamente a dificuldade de criar uma base de funcionamento que sobrevivesse à redução do apoio internacional. O [SIGAR|Sígar], responsável por fiscalizar a reconstrução financiada pelos Estados Unidos, examinou essa dependência em sua análise do colapso.",
+      "titulo": "O que custa manter uma instituição",
+      "colunas": [
+        "Despesa",
+        "Tipo de custo"
+      ],
+      "linhas": [
+        {
+          "celulas": [
+            "Instalações, equipamentos e pessoal",
+            "inicial"
+          ],
+          "quando": "organizar instalações"
+        },
+        {
+          "celulas": [
+            "Salários",
+            "continuidade"
+          ],
+          "quando": "salários precisam"
+        },
+        {
+          "celulas": [
+            "Serviços de comunicação",
+            "continuidade"
+          ],
+          "quando": "serviços de comunicação"
+        },
+        {
+          "celulas": [
+            "Sistemas administrativos",
+            "continuidade"
+          ],
+          "quando": "sistemas administrativos"
+        },
+        {
+          "celulas": [
+            "Dinheiro vindo do exterior",
+            "vulnerabilidade"
+          ],
+          "quando": "principalmente do exterior",
+          "alerta": true
+        },
+        {
+          "celulas": [
+            "Redução do apoio internacional",
+            "a base sobrevive?"
+          ],
+          "quando": "redução do apoio internacional",
+          "alerta": true
+        }
+      ],
+      "rodape": "Fonte: SIGAR, análise do colapso do governo afegão (2022)",
+      "rodapeQuando": "examinou essa dependência"
+    },
+    {
+      "id": "b11-longo-prazo",
+      "tipo": "lista",
+      "narracao": "O relatório não diz que todas as conquistas tenham sido ilusórias. Instituições frágeis podem oferecer serviços importantes e alterar a trajetória de milhares de pessoas. Mas existe uma pergunta diferente: o que acontece com o serviço quando as condições que permitiam oferecê-lo mudam abruptamente? Ao observar um orçamento, portanto, precisamos pensar além do volume total de dinheiro disponível. A questão é se recursos, competências profissionais e decisões administrativas estão conectados a estruturas capazes de durar. É aí que o longo prazo se separa dos resultados imediatos.",
+      "rotulo": "Longo prazo",
+      "titulo": "O que o orçamento não mostra",
+      "marca": "barra",
+      "fundo": "Young female students at Samangan.jpg",
+      "itens": [
+        {
+          "texto": "Nem toda conquista foi ilusória",
+          "quando": "conquistas tenham sido"
+        },
+        {
+          "texto": "Serviços que mudam milhares de trajetórias",
+          "quando": "milhares de pessoas"
+        },
+        {
+          "texto": "E se as condições mudarem de repente?",
+          "destaque": "de repente",
+          "quando": "mudam abruptamente"
+        },
+        {
+          "texto": "Olhar além do volume de dinheiro",
+          "quando": "além do volume total"
+        },
+        {
+          "texto": "Recursos, competências e decisões conectados",
+          "quando": "competências profissionais"
+        },
+        {
+          "texto": "Estruturas capazes de durar",
+          "destaque": "durar",
+          "quando": "capazes de durar"
+        }
+      ]
+    }
+  ],
+  "conferir": [
+    "b08 (SEG008): a narração diz que o relatório do SIGAR aponta 'avaliação insuficiente dos resultados'; a matriz de evidências do roteiro resume a mesma fonte (S001) como 'compreensão incompleta da economia política'. Conferir no relatório qual formulação ele usa. O dossiê cita como origem 'Why the Afghan Government Collapsed' (nov. 2022), a única fonte SIGAR do roteiro.",
+    "b01: os nomes dos seis vizinhos (Paquistão, Irã, Turcomenistão, Uzbequistão, Tajiquistão, China) e o Mar Arábico aparecem no mapa, mas não são ditos na narração (são geografia de S003). A rota desenhada (mar até a costa do Paquistão e daí por terra até Cabul, pelo corredor de Torkham) é ilustrativa de um trânsito civil, sem nome de porto: confirmar se o dono quer esse corredor ou outro.",
+    "b05: a foto 'Day after Saur revolution in Kabul' mostra Cabul em abril de 1978 (golpe citado em S004), não 1979: a legenda diz o ano. A foto 'RIAN archive 21225 On watch' (soldado soviético em estrada afegã) não tem data no Commons: a legenda vai sem ano. A direção pede 'ruas e reuniões públicas'; não achei foto livre de reunião pública de 1979.",
+    "b06: o fundo é Reagan com um grupo afegão na Casa Branca em fevereiro de 1983 (domínio público); o Commons descreve o grupo como 'pessoas da região Afeganistão-Paquistão'. O rodapé diz 'delegação afegã': conferir. A narração não cita os EUA nesse trecho ('outros governos').",
+    "b07: a narração fala do fim da presença soviética em 1989; o fundo é da primeira etapa da retirada (RIA Novosti, 1988 segundo o Commons). A foto da última coluna cruzando a fronteira em 1989 (RIAN archive 58833) é em pé e pequena (749 px). O cartão mostra '1989' em destaque sobre uma foto de 1988.",
+    "b03: 'No século dezenove' ficou por extenso como no roteiro; na tela o mural mostra 'século XIX'. O mapa (Jackson & Wyndham, Nova York, 1878) e a charge de Tenniel (1878) não são citados na narração; servem de documento de época da rivalidade anglo-russa.",
+    "b11: 'O relatório não diz que todas as conquistas tenham sido ilusórias' é leitura do roteiro sobre o SIGAR; conferir se o relatório sustenta. O fundo (alunas em Samangan, sem data no Commons) é ambientação.",
+    "b02: fundo é a alfândega afegã de Torkham em 24 de abril de 2013 (foto militar americana, domínio público), época da República, não a situação atual da fronteira."
+  ],
+  "cortes": [
+    {
+      "de": "b08-sigar",
+      "ate": "b09-dependencia",
+      "categoria": "evidencia",
+      "guarda": "se o volume de investimento não mede a capacidade de governar, o que mede, e o que aconteceu quando as condições mudaram",
+      "resposta_em": "b11-longo-prazo"
+    }
+  ]
+}

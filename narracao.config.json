@@ -2,5 +2,34 @@
   "voz": "dX7gRq1dIvLTgUaWpEFn",
   "nomeDaVoz": "Rafael Valente - Brazilian Professional Narrator",
   "modelo": "eleven_multilingual_v2",
-  "ajustes": { "stability": 0.5, "similarity_boost": 0.75, "style": 0.2, "use_speaker_boost": true }
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0.2,
+    "use_speaker_boost": true
+  },
+  "idiomas": {
+    "en": {
+      "voz": "onwK4e9ZLuTAKqWW03F9",
+      "nomeDaVoz": "Daniel - Steady Broadcaster",
+      "ajustes": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "use_speaker_boost": true,
+        "speed": 1.1
+      }
+    },
+    "es": {
+      "voz": "onwK4e9ZLuTAKqWW03F9",
+      "nomeDaVoz": "Daniel - Steady Broadcaster (multilíngue; trocar por voz nativa em espanhol quando houver)",
+      "ajustes": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "use_speaker_boost": true,
+        "speed": 1.1
+      }
+    }
+  }
 }

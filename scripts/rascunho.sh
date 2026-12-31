@@ -4,30 +4,17 @@
 # (usa a duração estimada) e depois de narrar (usa a duração real).
 #
 #   bash scripts/rascunho.sh <N> <pasta de saída>
+#   bash scripts/rascunho.sh 201-en <pasta>   (versão em outro idioma)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 numero="${1:?Uso: bash scripts/rascunho.sh <N> <pasta de saída>}"
 saida="${2:?Uso: bash scripts/rascunho.sh <N> <pasta de saída>}"
 mkdir -p "$saida"
 
-# Mesmo cálculo de src/motor/tempo.ts: fala gravada + 0,7 s, ou 2,5 palavras por segundo.
-quadros=$(node -e '
-const numero = process.argv[1];
-const capitulo = require(`./src/capitulos/capitulo-${numero}.json`);
-let audio = {};
-try { audio = require(`./src/capitulos/capitulo-${numero}.audio.json`); } catch {}
-let inicio = 0;
-const saida = [];
-for (const cena of capitulo.cenas) {
-  const palavras = cena.narracao
-    ? cena.narracao.replace(/\[([^|\]]+)\|[^\]]+\]/g, "$1").split(/\s+/).filter(Boolean).length
-    : 0;
-  const segundos = (cena.espera ?? 0) + (cena.sobra ?? 0) + (audio[cena.id] ? audio[cena.id].duracao + 0.7 : palavras ? palavras / 2.5 + 0.7 : cena.duracao ?? 4);
-  const duracao = Math.ceil(segundos * 30);
-  saida.push(Math.round(inicio + duracao * 0.9));
-  inicio += duracao;
-}
-console.log(saida.join(" "));
+# Um quadro a 90% de cada cena, pela linha do tempo de scripts/lib/tempo.mjs.
+quadros=$(node --input-type=module -e '
+import { linhaDoTempo } from "./scripts/lib/tempo.mjs";
+console.log(linhaDoTempo(process.argv[1]).trechos.map((t) => Math.round(t.quadroInicial + t.quadros * 0.9)).join(" "));
 ' "$numero")
 
 n=0

@@ -49,10 +49,16 @@ export const COR = {
   fundoRgb: "12,13,16",
 };
 
-const PADRAO = { cor: { ...COR }, titulo: "Oswald", escala: 1 };
+// Texto do canto do visor (temas de vídeo avulso e do canal).
+export let VISOR = "LAT 22.9 S / LON 43.2 W";
+// Tema do canal: marca no encerramento, cabeçalho e Shorts.
+export const CANAL = { nome: "Latitude Zero", lema: "Documentários sobre o mundo real" };
+
+type Tema = { cor: typeof COR; titulo: string; escala: number; visor?: string };
+const PADRAO: Tema = { cor: { ...COR }, titulo: "Oswald", escala: 1, visor: VISOR };
 
 // Temas de vídeos avulsos ("tema" no JSON do capítulo). Sem tema, vale o padrão.
-const TEMAS: Record<string, typeof PADRAO> = {
+const TEMAS: Record<string, Tema> = {
   // Azul-noite com âmbar; vermelho só em alerta.
   tatico: {
     cor: {
@@ -93,6 +99,27 @@ const TEMAS: Record<string, typeof PADRAO> = {
     titulo: "Space Grotesk",
     escala: 0.8,
   },
+  // Canal Latitude Zero: preto-azulado, branco e o vermelho da marca.
+  latitude: {
+    cor: {
+      fundo: "#0F1217",
+      painel: "#181C24",
+      borda: "#2A303B",
+      terra: "#252B36",
+      terraBorda: "#566070",
+      texto: "#F4F4F1",
+      suave: "#9BA1AB",
+      vermelho: "#C1272D",
+      dourado: "#E5484D",
+      azul: "#5B7FA6",
+      verde: "#5fae7a",
+      alerta: "#E5484D",
+      fundoRgb: "15,18,23",
+    },
+    titulo: "Oswald",
+    escala: 1,
+    visor: "LATITUDE ZERO  ·  0°00′00″",
+  },
 };
 
 export const aplicarTema = (nome?: string) => {
@@ -100,6 +127,7 @@ export const aplicarTema = (nome?: string) => {
   Object.assign(COR, tema.cor);
   FONTE_TITULO = tema.titulo;
   ESCALA_TITULO = tema.escala;
+  VISOR = tema.visor ?? PADRAO.visor ?? "";
 };
 
 // Área útil: o rodapé fica reservado para a legenda.

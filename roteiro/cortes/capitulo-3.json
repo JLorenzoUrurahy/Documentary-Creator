@@ -1,0 +1,275 @@
+{
+  "capitulo": 3,
+  "canal": "Latitude Zero",
+  "promessa": "Como uma briga de academia chegou ao maior estádio do país, e o que aconteceu quando Hélio Gracie enfrentou Kimura lá?",
+  "desfecho": [
+    "d05-toalha"
+  ],
+  "abertura": {
+    "cena": "a01-gancho",
+    "notas": {
+      "promessa": 21,
+      "primeira_frase": 18,
+      "lacuna": 17,
+      "aposta": 9,
+      "honestidade": 10,
+      "ponte": 9
+    },
+    "parecer": "Entra pelo clímax (Maracanã, 1951), faz a pergunta e não conta quem venceu. Ponto mais fraco: a aposta. Não diz o que cada lado tinha a perder. Capítulo já narrado: não reescrever sem pedido.",
+    "nota": 84
+  },
+  "cortes": [
+    {
+      "id": "c3-kimura-braco",
+      "titulo": "Kimura torce o braço de Hélio Gracie no Maracanã",
+      "categoria": "cliffhanger",
+      "de": "d04-rounds",
+      "ate": "d04-rounds",
+      "contexto": "Maracanã, 1951: Hélio Gracie contra o campeão japonês Kimura",
+      "revela": "A luta round a round: as quedas, o estrangulamento em que Hélio chega a apagar, o braço preso.",
+      "guarda": "Se Hélio bateu, se o braço quebrou e quem parou a luta.",
+      "resposta_em": "d05-toalha",
+      "cta": "Hélio não bateu. O que aconteceu com o braço tem duas versões, e as duas estão no documentário completo. Inscreva-se no Latitude Zero.",
+      "notas": {
+        "curiosidade": 24,
+        "conversao": 19,
+        "inicio": 12,
+        "surpresa": 8,
+        "relevancia": 10,
+        "clareza": 8,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Para um passo antes da resposta que o capítulo inteiro prepara, e a resposta é a cena seguinte. É o clímax sem o desfecho.",
+      "nota": 90,
+      "tempo": {
+        "inicio": 1826.43,
+        "fim": 1860.91,
+        "duracao": 34.48,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c3-mestre-contra-aluno",
+      "titulo": "Hélio Gracie, 41 anos, contra o ex-aluno de 90 quilos",
+      "categoria": "escalada",
+      "de": "d10-mestre-aluno",
+      "ate": "d10-mestre-aluno",
+      "contexto": "1955: Hélio Gracie aceita o desafio de um ex-aluno",
+      "revela": "Quem são os dois, a diferença de idade e de peso, e as regras: vale soco, chute e cabeçada, sem limite de tempo.",
+      "guarda": "Quanto tempo a luta durou e como terminou.",
+      "resposta_em": "d11-chute",
+      "cta": "Essa luta passou de três horas. O fim dela encerrou uma era, e está no documentário completo. Inscreva-se no Latitude Zero.",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 19,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 9,
+        "clareza": 9,
+        "visual": 5,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "A aposta cabe inteira em 40 segundos e a última frase (\"só acaba quando um deles não puder mais continuar\") pede a continuação.",
+      "nota": 88,
+      "tempo": {
+        "inicio": 2094.17,
+        "fim": 2128.75,
+        "duracao": 34.58,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c3-tres-contra-um",
+      "titulo": "A noite em que três Gracie esperaram um rival na porta do clube",
+      "categoria": "fato",
+      "de": "a08-agressao",
+      "ate": "a08-agressao",
+      "contexto": "1932: o rival que venceu Carlos Gracie continua provocando",
+      "revela": "A carta com treze perguntas, a emboscada na porta do Tijuca Tênis Clube e o inquérito.",
+      "guarda": "O que a Justiça fez com os três irmãos e quem os tirou da prisão.",
+      "resposta_em": "a09-indulto",
+      "cta": "Os três foram condenados. Quem assinou o perdão é a parte que quase ninguém conta. Está no documentário completo, no Latitude Zero.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 17,
+        "inicio": 12,
+        "surpresa": 10,
+        "relevancia": 7,
+        "clareza": 8,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "É o fato que mais contraria a versão heroica, e a cena leva a atribuição junto (\"os relatos falam em\"). Termina em \"a polícia abre inquérito\".",
+      "nota": 83,
+      "tempo": {
+        "inicio": 259.6,
+        "fim": 296.78,
+        "duracao": 37.18,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c3-gigante-sem-fim",
+      "titulo": "Hélio, 19 anos, e a luta que ninguém conseguia terminar",
+      "categoria": "cliffhanger",
+      "de": "a11-ebert",
+      "ate": "a11-ebert",
+      "contexto": "1932: Hélio Gracie tem 19 anos e uns 60 quilos",
+      "revela": "O adversário trinta quilos mais pesado e uma luta sem limite de tempo que passa de uma hora.",
+      "guarda": "Quem mandou parar a luta e por quê.",
+      "resposta_em": "a12-empates",
+      "cta": "Quem mandou parar? Pai e filho contavam histórias diferentes. As duas estão no documentário completo, no Latitude Zero.",
+      "notas": {
+        "curiosidade": 20,
+        "conversao": 17,
+        "inicio": 13,
+        "surpresa": 8,
+        "relevancia": 7,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 4
+      },
+      "penalidades": [],
+      "porque": "Começa com data e adversário, funciona sem contexto e termina em \"até que mandam parar\", com a resposta na cena seguinte.",
+      "nota": 82,
+      "tempo": {
+        "inicio": 382.47,
+        "fim": 419.88,
+        "duracao": 37.41,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "id": "c3-joe-louis",
+      "titulo": "O telegrama de Hélio Gracie para Joe Louis",
+      "categoria": "fato",
+      "de": "c07-joe-louis",
+      "ate": "c07-joe-louis",
+      "termina": "as versões mudam",
+      "contexto": "1950: o maior nome do boxe está no Brasil",
+      "revela": "Hélio desafiou Joe Louis para um vale-tudo, por telegrama.",
+      "guarda": "O que Joe Louis respondeu.",
+      "resposta_em": "c07-joe-louis",
+      "cta": "O que Joe Louis respondeu depende de quem conta. As duas versões estão no documentário completo, no Latitude Zero.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 14,
+        "inicio": 12,
+        "surpresa": 9,
+        "relevancia": 5,
+        "clareza": 9,
+        "visual": 3,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "Ótimo fato e boa borda, mas é nota de rodapé do capítulo e a resposta (a luta nunca aconteceu) decepciona um pouco quem clicar.",
+      "nota": 78,
+      "tempo": {
+        "inicio": 1440.97,
+        "fim": 1459.65,
+        "duracao": 18.68,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c3-kato-desmaia",
+      "titulo": "Hélio Gracie apaga um judoca japonês no Pacaembu",
+      "categoria": "virada",
+      "de": "c12-kato-pacaembu",
+      "ate": "c12-kato-pacaembu",
+      "contexto": "1951: a revanche de Hélio Gracie contra o judoca Kato",
+      "revela": "O estrangulamento, o desmaio de Kato e as dúvidas dos jornais sobre o resultado.",
+      "guarda": "Quem se apresenta para enfrentar Hélio depois disso.",
+      "resposta_em": "c13-kimura-aceita",
+      "cta": "Depois dessa luta, quem aceitou enfrentar Hélio foi o chefe do grupo. Está no documentário completo, no Latitude Zero.",
+      "notas": {
+        "curiosidade": 17,
+        "conversao": 16,
+        "inicio": 13,
+        "surpresa": 8,
+        "relevancia": 8,
+        "clareza": 8,
+        "visual": 4,
+        "cta": 4
+      },
+      "penalidades": [
+        {
+          "motivo": "Mesmo arco do corte c3-kimura-braco (os japoneses de 1951)",
+          "pontos": 5
+        }
+      ],
+      "porque": "Bom começo e boa cena, mas resolve a própria luta e disputa o espectador com o corte do Kimura. Usar só se o do Kimura não sair.",
+      "nota": 73,
+      "tempo": {
+        "inicio": 1644.43,
+        "fim": 1681.28,
+        "duracao": 36.85,
+        "estimado": false
+      }
+    },
+    {
+      "id": "c3-guilhotina-disputada",
+      "titulo": "Carlos Gracie diz que venceu. Os juízes dizem que não",
+      "categoria": "contradicao",
+      "de": "a07-carlos-rufino",
+      "ate": "a07-carlos-rufino",
+      "contexto": "1931: Carlos Gracie contra Manoel Rufino, da luta livre",
+      "revela": "A guilhotina, a batida que um afirma e o outro nega, e a vitória dada a Rufino.",
+      "guarda": "O que aconteceu entre os dois um ano depois.",
+      "resposta_em": "a08-agressao",
+      "cta": "Rufino não deixou ninguém esquecer. Um ano depois, a resposta veio na porta de um clube. Está no documentário completo, no Latitude Zero.",
+      "notas": {
+        "curiosidade": 21,
+        "conversao": 18,
+        "inicio": 11,
+        "surpresa": 8,
+        "relevancia": 7,
+        "clareza": 8,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [
+        {
+          "motivo": "Mesmo caso do corte c3-tres-contra-um",
+          "pontos": 10
+        }
+      ],
+      "porque": "Sozinho passaria de 80. Fica na reserva porque é o mesmo caso do corte escolhido: publicar os dois divide o mesmo espectador.",
+      "nota": 72,
+      "tempo": {
+        "inicio": 221.1,
+        "fim": 259.21,
+        "duracao": 38.11,
+        "estimado": false
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "cena": "d05-toalha",
+      "motivo": "É o desfecho do capítulo."
+    },
+    {
+      "cena": "d11-chute",
+      "motivo": "Melhor momento do bloco, mas conta como a luta termina: é o que o corte c3-mestre-contra-aluno guarda."
+    },
+    {
+      "cena": "d06-nome",
+      "motivo": "A origem do nome \"kimura\" é boa, mas a cena abre dando o resultado que o corte c3-kimura-braco guarda."
+    },
+    {
+      "cena": "b12-marmelada",
+      "motivo": "Isolada, vira insinuação sobre pessoas reais: a cena só se sustenta com todas as ressalvas."
+    },
+    {
+      "cena": "a12-empates",
+      "motivo": "Começa com \"Quem mandou parar?\" e depende inteira da cena anterior."
+    }
+  ]
+}
