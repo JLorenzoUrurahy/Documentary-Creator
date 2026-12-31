@@ -260,7 +260,7 @@ export const Atlas: React.FC<{ cena: CenaAtlas; ritmo: Ritmo }> = ({ cena, ritmo
     .filter((pais) => pais.rotulo && centros[pais.nome])
     .map((pais) => ({
       texto: (pais.rotulo ?? "").toUpperCase(),
-      xy: toScreen(centros[pais.nome] as [number, number], cam, LARGURA, ALTURA),
+      xy: pais.em ? naTela(pais.em) ?? [0, 0] : toScreen(centros[pais.nome] as [number, number], cam, LARGURA, ALTURA),
       em: ritmo.entra(pais.quando, paises.indexOf(pais), paises.length) + 15,
     }));
   const lugares = cena.lugares ?? [];

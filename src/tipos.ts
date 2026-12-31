@@ -255,7 +255,8 @@ export type CenaAtlas = Base & {
   titulo?: string;
   vista: Vista;
   ate?: Vista;
-  paises?: { nome: string; rotulo?: string; quando?: string }[];
+  // "em": onde escrever o nome, quando o centro do país amontoa com o vizinho.
+  paises?: { nome: string; rotulo?: string; quando?: string; em?: Coord }[];
   // Nomes de mares e oceanos, em itálico.
   mares?: { nome: string; coord: Coord }[];
   lugares?: { nome: string; coord: Coord; quando?: string; destaque?: boolean }[];

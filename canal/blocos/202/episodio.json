@@ -1,0 +1,65 @@
+{
+  "catalogo": "01.01",
+  "pilar": "Poder Global",
+  "titulo": "Por que é tão difícil controlar o Afeganistão?",
+  "subtitulo": "Conquistar não é governar",
+  "roteiro": "canal/roteiros/EP01_Afeganistao_Longo.md",
+  "fontes": [
+    {
+      "titulo": "SIGAR: Why the Afghan Government Collapsed (novembro de 2022)",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-gpo220710/pdf/GOVPUB-S-PURL-gpo220710.pdf"
+    },
+    {
+      "titulo": "Nazif Shahrani: Afghanistan to 1919 (The New Cambridge History of Islam)",
+      "url": "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/afghanistan-to-1919/6EBA751C7419059B816B5438670FC05E"
+    },
+    {
+      "titulo": "Britannica: Afghanistan",
+      "url": "https://www.britannica.com/place/Afghanistan"
+    },
+    {
+      "titulo": "Office of the Historian (EUA): The Soviet Invasion of Afghanistan",
+      "url": "https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan"
+    },
+    {
+      "titulo": "Banco Mundial: Afghanistan Development Update, dezembro de 2024",
+      "url": "https://www.worldbank.org/en/news/press-release/2024/12/04/afghanistan-economy-shows-modest-growth-after-two-years-of-severe-contraction-but-recovery-remains-fragile"
+    }
+  ],
+  "conferir": [
+    "Banco Mundial: o roteiro usa a edição de dezembro de 2024 (crescimento de 2,7% em 2023/24, recuperando cerca de 10% das perdas). Já existem as edições de abril e de dezembro de 2025, que revisam 2024 para 2,5% e projetam 4,3% para 2025. A narração não cita números, mas vale decidir se o texto deve mencionar a edição mais nova antes de publicar.",
+    "SIGAR: o relatório de novembro de 2022 lista seis fatores do colapso. Conferi quatro pela busca (o governo não acreditava na saída dos EUA; foi excluído das negociações EUA-Talibã; insistiu em absorver o Talibã na República; o Talibã não cedeu). Os dois últimos tratam de centralização e legitimidade, mas não li o texto integral."
+  ],
+  "youtube": {
+    "titulos": [
+      "Por que é tão difícil controlar o Afeganistão?",
+      "O país que desafia os impérios",
+      "Afeganistão: por que tantas potências fracassaram?",
+      "A geografia não explica tudo no Afeganistão",
+      "Por que ganhar a guerra não basta no Afeganistão"
+    ],
+    "descricao": "Dominar o Afeganistão no mapa e governá-lo de verdade são duas coisas diferentes. Neste episódio do Latitude Zero: o relevo do Hindu Kush, um país sem litoral, a rivalidade entre impérios, a intervenção soviética de 1979 a 1989, duas décadas de reconstrução depois de 2001, o colapso de 2021 e a economia do dia seguinte. A pergunta é uma só: por que conquistar território não basta para sustentar um governo?",
+    "tags": [
+      "Afeganistão",
+      "geopolítica",
+      "Hindu Kush",
+      "Cabul",
+      "Talibã",
+      "União Soviética",
+      "SIGAR",
+      "Banco Mundial",
+      "documentário",
+      "Latitude Zero"
+    ]
+  },
+  "miniatura": {
+    "texto": "Controlar é difícil",
+    "destaque": "difícil",
+    "fundo": "Hindu Kush satellite image.jpg",
+    "selo": "Poder Global"
+  },
+  "fecho": {
+    "titulo": "Território · Instituições · Recursos · Legitimidade",
+    "frase": "Sustentar um governo não é o mesmo que conquistar território"
+  }
+}

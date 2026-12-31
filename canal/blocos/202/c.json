@@ -1,0 +1,452 @@
+{
+  "cenas": [
+    {
+      "id": "c01-avaliacao",
+      "tipo": "lista",
+      "marco": "O incentivo que o relatório não mede sozinho",
+      "narracao": "Imagine uma avaliação que atribua sucesso a um programa porque registrou atividades, executou seu orçamento e cumpriu um cronograma. Esses dados possuem valor. Eles ajudam a saber se o trabalho prometido ocorreu. Mas não dizem, por si sós, se o projeto representa uma mudança real e duradoura. No Afeganistão, havia ainda uma dificuldade de coordenação.",
+      "rotulo": "Avaliação de um programa",
+      "titulo": "O que o relatório registra",
+      "marca": "barra",
+      "fundo": "Afghan laborers building a school in 2005.jpg",
+      "itens": [
+        {
+          "texto": "Atividades registradas",
+          "quando": "registrou atividades"
+        },
+        {
+          "texto": "Orçamento executado",
+          "quando": "executou seu orçamento"
+        },
+        {
+          "texto": "Cronograma cumprido",
+          "quando": "cumpriu um cronograma"
+        },
+        {
+          "texto": "Mudança real e duradoura?",
+          "destaque": "duradoura?",
+          "quando": "mudança real e"
+        },
+        {
+          "texto": "E ainda: coordenação difícil",
+          "quando": "dificuldade de coordenação"
+        }
+      ]
+    },
+    {
+      "id": "c02-sustentar",
+      "tipo": "comparacao",
+      "narracao": "Organizações internacionais, autoridades afegãs, doadores e diferentes órgãos administrativos possuíam responsabilidades que nem sempre coincidiam. O programa que parecia bem-sucedido da perspectiva de um financiador podia criar uma estrutura que seria difícil sustentar dentro de outra instituição. Essa separação entre resultado imediato e capacidade duradoura é central para avaliar a reconstrução. É possível que a implementação de um projeto avance com velocidade maior do que a capacidade local de mantê-lo. Não por falta de habilidade da população, mas pela maneira como recursos e responsabilidades foram organizados.",
+      "titulo": "Entregar não é sustentar",
+      "fundo": "Construction of Masab High School in Kapisa Province-2009.jpg",
+      "esquerda": {
+        "titulo": "Resultado imediato",
+        "itens": [
+          {
+            "texto": "Muitos atores, responsabilidades diferentes",
+            "quando": "nem sempre coincidiam"
+          },
+          {
+            "texto": "Sucesso aos olhos do financiador",
+            "quando": "parecia bem-sucedido"
+          },
+          {
+            "texto": "Implementação veloz",
+            "quando": "velocidade maior"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "Capacidade duradoura",
+        "itens": [
+          {
+            "texto": "Estrutura difícil de sustentar",
+            "quando": "difícil sustentar"
+          },
+          {
+            "texto": "Capacidade local de manter",
+            "quando": "capacidade local"
+          },
+          {
+            "texto": "O nó: como tudo foi organizado",
+            "quando": "recursos e responsabilidades"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c03-confianca",
+      "tipo": "etapas",
+      "narracao": "A confiança também não pode ser reduzida a uma medida única. Ela se forma na experiência repetida de utilizar um serviço, resolver uma disputa, receber um pagamento ou participar de uma decisão pública. Em outras palavras: há instituições que continuam existindo quando os observadores estrangeiros se retiram, e há aquelas cujo funcionamento dependia desses mesmos observadores.",
+      "rotulo": "Experiência repetida",
+      "titulo": "Como a confiança se forma",
+      "etapas": [
+        {
+          "nome": "Serviço",
+          "texto": "usar e voltar a usar",
+          "quando": "utilizar um serviço"
+        },
+        {
+          "nome": "Disputa",
+          "texto": "ter onde resolver",
+          "quando": "resolver uma disputa"
+        },
+        {
+          "nome": "Pagamento",
+          "texto": "receber o que é devido",
+          "quando": "receber um pagamento"
+        },
+        {
+          "nome": "Decisão",
+          "texto": "participar do que é público",
+          "quando": "participar de uma decisão"
+        }
+      ],
+      "rodape": "O teste: funcionar depois que os observadores saem",
+      "rodapeQuando": "continuam existindo"
+    },
+    {
+      "id": "c04-sigar",
+      "tipo": "dossie",
+      "ano": 2021,
+      "marco": "O colapso de 2021",
+      "narracao": "Em sua investigação sobre a queda do governo afegão, o [SIGAR|Sígar] descreveu vários fatores que se reforçaram. Entre eles estavam a percepção de que os Estados Unidos não deixariam o país, a marginalização do governo afegão nas negociações entre americanos e talibãs e a dificuldade de chegar a um acordo político. O relatório também relacionou a fragilidade institucional à concentração de decisões, à corrupção e a problemas de legitimidade. Isso desloca a discussão de uma explicação exclusivamente militar para uma explicação política.",
+      "cabecalho": "SIGAR",
+      "assunto": "Assunto: por que o governo afegão caiu",
+      "carimbo": "Novembro de 2022",
+      "quandoCarimbo": "vários fatores",
+      "origem": "SIGAR, Why the Afghan Government Collapsed (nov. 2022)",
+      "linhas": [
+        {
+          "texto": "INVESTIGAÇÃO: A QUEDA DO GOVERNO AFEGÃO",
+          "quando": "queda do governo afegão"
+        },
+        {
+          "texto": "FATORES QUE SE REFORÇARAM:",
+          "quando": "que se reforçaram"
+        },
+        {
+          "texto": "- CRENÇA DE QUE OS EUA NÃO SAIRIAM",
+          "quando": "não deixariam o país"
+        },
+        {
+          "texto": "- GOVERNO AFEGÃO À MARGEM DAS NEGOCIAÇÕES",
+          "quando": "marginalização do governo"
+        },
+        {
+          "texto": "- ACORDO POLÍTICO NÃO ALCANÇADO",
+          "quando": "acordo político"
+        },
+        {
+          "texto": "- CONCENTRAÇÃO DE DECISÕES",
+          "quando": "concentração de decisões"
+        },
+        {
+          "texto": "- CORRUPÇÃO",
+          "quando": "à corrupção"
+        },
+        {
+          "texto": "- PROBLEMAS DE LEGITIMIDADE",
+          "quando": "problemas de legitimidade"
+        },
+        {
+          "texto": "LEITURA: EXPLICAÇÃO POLÍTICA, NÃO SÓ MILITAR",
+          "quando": "explicação política"
+        }
+      ]
+    },
+    {
+      "id": "c05-controlar",
+      "tipo": "cartao",
+      "narracao": "A retirada internacional não criou sozinha todos esses problemas. Ela expôs uma estrutura que já carregava vulnerabilidades. Da mesma forma, a chegada do Talibã ao poder não significa que todos os problemas de administração, desenvolvimento e reconhecimento tenham sido resolvidos. É possível controlar centros de decisão e, ainda assim, enfrentar enormes dificuldades para oferecer serviços, proteger direitos e garantir segurança econômica.",
+      "rotulo": "Depois da retirada",
+      "titulo": "Controlar não é governar",
+      "fundo": "East of Kabul (50931688911).jpg",
+      "itens": [
+        {
+          "texto": "A retirada expôs o que já era frágil",
+          "quando": "expôs uma estrutura"
+        },
+        {
+          "texto": "Novo poder, problemas por resolver",
+          "quando": "chegada do Talibã"
+        },
+        {
+          "texto": "Oferecer serviços",
+          "quando": "oferecer serviços"
+        },
+        {
+          "texto": "Proteger direitos",
+          "quando": "proteger direitos"
+        },
+        {
+          "texto": "Garantir segurança econômica",
+          "quando": "garantir segurança econômica"
+        }
+      ]
+    },
+    {
+      "id": "c06-banco-mundial",
+      "tipo": "dossie",
+      "ano": 2024,
+      "marco": "O dia seguinte na economia",
+      "narracao": "A pergunta sobre a continuidade do governo ganha outra dimensão quando acompanhamos a economia depois de [2021|dois mil e vinte e um]. Um estudo do Banco Mundial publicado em dezembro de [2024|dois mil e vinte e quatro] registrou crescimento econômico modesto após dois anos de forte contração. O crescimento, contudo, recuperava apenas uma parcela pequena das perdas anteriores. A análise também apontava restrições fiscais, desequilíbrios comerciais e limitações ao investimento público.",
+      "cabecalho": "Banco Mundial",
+      "assunto": "Assunto: a economia afegã depois de 2021",
+      "carimbo": "Dezembro de 2024",
+      "quandoCarimbo": "dezembro de 2024",
+      "origem": "Banco Mundial, Afghanistan Development Update (dez. 2024)",
+      "linhas": [
+        {
+          "texto": "PERÍODO: A ECONOMIA DEPOIS DE 2021",
+          "quando": "depois de 2021"
+        },
+        {
+          "texto": "CRESCIMENTO: MODESTO",
+          "quando": "crescimento econômico modesto"
+        },
+        {
+          "texto": "ANTES: DOIS ANOS DE FORTE CONTRAÇÃO",
+          "quando": "forte contração"
+        },
+        {
+          "texto": "RECUPERADO: PARCELA PEQUENA DAS PERDAS",
+          "quando": "parcela pequena"
+        },
+        {
+          "texto": "- RESTRIÇÕES FISCAIS",
+          "quando": "restrições fiscais"
+        },
+        {
+          "texto": "- DESEQUILÍBRIOS COMERCIAIS",
+          "quando": "desequilíbrios comerciais"
+        },
+        {
+          "texto": "- LIMITES AO INVESTIMENTO PÚBLICO",
+          "quando": "investimento público"
+        }
+      ]
+    },
+    {
+      "id": "c07-recuperacao",
+      "tipo": "mural",
+      "narracao": "Esses sinais permitem distinguir crescimento de recuperação completa. Se uma economia encolhe muito, mesmo uma expansão posterior pode deixar o nível de atividade abaixo do que existia antes. E a média econômica não revela como os efeitos se distribuem entre famílias, setores produtivos e diferentes grupos sociais. O Banco Mundial ressaltava a importância de um ambiente que permitisse ao setor privado se desenvolver. Isso envolve condições nas quais empresas possam realizar transações, investir e planejar.",
+      "titulo": "Crescer não é recuperar",
+      "pecas": [
+        {
+          "nota": "Crescimento não é recuperação completa",
+          "quando": "recuperação completa"
+        },
+        {
+          "nota": "A média esconde quem ganha e quem perde",
+          "quando": "a média econômica"
+        },
+        {
+          "foto": "Afghan farmers in Bamyan.jpg",
+          "legenda": "Lavoura de batata em Bamiyan, 2012",
+          "quando": "setores produtivos"
+        },
+        {
+          "foto": "Kabul market place.jpg",
+          "legenda": "Mercado em Cabul",
+          "quando": "setor privado"
+        },
+        {
+          "foto": "110 - Carpet Shops in Bazaar, Herat, Afghanistan 2013.jpg",
+          "legenda": "Lojas de tapetes em Herat, 2013",
+          "quando": "realizar transações"
+        }
+      ]
+    },
+    {
+      "id": "c08-tarefas",
+      "tipo": "cartao",
+      "narracao": "A economia real não funciona somente por decisões políticas feitas na capital. Depende da possibilidade de participar dela, obter renda e transformar trabalho em oportunidades. A história econômica posterior ao colapso, portanto, não resolve sozinha nossa investigação sobre legitimidade. Mas mostra que o desafio de sustentar instituições e condições de vida não terminou com uma mudança de governo. É quando a disputa pelo poder acaba que muitas dessas tarefas passam novamente ao primeiro plano.",
+      "rotulo": "O dia seguinte",
+      "titulo": "O desafio não terminou",
+      "fundo": "Busy market in Kabul.jpg",
+      "itens": [
+        {
+          "texto": "Participar da economia",
+          "quando": "participar dela"
+        },
+        {
+          "texto": "Obter renda",
+          "quando": "obter renda"
+        },
+        {
+          "texto": "Trabalho que vira oportunidade",
+          "quando": "transformar trabalho"
+        },
+        {
+          "texto": "Sustentar instituições e condições de vida",
+          "quando": "sustentar instituições"
+        },
+        {
+          "texto": "Fim da disputa: as tarefas voltam",
+          "quando": "primeiro plano"
+        }
+      ]
+    },
+    {
+      "id": "c09-cemiterio",
+      "tipo": "atlas",
+      "marco": "O verdadeiro limite",
+      "narracao": "A história do Afeganistão costuma ser resumida pela expressão cemitério dos impérios. A frase é memorável, mas pode esconder mais do que explica. Ela faz parecer que todas as decisões tomadas pelos atores locais e internacionais estavam predeterminadas pelo relevo. Não estavam. As condições geográficas aumentam determinados custos. As experiências históricas moldam a confiança entre comunidades e instituições. A política regional influencia os acordos possíveis. E a legitimidade depende de escolhas concretas, não simplesmente de quem ocupa a capital.",
+      "titulo": "De volta ao mapa",
+      "vista": {
+        "lon": 67,
+        "lat": 34,
+        "escala": 7
+      },
+      "ate": {
+        "lon": 66,
+        "lat": 32,
+        "escala": 4.2
+      },
+      "paises": [
+        {
+          "nome": "Afghanistan",
+          "rotulo": "Afeganistão",
+          "quando": "A história do Afeganistão",
+          "em": [
+            64.6,
+            32.0
+          ]
+        },
+        {
+          "nome": "Iran",
+          "rotulo": "Irã",
+          "quando": "A política regional",
+          "em": [
+            53.5,
+            32
+          ]
+        },
+        {
+          "nome": "Pakistan",
+          "rotulo": "Paquistão",
+          "quando": "A política regional",
+          "em": [
+            68.5,
+            27.5
+          ]
+        },
+        {
+          "nome": "Turkmenistan",
+          "rotulo": "Turcomenistão",
+          "quando": "A política regional",
+          "em": [
+            55.5,
+            41.3
+          ]
+        },
+        {
+          "nome": "Uzbekistan",
+          "rotulo": "Uzbequistão",
+          "quando": "A política regional",
+          "em": [
+            64,
+            45
+          ]
+        },
+        {
+          "nome": "Tajikistan",
+          "rotulo": "Tajiquistão",
+          "quando": "A política regional",
+          "em": [
+            77,
+            39.8
+          ]
+        }
+      ],
+      "lugares": [
+        {
+          "nome": "Hindu Kush",
+          "coord": [
+            70.0,
+            35.6
+          ],
+          "quando": "pelo relevo"
+        },
+        {
+          "nome": "Cabul",
+          "coord": [
+            69.17,
+            34.53
+          ],
+          "quando": "ocupa a capital",
+          "destaque": true
+        }
+      ]
+    },
+    {
+      "id": "c10-resposta",
+      "tipo": "comparacao",
+      "narracao": "Se existe uma resposta para a pergunta inicial, ela está nessa combinação. É difícil transformar superioridade militar ou recursos externos em autoridade que funcione por conta própria e seja reconhecida pela população. O Afeganistão não é uma exceção às regras da política. É um dos exemplos mais dramáticos de uma regra universal: sustentar um governo é uma tarefa muito diferente de conquistar território.",
+      "titulo": "Por que é tão difícil",
+      "fundo": "Street scene in Kabul-2012.jpg",
+      "esquerda": {
+        "titulo": "Conquistar",
+        "itens": [
+          {
+            "texto": "Superioridade militar",
+            "quando": "superioridade militar"
+          },
+          {
+            "texto": "Recursos externos",
+            "quando": "recursos externos"
+          },
+          {
+            "texto": "Território",
+            "quando": "conquistar território"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "Sustentar",
+        "itens": [
+          {
+            "texto": "Instituições que funcionam sozinhas",
+            "quando": "por conta própria"
+          },
+          {
+            "texto": "Legitimidade diante da população",
+            "quando": "reconhecida pela população"
+          },
+          {
+            "texto": "Uma regra universal, não exceção",
+            "quando": "regra universal"
+          }
+        ]
+      }
+    }
+  ],
+  "conferir": [
+    "c04 (SEG011): a narração diz 'a percepção de que os Estados Unidos não deixariam o país' sem dizer de quem era a percepção. No relatório do SIGAR, o fator é o governo afegão não ter acreditado que os EUA sairiam de fato. Na tela ficou 'crença de que os EUA não sairiam'; vale deixar o sujeito claro na fala.",
+    "c04: o dossiê leva a data 'novembro de 2022' (data do relatório na lista de fontes, S001); ela não é dita na narração.",
+    "c06 (SEG012): a direção pede 'gráfico fiel de queda e recuperação', mas a narração não traz números e a página do Banco Mundial (S005) não abriu o corpo do texto aqui (só título e resumo, que confirmam crescimento modesto, dois anos de forte contração, restrições fiscais, desequilíbrios comerciais e investimento público limitado). Por isso a cena é um dossiê sem números. Com os percentuais do relatório conferidos, dá para trocar por uma cena 'numero'. A frase 'recuperava apenas uma parcela pequena das perdas' não pôde ser conferida no texto integral.",
+    "c07: as fotos do mural são anteriores a 2021 (Bamiyan 2012, Herat 2013; a do mercado de Cabul não tem ano na descrição do Commons). Ilustram setores da economia, não o período pós-2021. Não achei foto livre posterior a 2021 de oficinas, comerciantes ou colheita.",
+    "c05, c08 e c10: fundos de Cabul (vista da cidade, mercado, rua em 2012) são ambientação civil anterior a 2021; os dois de Hogai Aryoubi e o de Nasim Fekrat não têm ano na descrição.",
+    "c01 e c02: os fundos são obras de escolas da reconstrução (USAID, 2005; equipe de reconstrução provincial em Kapisa, 2009). A segunda foto mostra militares americanos inspecionando a obra: trocar se o dono não quiser uniforme na tela.",
+    "c09 (SEG013): 'cemitério dos impérios' é tratado pela própria narração como expressão corrente, sem fonte na matriz. O atlas acende os vizinhos (Irã, Paquistão, Turcomenistão, Uzbequistão, Tajiquistão) em 'A política regional'; a China, que também faz fronteira, ficou de fora para não pintar o mapa inteiro.",
+    "SEG011: a direção pede linha do tempo diplomática anual, mas a narração do segmento não cita datas; não inventei eventos nem anos.",
+    "c01 tem 55 palavras e termina na frase 'No Afeganistão, havia ainda uma dificuldade de coordenação', que abre o parágrafo seguinte do roteiro: a divisão foi feita ali para manter todas as cenas entre 55 e 110 palavras."
+  ],
+  "cortes": [
+    {
+      "de": "c04-sigar",
+      "ate": "c04-sigar",
+      "categoria": "evidencia",
+      "guarda": "se a queda de 2021 foi política e não só militar, o que isso responde sobre controlar o Afeganistão",
+      "resposta_em": "c10-resposta"
+    },
+    {
+      "de": "c09-cemiterio",
+      "ate": "c09-cemiterio",
+      "categoria": "contradicao",
+      "guarda": "se o relevo não decidiu tudo, qual é a resposta à pergunta do título",
+      "resposta_em": "c10-resposta"
+    }
+  ]
+}

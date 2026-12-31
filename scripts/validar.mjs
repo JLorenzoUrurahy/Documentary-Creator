@@ -57,7 +57,9 @@ capitulo.cenas.forEach((cena, n) => {
   const fala = normalizar(mostrado(narracao));
   const palavras = fala ? fala.split(" ").length : 0;
   palavrasTotal += palavras;
-  if (!["titulo", "pergunta"].includes(cena.tipo) && !narracao) erros.push(`${onde}: sem narração`);
+  // A assinatura do canal (encerramento com "duracao") pode ficar sem fala.
+  const mudo = ["titulo", "pergunta"].includes(cena.tipo) || (cena.tipo === "encerramento" && cena.duracao);
+  if (!mudo && !narracao) erros.push(`${onde}: sem narração`);
   if (palavras > 120) avisos.push(`${onde}: ${palavras} palavras (longa)`);
 
   // Junta tudo o que pode ter "quando" na cena.
@@ -135,7 +137,8 @@ capitulo.cenas.forEach((cena, n) => {
 });
 
 // Episódio do canal: cortes com cenas que existem e seguidas; versões com as mesmas cenas.
-for (const corte of capitulo.cortes ?? []) {
+// (Num bloco avulso, "cortes" são candidatos com "de" e "ate": ficam de fora daqui.)
+for (const corte of (capitulo.cortes ?? []).filter((c) => Array.isArray(c.cenas))) {
   const posicoes = corte.cenas.map((id) => capitulo.cenas.findIndex((c) => c.id === id));
   if (posicoes.includes(-1)) erros.push(`corte ${corte.id}: cena inexistente`);
   else if (posicoes.some((p, n) => n > 0 && p !== posicoes[n - 1] + 1)) erros.push(`corte ${corte.id}: as cenas precisam ser seguidas e na ordem do episódio`);

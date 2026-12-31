@@ -1,0 +1,535 @@
+{
+  "cenas": [
+    {
+      "id": "a01-mapa-governo",
+      "tipo": "atlas",
+      "ano": 2021,
+      "marco": "Um mapa não é um governo",
+      "narracao": "Dominar o Afeganistão no mapa e governá-lo de verdade são duas coisas diferentes. Em [2021|dois mil e vinte e um], a República Islâmica do Afeganistão entrou em colapso depois de quase duas décadas de apoio internacional. O episódio produziu uma pergunta que atravessa gerações: por que esse território parece tão difícil de controlar? A resposta mais popular está nas montanhas.",
+      "titulo": "Afeganistão, 2021",
+      "vista": {
+        "lon": 64,
+        "lat": 32,
+        "escala": 3
+      },
+      "ate": {
+        "lon": 67.5,
+        "lat": 34.3,
+        "escala": 7.5
+      },
+      "paises": [
+        {
+          "nome": "Afghanistan",
+          "rotulo": "Afeganistão",
+          "quando": "Dominar o Afeganistão",
+          "em": [
+            64.6,
+            32.0
+          ]
+        }
+      ],
+      "mares": [
+        {
+          "nome": "Mar Arábico",
+          "coord": [
+            64,
+            21
+          ]
+        }
+      ],
+      "lugares": [
+        {
+          "nome": "Kabul",
+          "coord": [
+            69.17,
+            34.53
+          ],
+          "quando": "a República Islâmica",
+          "destaque": true
+        },
+        {
+          "nome": "Hindu Kush",
+          "coord": [
+            71.2,
+            36.1
+          ],
+          "quando": "nas montanhas"
+        }
+      ],
+      "marca": {
+        "texto": "2021",
+        "coord": [
+          64.5,
+          32.3
+        ],
+        "quando": "entrou em colapso"
+      }
+    },
+    {
+      "id": "a02-tres-questoes",
+      "tipo": "cartao",
+      "fundo": "Hindu Kush satellite image.jpg",
+      "narracao": "Mas, se a geografia fosse toda a explicação, seria suficiente olhar uma fotografia de satélite para entender o resultado de todas as guerras. Não é suficiente. O Afeganistão não é um lugar condenado pela natureza. É uma sociedade complexa situada entre regiões estratégicas, com uma história própria, distintas comunidades e relações políticas que não obedecem automaticamente às fronteiras de um mapa. Para entender o que aconteceu, precisamos separar três questões: ocupar, administrar e obter legitimidade.",
+      "rotulo": "Três questões",
+      "titulo": "A geografia não explica tudo",
+      "itens": [
+        {
+          "texto": "A foto de satélite não basta",
+          "quando": "Não é suficiente"
+        },
+        {
+          "texto": "Uma sociedade complexa, não um destino",
+          "quando": "uma sociedade complexa"
+        },
+        {
+          "texto": "1. Ocupar",
+          "quando": "questões: ocupar"
+        },
+        {
+          "texto": "2. Administrar",
+          "quando": "administrar e obter"
+        },
+        {
+          "texto": "3. Obter legitimidade",
+          "quando": "obter legitimidade"
+        }
+      ]
+    },
+    {
+      "id": "a03-tres-mapas",
+      "tipo": "atlas",
+      "marco": "As três escalas do poder",
+      "narracao": "Imagine três mapas sobrepostos. No primeiro, vemos a fronteira internacional. É nele que se registra o território reconhecido como afegão. No segundo, aparecem cidades, vilas, conexões comerciais e comunidades. Finalmente, o terceiro mapa representa as relações pelas quais decisões públicas chegam à vida cotidiana. São mapas distintos porque as fronteiras políticas não descrevem automaticamente a circulação de mercadorias, nem o alcance de um serviço estatal.",
+      "titulo": "Três mapas sobrepostos",
+      "vista": {
+        "lon": 66.5,
+        "lat": 33.9,
+        "escala": 6.5
+      },
+      "ate": {
+        "lon": 66.8,
+        "lat": 34.1,
+        "escala": 8
+      },
+      "paises": [
+        {
+          "nome": "Afghanistan",
+          "quando": "a fronteira internacional"
+        }
+      ],
+      "lugares": [
+        {
+          "nome": "Kabul",
+          "coord": [
+            69.17,
+            34.53
+          ],
+          "quando": "No segundo",
+          "destaque": true
+        },
+        {
+          "nome": "Kandahar",
+          "coord": [
+            65.71,
+            31.61
+          ],
+          "quando": "aparecem cidades"
+        },
+        {
+          "nome": "Herat",
+          "coord": [
+            62.2,
+            34.35
+          ],
+          "quando": "vilas, conexões"
+        },
+        {
+          "nome": "Mazar-i-Sharif",
+          "coord": [
+            67.11,
+            36.71
+          ],
+          "quando": "conexões comerciais"
+        },
+        {
+          "nome": "Jalalabad",
+          "coord": [
+            70.45,
+            34.43
+          ],
+          "quando": "e comunidades"
+        }
+      ],
+      "rotas": [
+        {
+          "pontos": [
+            [
+              69.17,
+              34.53
+            ],
+            [
+              67.11,
+              36.71
+            ]
+          ],
+          "quando": "o terceiro mapa",
+          "ate": "as relações"
+        },
+        {
+          "pontos": [
+            [
+              69.17,
+              34.53
+            ],
+            [
+              65.71,
+              31.61
+            ]
+          ],
+          "quando": "decisões públicas chegam",
+          "ate": "vida cotidiana"
+        },
+        {
+          "pontos": [
+            [
+              65.71,
+              31.61
+            ],
+            [
+              62.2,
+              34.35
+            ]
+          ],
+          "quando": "circulação de mercadorias",
+          "ate": "serviço estatal"
+        }
+      ]
+    },
+    {
+      "id": "a04-regra-comunidade",
+      "tipo": "etapas",
+      "narracao": "Essa diferença é decisiva quando tentamos responder à pergunta sobre quem governa. Um ministério situado na capital pode anunciar regras destinadas ao país inteiro. A capacidade de aplicá-las, contudo, depende de funcionários, recursos, comunicação e da forma como essas regras chegam às comunidades. Um tribunal precisa não apenas existir no papel, mas ser reconhecido como um lugar onde conflitos podem ser resolvidos.",
+      "rotulo": "Quem governa?",
+      "titulo": "Da regra à vida cotidiana",
+      "etapas": [
+        {
+          "nome": "Ministério",
+          "texto": "anuncia a regra na capital",
+          "quando": "Um ministério situado"
+        },
+        {
+          "nome": "Meios",
+          "texto": "funcionários, recursos, comunicação",
+          "quando": "depende de funcionários"
+        },
+        {
+          "nome": "Comunidades",
+          "texto": "a regra precisa chegar",
+          "quando": "chegam às comunidades"
+        },
+        {
+          "nome": "Tribunal",
+          "texto": "reconhecido, não só no papel",
+          "quando": "ser reconhecido como"
+        }
+      ]
+    },
+    {
+      "id": "a05-acordos-duradouros",
+      "tipo": "comparacao",
+      "fundo": "Kabul skyline -a.jpg",
+      "narracao": "Uma escola precisa de professores e condições de funcionamento. Um comércio precisa de previsibilidade. Nenhuma sociedade funciona exclusivamente por meio de ordens vindas de cima. Ao investigar a história afegã, portanto, não vamos procurar uma fórmula que faça um país obedecer. Vamos investigar por que determinados projetos políticos conseguem criar acordos duradouros, enquanto outros se tornam frágeis assim que desaparece a força que os sustentava.",
+      "titulo": "O que sustenta um governo",
+      "esquerda": {
+        "titulo": "Duradouro",
+        "tom": "bom",
+        "itens": [
+          {
+            "texto": "Escola com professores",
+            "quando": "Uma escola precisa"
+          },
+          {
+            "texto": "Comércio com previsibilidade",
+            "quando": "Um comércio precisa"
+          },
+          {
+            "texto": "Acordos que permanecem",
+            "quando": "criar acordos duradouros"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "Frágil",
+        "tom": "ruim",
+        "itens": [
+          {
+            "texto": "Só ordens vindas de cima",
+            "quando": "ordens vindas de cima"
+          },
+          {
+            "texto": "Fórmula para fazer obedecer",
+            "quando": "procurar uma fórmula"
+          },
+          {
+            "texto": "Dura enquanto há força",
+            "quando": "desaparece a força"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a06-hindu-kush",
+      "tipo": "mapa",
+      "marco": "O terreno e suas consequências",
+      "narracao": "Sem litoral, o Afeganistão conecta diferentes espaços da Ásia Central e Meridional. Em grande parte do país, as montanhas do [Hindu Kush|Rindu Cuch] e extensas áreas áridas condicionam a circulação. Cidades, vales e pequenas comunidades convivem em paisagens muito diferentes entre si. Para um governo, isso significa que levar infraestrutura, serviços públicos e instituições a toda a população exige tempo e recursos.",
+      "titulo": "O terreno",
+      "vista": {
+        "lon": 67,
+        "lat": 33.5,
+        "escala": 5.5
+      },
+      "ate": {
+        "lon": 67,
+        "lat": 33.8,
+        "escala": 7.5
+      },
+      "lugares": [
+        {
+          "nome": "Afeganistão",
+          "coord": [
+            66.3,
+            33.2
+          ],
+          "quando": "Sem litoral",
+          "destaque": true
+        },
+        {
+          "nome": "Ásia Central",
+          "coord": [
+            64,
+            40.5
+          ],
+          "quando": "da Ásia Central"
+        },
+        {
+          "nome": "Ásia Meridional",
+          "coord": [
+            72.5,
+            27.5
+          ],
+          "quando": "e Meridional"
+        },
+        {
+          "nome": "Hindu Kush",
+          "coord": [
+            71.6,
+            36.3
+          ],
+          "quando": "montanhas do Hindu Kush",
+          "destaque": true
+        },
+        {
+          "nome": "Áreas áridas",
+          "coord": [
+            63.2,
+            29.9
+          ],
+          "quando": "extensas áreas áridas"
+        },
+        {
+          "nome": "Kabul",
+          "coord": [
+            69.17,
+            34.53
+          ],
+          "quando": "Cidades, vales"
+        },
+        {
+          "nome": "Herat",
+          "coord": [
+            62.2,
+            34.35
+          ],
+          "quando": "paisagens muito diferentes"
+        },
+        {
+          "nome": "Kandahar",
+          "coord": [
+            65.71,
+            31.61
+          ],
+          "quando": "toda a população"
+        }
+      ]
+    },
+    {
+      "id": "a07-nao-e-montanha",
+      "tipo": "lista",
+      "fundo": "Schoolgirls in Bamozai.JPG",
+      "narracao": "Uma escola construída em uma capital provincial não resolve necessariamente o acesso à educação numa comunidade distante. Uma regra aprovada em [Kabul|Cabul] também não garante sua execução uniforme. A questão não é que montanhas tornem um país impossível de governar. Diversas sociedades montanhosas mantêm instituições estáveis. O problema aparece quando dificuldades físicas se combinam com mecanismos políticos frágeis, recursos limitados e relações de confiança insuficientes.",
+      "titulo": "O problema não é a montanha",
+      "marca": "barra",
+      "itens": [
+        {
+          "texto": "Escola na capital, comunidade distante",
+          "quando": "Uma escola construída"
+        },
+        {
+          "texto": "Regra em Kabul, execução desigual",
+          "quando": "Uma regra aprovada"
+        },
+        {
+          "texto": "Há sociedades montanhosas estáveis",
+          "destaque": "estáveis",
+          "quando": "Diversas sociedades montanhosas"
+        },
+        {
+          "texto": "Mecanismos políticos frágeis",
+          "destaque": "frágeis",
+          "quando": "mecanismos políticos frágeis"
+        },
+        {
+          "texto": "Recursos limitados",
+          "destaque": "limitados",
+          "quando": "recursos limitados"
+        },
+        {
+          "texto": "Confiança insuficiente",
+          "destaque": "insuficiente",
+          "quando": "relações de confiança"
+        }
+      ]
+    },
+    {
+      "id": "a08-montanha-vale-mercado",
+      "tipo": "mural",
+      "marco": "Água, estações e mercados",
+      "narracao": "Observe a sequência de uma montanha, um vale irrigado e uma área de comércio. Essa passagem explica tanto sobre o Afeganistão quanto a fotografia de um desfiladeiro. Afinal, a população precisa de água, circulação de alimentos e fontes de renda, independentemente de quem controla o governo. Onde existem terrenos mais acessíveis e água disponível, diferentes oportunidades de produção surgem. Onde as distâncias são longas, o custo de levar bens essenciais pode aumentar.",
+      "titulo": "Montanha, vale, mercado",
+      "pecas": [
+        {
+          "foto": "A village sits in Laghman Province, Afghanistan.jpg",
+          "legenda": "Hindu Kush, Laghman, 2008",
+          "quando": "de uma montanha"
+        },
+        {
+          "foto": "Bamyan field.jpg",
+          "legenda": "Lavouras em Bamyan",
+          "quando": "um vale irrigado"
+        },
+        {
+          "foto": "Kabul market place.jpg",
+          "legenda": "Mercado em Kabul",
+          "quando": "área de comércio"
+        },
+        {
+          "nota": "Água, alimentos e renda: com qualquer governo",
+          "quando": "a população precisa"
+        },
+        {
+          "nota": "Distância longa, custo maior",
+          "quando": "as distâncias são longas"
+        }
+      ]
+    },
+    {
+      "id": "a09-relevo-nao-e-destino",
+      "tipo": "cartao",
+      "fundo": "Salang Pass Road.jpg",
+      "narracao": "Mas não há um destino inevitável escrito no relevo. Estradas, energia, serviços de armazenamento e mercados mudam a maneira como moradores lidam com a geografia. Essas estruturas precisam de manutenção, financiamento e algum grau de segurança jurídica. Sua utilidade não acaba quando a inauguração termina. Aqui surge uma diferença entre realizar um projeto e sustentar uma instituição.",
+      "rotulo": "Infraestrutura",
+      "titulo": "O relevo não é destino",
+      "itens": [
+        {
+          "texto": "Estradas, energia, armazenamento, mercados",
+          "quando": "Estradas, energia"
+        },
+        {
+          "texto": "Manutenção e financiamento",
+          "quando": "precisam de manutenção"
+        },
+        {
+          "texto": "Segurança jurídica",
+          "quando": "segurança jurídica"
+        },
+        {
+          "texto": "Depois da inauguração, continua",
+          "quando": "a inauguração termina"
+        },
+        {
+          "texto": "Projeto ou instituição?",
+          "quando": "realizar um projeto"
+        }
+      ]
+    },
+    {
+      "id": "a10-projeto-instituicao",
+      "tipo": "comparacao",
+      "fundo": "Salang Pass Tunnel.jpg",
+      "narracao": "Um programa pode construir uma estrada; o valor da estrada ao longo dos anos depende de reparos, das condições do transporte e de uma economia que a utilize. Algo semelhante vale para a administração pública. Seus resultados não são medidos apenas pelo número de edifícios erguidos. São medidos pelo que esses edifícios e seus profissionais conseguem efetivamente entregar.",
+      "titulo": "Projeto ou instituição",
+      "esquerda": {
+        "titulo": "Realizar um projeto",
+        "tom": "neutro",
+        "itens": [
+          {
+            "texto": "Construir a estrada",
+            "quando": "construir uma estrada"
+          },
+          {
+            "texto": "Contar edifícios erguidos",
+            "quando": "número de edifícios"
+          }
+        ]
+      },
+      "direita": {
+        "titulo": "Sustentar uma instituição",
+        "tom": "bom",
+        "itens": [
+          {
+            "texto": "Reparos ao longo dos anos",
+            "quando": "depende de reparos"
+          },
+          {
+            "texto": "Transporte e economia que a usem",
+            "quando": "condições do transporte"
+          },
+          {
+            "texto": "O que os profissionais entregam",
+            "quando": "conseguem efetivamente entregar"
+          }
+        ]
+      }
+    }
+  ],
+  "conferir": [
+    "a01/a02: o primeiro parágrafo do SEG001 tem 48 palavras e o terceiro 49 (abaixo do mínimo de 55). Para cumprir a regra sem mexer no texto, o gancho termina em \"A resposta mais popular está nas montanhas.\" e a cena depois do título começa em \"Mas, se a geografia fosse toda a explicação\". Se preferir o gancho terminando em \"Não é suficiente.\", basta mover as duas frases para a01 (a02 fica com 49 palavras).",
+    "SEG002, SEG003 e SEG004: pelo mesmo motivo (parágrafos de 51, 41, 37 e 45 palavras), três cortes de cena caem em fim de frase dentro de um parágrafo: a04/a05 depois de \"conflitos podem ser resolvidos.\", a06/a07 depois de \"exige tempo e recursos.\" e a09/a10 depois de \"sustentar uma instituição.\". O texto está inteiro e na ordem.",
+    "a01: \"quase duas décadas de apoio internacional\" e o colapso de 2021 batem com o SIGAR (S001); a tela mostra só \"2021\", \"Kabul\" e \"Hindu Kush\".",
+    "a03 e a06: os nomes das cidades (Kabul, Kandahar, Herat, Mazar-i-Sharif, Jalalabad) não estão na narração; vêm da geografia geral (S003, Britannica). Em a03 as linhas tracejadas entre cidades são esquemáticas (o \"terceiro mapa\"), não estradas nem rotas reais. Em a06 o rótulo \"Áreas áridas\" está no sudoeste (desertos de Registan e Margo), conforme a Britannica: conferir a posição.",
+    "a03: a matriz de evidências resume o SEG002 como \"poder central, autonomia regional e influência externa\", mas o texto falado descreve três mapas (fronteira, cidades e conexões, relações de governo). O visual segue o texto falado.",
+    "a06: \"conecta diferentes espaços da Ásia Central e Meridional\": a tela mostra os rótulos \"Ásia Central\" e \"Ásia Meridional\" em posições aproximadas (Uzbequistão e Paquistão/Índia).",
+    "a07: \"Diversas sociedades montanhosas mantêm instituições estáveis\" não tem exemplo nem fonte específica no roteiro; a tela não cita nenhum país.",
+    "a07: fundo \"Schoolgirls in Bamozai.JPG\" (Força Aérea dos EUA, domínio público): escola sem prédio, com aulas ao ar livre, em Bamozai, perto de Gardez, Paktia. A descrição do Commons não traz o ano. Mostra crianças: conferir se o dono quer esse tipo de imagem.",
+    "a08: as fotos \"Bamyan field.jpg\" e \"Kabul market place.jpg\" não têm ano na descrição do Commons, e a direção do roteiro pede identificar o ano das imagens. A legenda de Bamyan diz \"lavouras\", não \"irrigadas\", porque a descrição não afirma irrigação. A foto de Laghman é de 7 de setembro de 2008 (Força Aérea dos EUA).",
+    "a05: fundo \"Kabul skyline -a.jpg\" (Jim Kelly, CC BY 2.0) é ambientação; sem ano na descrição.",
+    "a09 e a10: os fundos são duas fotos diferentes da estrada do passo de Salang (Scott L. Sorensen, CC BY 3.0), usadas como exemplo de estrada de montanha; a narração não cita Salang.",
+    "A direção do SEG001 pede \"ruas civis de Kabul\" com o ano identificado e a do SEG004 pede \"relevo em corte\": não há foto livre de rua de Kabul com data segura escolhida aqui, e não existe tipo de cena de relevo em corte."
+  ],
+  "cortes": [
+    {
+      "de": "a06-hindu-kush",
+      "ate": "a07-nao-e-montanha",
+      "categoria": "contradicao",
+      "guarda": "se a montanha não torna o país ingovernável, o que exatamente falhou na política, nos recursos e na confiança",
+      "resposta_em": "c10-resposta"
+    },
+    {
+      "de": "a09-relevo-nao-e-destino",
+      "ate": "a09-relevo-nao-e-destino",
+      "categoria": "cliffhanger",
+      "guarda": "qual é a diferença entre realizar um projeto e sustentar uma instituição",
+      "resposta_em": "a10-projeto-instituicao"
+    }
+  ]
+}
