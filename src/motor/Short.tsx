@@ -24,6 +24,8 @@ export type PropsShort = {
   contexto: string;
   cta: string;
   canal?: string;
+  // Capa (imagem parada): o título grande no lugar do contexto, sem legenda.
+  capa?: string;
 };
 
 const L = 1080;
@@ -63,6 +65,7 @@ export const Short: React.FC<PropsShort> = ({
   contexto,
   cta,
   canal,
+  capa,
 }) => {
   const quadro = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -101,10 +104,12 @@ export const Short: React.FC<PropsShort> = ({
 
   const entrada = spring({ frame: quadro, fps, config: { damping: 200 } });
   const qFinal = quadro - quadrosDoCorte;
-  const some = interpolate(qFinal, [-6, 8], [1, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
+  const some = capa
+    ? 1
+    : interpolate(qFinal, [-6, 8], [1, 0], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
   const pFinal = spring({ frame: qFinal - 4, fps, config: { damping: 200 } });
   const pChamada = spring({
     frame: qFinal - 22,
@@ -140,8 +145,8 @@ export const Short: React.FC<PropsShort> = ({
             display: "flex",
             flexDirection: "column",
             justifyContent: "flex-end",
-            opacity: entrada,
-            transform: `translateY(${(1 - entrada) * 24}px)`,
+            opacity: capa ? 1 : entrada,
+            transform: `translateY(${capa ? 0 : (1 - entrada) * 24}px)`,
           }}
         >
           <div
@@ -156,13 +161,21 @@ export const Short: React.FC<PropsShort> = ({
             style={{
               fontFamily: FONTE_TITULO,
               fontWeight: 700,
-              fontSize: contexto.length > 52 ? 62 : 72,
+              fontSize: capa
+                ? capa.length > 60
+                  ? 70
+                  : capa.length > 42
+                    ? 82
+                    : 96
+                : contexto.length > 52
+                  ? 62
+                  : 72,
               lineHeight: 1.12,
               textTransform: "uppercase",
               color: COR.texto,
             }}
           >
-            {contexto}
+            {capa ?? contexto}
           </div>
         </div>
 
@@ -221,7 +234,38 @@ export const Short: React.FC<PropsShort> = ({
             textAlign: "center",
           }}
         >
-          {(bloco ?? []).map((w, n) => (
+          {capa ? (
+            <div style={{ textAlign: "center" }}>
+              <div
+                style={{
+                  fontFamily: FONTE_TITULO,
+                  fontWeight: 700,
+                  fontSize: 60,
+                  lineHeight: 1.15,
+                  textTransform: "uppercase",
+                  color: COR.dourado,
+                }}
+              >
+                Documentário completo no canal
+              </div>
+              {canal ? (
+                <div
+                  style={{
+                    marginTop: 18,
+                    fontFamily: FONTE_TITULO,
+                    fontWeight: 500,
+                    fontSize: 36,
+                    letterSpacing: 8,
+                    textTransform: "uppercase",
+                    color: COR.suave,
+                  }}
+                >
+                  {canal}
+                </div>
+              ) : null}
+            </div>
+          ) : null}
+          {(capa ? [] : (bloco ?? [])).map((w, n) => (
             <span
               key={`${w.i}-${n}`}
               style={{
@@ -239,7 +283,7 @@ export const Short: React.FC<PropsShort> = ({
       </AbsoluteFill>
 
       {/* Tela final: o que ficou guardado e a chamada para o canal. */}
-      {qFinal >= -6 ? (
+      {qFinal >= -6 && !capa ? (
         <AbsoluteFill
           style={{
             alignItems: "center",

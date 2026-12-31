@@ -8,6 +8,7 @@
 //   node scripts/shorts.mjs todos        todos os capítulos com cortes
 //   node scripts/shorts.mjs 3 --so c3-kimura-braco   um corte só
 //   node scripts/shorts.mjs 3 --refazer  renderiza de novo o que já existe
+//   node scripts/shorts.mjs todos --capas    só as capas (PNG) e as legendas de publicação
 //
 // Antes: `npm run cortes -- N` (os tempos saem de lá). Saída: out/shorts/.
 import { execFileSync } from "node:child_process";
@@ -19,6 +20,7 @@ import { fileURLToPath } from "node:url";
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
 const refazer = args.includes("--refazer");
+const capas = args.includes("--capas");
 const so = args.includes("--so") ? args[args.indexOf("--so") + 1] : null;
 const pastaCortes = join(raiz, "roteiro/cortes");
 let numeros = args.filter((a) => /^\d+$/.test(a)).map(Number);
@@ -58,7 +60,17 @@ if (lista.length === 0) {
 
 const saida = join(raiz, "out/shorts");
 mkdirSync(saida, { recursive: true });
-const pendentes = lista.filter(({ corte }) => refazer || !existsSync(join(saida, `${corte.id}.mp4`)));
+// Legenda da publicação: título, a chamada e as marcações. Só afirma o que
+// está no arquivo de cortes.
+const MARCAS = "#jiujitsu #bjj #historiadojiujitsu #documentario #shorts";
+for (const { corte, canal } of lista) {
+  writeFileSync(
+    join(saida, `${corte.id}.txt`),
+    [corte.titulo, "", corte.cta, "", `Documentário completo no canal${canal ? ` ${canal}` : ""}.`, "", MARCAS, ""].join("\n"),
+  );
+}
+const extensao = capas ? "png" : "mp4";
+const pendentes = lista.filter(({ corte }) => refazer || !existsSync(join(saida, `${corte.id}.${extensao}`)));
 console.log(`${lista.length} cortes, ${pendentes.length} para renderizar.`);
 if (pendentes.length === 0) process.exit(0);
 
@@ -72,13 +84,19 @@ for (const { numero, corte, canal } of pendentes) {
   const props = join(tmpdir(), `short-${corte.id}.json`);
   writeFileSync(
     props,
-    JSON.stringify({ numero, inicio: corte.tempo.inicio, fim: corte.tempo.fim, contexto: corte.contexto, cta: corte.cta, canal }),
+    JSON.stringify({ numero, inicio: corte.tempo.inicio, fim: corte.tempo.fim, contexto: corte.contexto, cta: corte.cta, canal, ...(capas ? { capa: corte.titulo } : {}) }),
   );
-  const destino = join(saida, `${corte.id}.mp4`);
+  const destino = join(saida, `${corte.id}.${extensao}`);
   try {
-    execFileSync("npx", ["remotion", "render", pacote, "short", destino, `--props=${props}`, "--log=error"], { cwd: raiz, stdio: ["ignore", "ignore", "inherit"] });
+    if (capas) {
+      // Quadro do meio do corte, quando a cena já está toda na tela.
+      const quadro = Math.round(corte.tempo.duracao * 30 * 0.6);
+      execFileSync("npx", ["remotion", "still", pacote, "short", destino, `--props=${props}`, `--frame=${quadro}`, "--log=error"], { cwd: raiz, stdio: ["ignore", "ignore", "inherit"] });
+    } else {
+      execFileSync("npx", ["remotion", "render", pacote, "short", destino, `--props=${props}`, "--log=error"], { cwd: raiz, stdio: ["ignore", "ignore", "inherit"] });
+    }
     feitos++;
-    console.log(`${feitos}/${pendentes.length}  out/shorts/${corte.id}.mp4  (${Math.round(corte.tempo.duracao + 4.5)} s)`);
+    console.log(`${feitos}/${pendentes.length}  out/shorts/${corte.id}.${extensao}${capas ? "" : `  (${Math.round(corte.tempo.duracao + 4.5)} s)`}`);
   } catch {
     console.log(`FALHOU  ${corte.id}`);
   }
