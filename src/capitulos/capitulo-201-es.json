@@ -80,19 +80,13 @@
   },
   "cortes": [
     {
-      "id": "a",
-      "titulo": "EE. UU. ya intentó comprar Groenlandia",
+      "id": "c201-ouro",
+      "titulo": "EE. UU. ofreció 100 millones en oro por Groenlandia",
       "cenas": [
         "p01"
-      ]
-    },
-    {
-      "id": "b",
-      "titulo": "¿Por qué esta isla es tan estratégica?",
-      "cenas": [
-        "p04",
-        "p05"
-      ]
+      ],
+      "contexto": "1946: una propuesta secreta de EE. UU. a Dinamarca",
+      "chamada": "¿Por qué pagar cien millones en oro por una isla cubierta de hielo? Son tres motivos, y el primero está en el mapa. El episodio completo está en Latitude Zero."
     }
   ],
   "cenas": [

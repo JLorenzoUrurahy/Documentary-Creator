@@ -80,19 +80,13 @@
   },
   "cortes": [
     {
-      "id": "a",
-      "titulo": "The US once tried to buy Greenland",
+      "id": "c201-ouro",
+      "titulo": "The US offered $100 million in gold for Greenland",
       "cenas": [
         "p01"
-      ]
-    },
-    {
-      "id": "b",
-      "titulo": "Why is this island so strategic?",
-      "cenas": [
-        "p04",
-        "p05"
-      ]
+      ],
+      "contexto": "1946: a secret US proposal to Denmark",
+      "chamada": "Why pay a hundred million in gold for an island covered in ice? There are three reasons, and the first is on the map. The full episode is on Latitude Zero."
     }
   ],
   "cenas": [

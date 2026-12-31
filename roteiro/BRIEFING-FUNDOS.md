@@ -4,10 +4,26 @@ O documentário é desenhado em código (texto, mapas, linhas do tempo) sobre fu
 
 ## De onde
 
-Só da Wikimedia Commons, e só arquivos que o script aceita (domínio público, CC0, CC BY, CC BY-SA). Nunca de busca de imagens, site de notícia, rede social ou site de evento. Não baixe nada: só escolha os nomes.
+Das fontes que `scripts/fundos.mjs` conhece. Nunca de busca de imagens, site de notícia, rede social ou site de evento. Não baixe nada: só escolha os identificadores.
+
+| Para quê | Fonte (`--fonte`) | No campo `arquivo` |
+| --- | --- | --- |
+| Fato, pessoa, lugar e época específicos | `commons` (padrão) | nome do arquivo no Commons |
+| O mesmo, quando o Commons não tem | `openverse`, `flickr` (Flickr Commons) | `openverse:<id>`, `flickr:<id>` |
+| Arte, gravura, mapa antigo, objeto, arma, cena de época | `met`, `aic`, `cleveland` | `met:<id>`, `aic:<id>`, `cleveland:<id>` |
+| Ambientação e textura (céu, mar, floresta, cidade, deserto, fogo, mãos, papel) | `pexels`, `pixabay`, `unsplash` | `pexels:<id>` etc. |
+
+`--fonte todas` procura em todas de uma vez e pula as que não têm chave configurada. Use sempre o identificador exatamente como a busca mostra.
+
+Ordem de preferência: imagem do próprio fato; depois imagem de época do mesmo assunto; por último ambientação. Foto de banco de imagens nunca ilustra um fato específico: ela não pode passar por registro de um lugar, de uma pessoa ou de um acontecimento que não é o dela. Em cena histórica, ambientação moderna só se não tiver nada que a date (carro, prédio, roupa).
+
+Licenças que entram: domínio público, CC0, CC BY, CC BY-SA, "sem restrições conhecidas" do Flickr Commons e a licença própria dos bancos de imagem. Uso não comercial (NC) e sem derivações (ND) ficam de fora, porque o canal é monetizado e toda imagem é recortada e tratada.
+
+Fora dessas fontes (Mixkit, NASA, DVIDS, Europeana, Biblioteca do Congresso, acervos nacionais), anote na entrega a página de origem e o motivo: quem monta o capítulo baixa e registra com `--registrar`.
 
 Ferramentas (rode da raiz do projeto):
 
+- `node scripts/fundos.mjs --buscar "termos" 8 --fonte todas` procura em todas as fontes; sem `--fonte`, só no Commons.
 - `node scripts/fundos.mjs --buscar "termos" 12` procura no Commons e mostra, para cada arquivo, se SERVE, a licença, o tamanho, o autor e a descrição. Busque em português e em inglês (e em japonês, se fizer sentido).
 - `node scripts/fundos.mjs --conferir "Nome exato.jpg"` confere um arquivo.
 - Para achar bons arquivos, vale ler a categoria do Commons ou o artigo da Wikipedia do assunto (API: `https://commons.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category:...&cmtype=file&cmlimit=50&format=json`, com `curl -s -A "DocumentaryCreator/1.0"`).

@@ -4,7 +4,7 @@
 // de onde saem as composições. Cria o .audio.json que faltar.
 //
 //   node scripts/registrar.mjs
-import { existsSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -21,6 +21,40 @@ for (const { id } of achados) {
   if (!existsSync(audio)) {
     writeFileSync(audio, "{}\n");
   }
+}
+
+// Cortes escolhidos pela skill documentary-hook-intelligence
+// (roteiro/cortes/capitulo-N.json) viram o campo "cortes" do episódio, que é o
+// que as composições corte-N-<id> leem. Nas versões, o título, o contexto e a
+// chamada já traduzidos são mantidos; os que faltam entram em português.
+for (const { id, numero, idioma } of achados) {
+  const arquivoSelecao = join(raiz, "roteiro/cortes", `capitulo-${numero}.json`);
+  if (!existsSync(arquivoSelecao)) continue;
+  const selecao = JSON.parse(readFileSync(arquivoSelecao, "utf8"));
+  const arquivo = join(pasta, `capitulo-${id}.json`);
+  const capitulo = JSON.parse(readFileSync(arquivo, "utf8"));
+  const ordem = capitulo.cenas.map((c) => c.id);
+  const antigos = new Map((capitulo.cortes ?? []).map((c) => [c.id, c]));
+  const semTraducao = [];
+  const cortes = (selecao.cortes ?? []).map((corte) => {
+    const antigo = idioma ? antigos.get(corte.id) : undefined;
+    if (idioma && !antigo) semTraducao.push(corte.id);
+    return {
+      id: corte.id,
+      titulo: antigo?.titulo ?? corte.titulo,
+      cenas: ordem.slice(ordem.indexOf(corte.de), ordem.indexOf(corte.ate) + 1),
+      contexto: antigo?.contexto ?? corte.contexto,
+      chamada: antigo?.chamada ?? corte.cta,
+      ...(corte.comeca ? { comeca: corte.comeca } : {}),
+      ...(corte.termina ? { termina: corte.termina } : {}),
+    };
+  });
+  if (JSON.stringify(cortes) !== JSON.stringify(capitulo.cortes ?? [])) {
+    capitulo.cortes = cortes;
+    writeFileSync(arquivo, JSON.stringify(capitulo, null, 2) + "\n");
+    console.log(`${id}: ${cortes.length} cortes de roteiro/cortes/capitulo-${numero}.json`);
+  }
+  if (semTraducao.length) console.log(`${id}: traduza titulo, contexto e chamada dos cortes ${semTraducao.join(", ")}`);
 }
 
 const nome = (id) => id.replace("-", "_");

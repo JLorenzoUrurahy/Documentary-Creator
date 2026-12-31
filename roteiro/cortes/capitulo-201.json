@@ -1,0 +1,81 @@
+{
+  "capitulo": 201,
+  "canal": "Latitude Zero",
+  "promessa": "Por que uma ilha quase vazia vale tanto que os Estados Unidos tentam ficar com ela desde 1946?",
+  "desfecho": [
+    "p08"
+  ],
+  "abertura": {
+    "cena": "p01",
+    "notas": {
+      "promessa": 23,
+      "primeira_frase": 17,
+      "lacuna": 17,
+      "aposta": 9,
+      "honestidade": 10,
+      "ponte": 8
+    },
+    "parecer": "Entra por data, lugar e um documento secreto, dá o número (cem milhões em ouro) e fecha na pergunta que o vídeo responde. Ponto mais fraco: a aposta. A cena fica em 1946 e não diz que Washington voltou ao assunto em 2019 e 2025, então quem chega não sabe por que isso importa hoje. Também não diz que a resposta está neste vídeo: a ponte é só a pergunta. Episódio já narrado: reescrever custa narração e render nos três idiomas; não mexer sem pedido.",
+    "nota": 84
+  },
+  "cortes": [
+    {
+      "id": "c201-ouro",
+      "titulo": "Os EUA ofereceram 100 milhões em ouro pela Groenlândia",
+      "categoria": "segredo",
+      "de": "p01",
+      "ate": "p01",
+      "contexto": "1946: uma proposta secreta dos EUA à Dinamarca",
+      "revela": "A oferta de dezembro de 1946: cem milhões de dólares em ouro pela Groenlândia, guardada em segredo por décadas, e que o negócio nunca saiu.",
+      "guarda": "Por que a ilha vale tanto: o que ela tem no mapa e debaixo do chão.",
+      "resposta_em": "p04",
+      "cta": "Por que pagar cem milhões em ouro por uma ilha coberta de gelo? São três motivos, e o primeiro está no mapa. O episódio completo está no Latitude Zero.",
+      "notas": {
+        "curiosidade": 22,
+        "conversao": 17,
+        "inicio": 13,
+        "surpresa": 8,
+        "relevancia": 10,
+        "clareza": 9,
+        "visual": 4,
+        "cta": 5
+      },
+      "penalidades": [],
+      "porque": "É a única cena do episódio que termina numa pergunta em vez de numa resposta, e a pergunta é a do vídeo inteiro. Começa por data e lugar, leva a fonte na tela (FRUS) e não entrega nenhum dos três motivos.",
+      "nota": 88,
+      "tempo": {
+        "inicio": 0,
+        "fim": 20.27,
+        "duracao": 20.27,
+        "estimado": false
+      }
+    }
+  ],
+  "reserva": [],
+  "descartados": [
+    {
+      "cena": "p08",
+      "motivo": "É o desfecho: resume os três motivos e responde a promessa."
+    },
+    {
+      "cena": "p04",
+      "motivo": "Melhor imagem do episódio (o mapa e a rota da frota russa), mas sozinha tem 14 s, abaixo do mínimo, e entrega o primeiro dos três motivos. Junta com p03 (33 s) soma 73 e perde 10 por entregar parte da resposta: 63. A cena termina numa afirmação fechada, sem pergunta."
+    },
+    {
+      "cena": "p05",
+      "motivo": "Thule e Pituffik: começa com \"É por isso que\", depende da cena do mapa. Junta com p04 (cerca de 33 s) entrega o motivo principal e a consequência no mesmo corte e fecha em si: 58. É o corte \"b\" que já está no episódio; funciona como Short informativo, não como gancho para o vídeo."
+    },
+    {
+      "cena": "p07",
+      "motivo": "A linha do tempo termina numa boa borda (\"Washington voltou a falar em ficar com a ilha\"), mas repete a oferta de 1946 do corte c201-ouro, a resposta do porquê vem antes dela no vídeo e o que sobra depois é só o desfecho: 53 com a penalidade de repetição."
+    },
+    {
+      "cena": "p06",
+      "motivo": "Terras raras: abre com \"Há um segundo motivo\" (depende do primeiro) e é um fato fechado em si, sem nada guardado."
+    },
+    {
+      "cena": "p03",
+      "motivo": "Tamanho e população: fato conhecido e fechado; a contradição (ilha enorme, quase vazia) não vira pergunta dentro da cena."
+    }
+  ]
+}

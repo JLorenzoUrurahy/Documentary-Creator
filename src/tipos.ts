@@ -363,7 +363,19 @@ export type Capitulo = {
   // imagem de fundo (arquivo da Wikimedia Commons, como em "fundo").
   miniatura?: { texto: string; destaque?: string; fundo?: string; selo?: string };
   // Shorts (composições corte-N-<id>): cenas seguidas do episódio, em pé.
-  cortes?: { id: string; titulo: string; cenas: string[]; chamada?: string }[];
+  // Shorts do episódio. "cenas": seguidas. "comeca" e "termina": trechos da
+  // narração da primeira e da última cena, para cortar no meio delas.
+  // "contexto": a linha que situa quem não viu o episódio. Quando existe
+  // roteiro/cortes/capitulo-N.json, scripts/registrar.mjs preenche a lista.
+  cortes?: {
+    id: string;
+    titulo: string;
+    cenas: string[];
+    chamada?: string;
+    contexto?: string;
+    comeca?: string;
+    termina?: string;
+  }[];
 };
 
 export type Palavra = { p: string; i: number; f: number };

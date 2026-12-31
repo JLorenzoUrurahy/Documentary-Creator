@@ -51,6 +51,8 @@
     "lint": "eslint src && tsc",
     "narrar": "node scripts/narrar.mjs",
     "roteiro": "node scripts/roteiro.mjs",
+    "cortes": "node scripts/cortes.mjs",
+    "creditos": "node scripts/creditos.mjs",
     "juntar": "bash scripts/juntar.sh",
     "fotos": "node scripts/fotos.mjs",
     "fundos": "node scripts/fundos.mjs",

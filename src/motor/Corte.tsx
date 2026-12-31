@@ -21,7 +21,37 @@ export type PropsCorte = {
   corte: string;
 };
 
-// Trechos do corte, com o início recontado a partir de zero.
+const colar = (texto: string) =>
+  texto
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "");
+
+// Primeira e última palavra de um trecho dentro da fala, como em scripts/cortes.mjs.
+const acharTrecho = (palavras: { p: string }[], trecho?: string) => {
+  const alvo = colar(trecho ?? "");
+  if (!alvo) {
+    return null;
+  }
+  const inicios: number[] = [];
+  let fala = "";
+  for (const w of palavras) {
+    inicios.push(fala.length);
+    fala += colar(w.p);
+  }
+  const posicao = fala.indexOf(alvo);
+  if (posicao < 0) {
+    return null;
+  }
+  const palavraEm = (onde: number) => inicios.filter((i) => i <= onde).length - 1;
+  return { de: palavraEm(posicao), ate: palavraEm(posicao + alvo.length - 1) };
+};
+
+// Trechos do corte, com o início recontado a partir de zero. "pular" e "total"
+// aparam o começo e o fim quando o corte tem "comeca" e "termina" (que só são
+// achados na narração do idioma em que foram escritos: nas versões, o corte
+// fica com as cenas inteiras).
 export const trechosDoCorte = (
   capitulo: Capitulo,
   audio: AudioCapitulo,
@@ -38,7 +68,23 @@ export const trechosDoCorte = (
       inicio += t.duracao;
       return novo;
     });
-  return { dados, trechos: escolhidos, total: Math.max(1, inicio) };
+  let pular = 0;
+  let fim = inicio;
+  const primeiro = escolhidos[0];
+  const ultimo = escolhidos[escolhidos.length - 1];
+  if (primeiro && ultimo) {
+    const falaInicial = palavrasDaCena(primeiro.cena, audio);
+    const comeco = acharTrecho(falaInicial, dados?.comeca);
+    if (comeco) {
+      pular = Math.max(0, Math.round((falaInicial[comeco.de].i - 0.15) * fps));
+    }
+    const falaFinal = palavrasDaCena(ultimo.cena, audio);
+    const final = acharTrecho(falaFinal, dados?.termina);
+    if (final) {
+      fim = Math.min(fim, ultimo.inicio + Math.round((falaFinal[final.ate].f + 0.35) * fps));
+    }
+  }
+  return { dados, trechos: escolhidos, pular, total: Math.max(1, fim - pular) };
 };
 
 // Três palavras por vez; a que está sendo falada fica no vermelho do canal.
@@ -93,7 +139,7 @@ export const CorteVideo: React.FC<PropsCorte> = ({ capitulo, audio, corte }) => 
   aplicarIdioma(capitulo.idioma);
   const quadro = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const { dados, trechos, total } = useMemo(
+  const { dados, trechos, pular, total } = useMemo(
     () => trechosDoCorte(capitulo, audio, fps, corte),
     [capitulo, audio, fps, corte],
   );
@@ -143,8 +189,8 @@ export const CorteVideo: React.FC<PropsCorte> = ({ capitulo, audio, corte }) => 
           position: "absolute",
           left: 70,
           width: LARGURA_CORTE - 140,
-          top: 270,
-          height: 310,
+          top: dados?.contexto ? 322 : 270,
+          height: dados?.contexto ? 262 : 310,
           display: "flex",
           alignItems: "center",
           fontFamily: ANTON,
@@ -158,6 +204,23 @@ export const CorteVideo: React.FC<PropsCorte> = ({ capitulo, audio, corte }) => 
       >
         {dados?.titulo}
       </div>
+      {dados?.contexto ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 70,
+            width: LARGURA_CORTE - 140,
+            top: 262,
+            fontFamily: FONTE_TEXTO,
+            fontWeight: 700,
+            fontSize: 32,
+            lineHeight: 1.2,
+            color: COR.dourado,
+          }}
+        >
+          {dados.contexto}
+        </div>
+      ) : null}
       {/* A cena do episódio, inteira, reduzida à largura do quadro */}
       <div
         style={{
@@ -172,17 +235,19 @@ export const CorteVideo: React.FC<PropsCorte> = ({ capitulo, audio, corte }) => 
           backgroundColor: COR.fundo,
         }}
       >
-        {trechos.map((trecho, indice) => (
-          <Sequence
-            key={trecho.cena.id}
-            from={trecho.inicio}
-            durationInFrames={trecho.duracao}
-            width={LARGURA}
-            height={ALTURA}
-          >
-            <CenaNaTela trecho={trecho} audio={audio} indice={indice} semLegenda />
-          </Sequence>
-        ))}
+        <Sequence from={-pular} durationInFrames={pular + total} width={LARGURA} height={ALTURA}>
+          {trechos.map((trecho, indice) => (
+            <Sequence
+              key={trecho.cena.id}
+              from={trecho.inicio}
+              durationInFrames={trecho.duracao}
+              width={LARGURA}
+              height={ALTURA}
+            >
+              <CenaNaTela trecho={trecho} audio={audio} indice={indice} semLegenda />
+            </Sequence>
+          ))}
+        </Sequence>
       </div>
       <div
         style={{
@@ -204,25 +269,29 @@ export const CorteVideo: React.FC<PropsCorte> = ({ capitulo, audio, corte }) => 
           backgroundColor: COR.vermelho,
         }}
       />
-      {trechos.map((trecho) => (
-        <Sequence
-          key={trecho.cena.id}
-          from={trecho.inicio}
-          durationInFrames={trecho.duracao}
-          layout="none"
-        >
-          <LegendaDoCorte trecho={trecho} audio={audio} />
-        </Sequence>
-      ))}
+      <Sequence from={-pular} durationInFrames={pular + total} layout="none">
+        {trechos.map((trecho) => (
+          <Sequence
+            key={trecho.cena.id}
+            from={trecho.inicio}
+            durationInFrames={trecho.duracao}
+            layout="none"
+          >
+            <LegendaDoCorte trecho={trecho} audio={audio} />
+          </Sequence>
+        ))}
+      </Sequence>
       {/* Convite: acima da faixa que os botões do Shorts cobrem */}
       <div
         style={{
           position: "absolute",
           left: 70,
-          top: 1590,
+          width: LARGURA_CORTE - 230,
+          top: 1500,
           fontFamily: FONTE_TEXTO,
           fontWeight: 600,
-          fontSize: 34,
+          fontSize: 31,
+          lineHeight: 1.25,
           color: COR.suave,
         }}
       >

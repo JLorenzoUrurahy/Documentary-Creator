@@ -565,7 +565,7 @@ export const Mural: React.FC<{ cena: CenaMural; ritmo: Ritmo }> = ({ cena, ritmo
       return [];
     }
     const dados = fundos[peca.foto];
-    return dados ? [dados.credito ?? `${dados.autor} · ${dados.licenca}`] : [];
+    return dados ? [dados.credito ?? `${dados.autor} · ${dados.licenca} · ${T.commons}`] : [];
   });
   const pTitulo = prog(t, 0.15, 0.5);
 
@@ -665,7 +665,7 @@ export const Mural: React.FC<{ cena: CenaMural; ritmo: Ritmo }> = ({ cena, ritmo
             overflow: "hidden",
           }}
         >
-          {`${creditos.length > 1 ? T.imagens : T.imagem}: ${creditos.join(" | ")} · ${T.commons}`}
+          {`${creditos.length > 1 ? T.imagens : T.imagem}: ${creditos.join(" | ")}`}
         </div>
       ) : null}
       <Vignette strength={0.3} />
